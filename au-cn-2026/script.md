@@ -264,9 +264,9 @@ NSW는 New South Wales(뉴사우스웨일스주)입니다. TAFE NSW는 1833년 �
 
 1827년 호바트와 1833년 시드니의 기계공교육기관은 영국의 노동자 교육운동을 바탕으로 당시 직업을 가지고 일하는 기능공·장인에게 과학 지식과 교양을 제공하려 했습니다. 오늘날의 기계공학 전문학교와 달리 도서관·강연·수업을 제공하는 성인교육기관이었습니다. 1831년 호주로 이주하던 스코틀랜드 출신 목수·석공·대장장이 등은 시드니의 대학 건축을 위해 모집되어 항해 중 교육을 받았습니다. 일부는 1833년 시드니 기관의 설립 활동에도 참여하였습니다. [1] [2] [3]
 
-### 호주: 교육내용과 산업 활용
+### 호주: 교육내용과 산업 관련 응용교육
 
-호바트의 교육계획에는 산술·대수·기하·삼각법과 이를 건축, 측량, 항해에 적용하는 학습이 포함되었습니다. 과학·응용역학과 함께 교양교육도 이루어졌습니다. 이러한 지식은 건설·조선·기계 관련 직무에 활용될 수 있었으나 초기 기관의 개별 학생이 교육을 마친 뒤 어느 회사에 취업했는지를 보여주는 기록은 확인하지 못했습니다. 재직 기능공의 지식 향상과 직업 활동의 연결이라는 관점으로 읽는 것이 정확합니다. [3] [2]
+호바트의 교육계획은 산술·대수·기하·삼각법을 건축·측량·항해 등에 적용하는 교육을 포함했습니다. 자연과학·실험·응용역학과 교양교육도 계획했습니다. 이 자료는 교육계획에 제시된 산업 관련 응용 분야이지 교육생이 실제 취업하거나 직무를 바꾼 기록은 아닙니다. 태즈메이니아대학교 도서관의 1843년 도서목록 소장정보에 실린 1827년 교육계획 해설은 Petrow(1993)의 연구를 인용한 것입니다. 호주의 초기 기관은 재직 기능공·장인의 지식과 기술 향상을 지향했다는 점과 실제 참여가 제한되었다는 점을 구분하여 설명하겠습니다. [3] [2]
 
 ### 호주: 교육기회의 제약과 후속 변화
 
@@ -282,7 +282,7 @@ NSW는 New South Wales(뉴사우스웨일스주)입니다. TAFE NSW는 1833년 �
 
 ### 사진 사료와 비교의 의미
 
-왼쪽은 1869년 시드니 기계공교육기관, 오른쪽은 1867~1871년경 푸저우 조선기관의 전경입니다. 두 사진은 교육기관과 생산시설의 공간적 배경을 보여줍니다. 호주의 초기 기관은 기존 직업인의 지식 및 교양 향상과 교육 접근이 주요 과제였고, 중국은 조선소·해군에 필요한 전문인력의 양성과 배치가 주요 과제였습니다. 두 나라의 교육대상·교육내용·산업과의 연결·학습기회를 같은 기준에서 비교하되 서로 다른 자료로 계산한 취업률을 비교하지 않습니다. [14] [15] [4] [10]
+왼쪽은 1869년 시드니 기계공교육기관, 오른쪽은 1867~1871년경 푸저우 조선기관의 전경입니다. 두 사진은 교육기관과 생산시설의 공간적 배경을 보여줍니다. 호주는 기존 직업인의 지식·교양 향상과 산업 관련 응용교육을 지향했지만 실제 기능공 참여는 제한적이었습니다. 중국은 조선·항해·제도·견습 인력을 양성하고 일부 교육생을 실제 작업장과 선박에 배치한 기록이 있습니다. 교육 목적과 실제 산업 연계가 같은 근거 수준에 있지 않음을 염두에 두고, 양국 모두 교육의 목표와 실질적 참여기회를 함께 살펴보겠습니다. [14] [15] [4] [10]
 
 #### 주석
 
@@ -290,7 +290,7 @@ NSW는 New South Wales(뉴사우스웨일스주)입니다. TAFE NSW는 1833년 �
 
 [2] Freyne, C. (2010). The school of arts movement. Dictionary of Sydney. · A makeshift mechanics’ institute at sea; Top-down or bottom-up? · https://dictionaryofsydney.org/entry/the_school_of_arts_movement
 
-[3] University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen's Land Mechanics' Institution (1842) [Repository record]. · 소장자료 해설 Abstract · https://eprints.utas.edu.au/23823/
+[3] University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen's Land Mechanics' Institution (1843) [Repository record]. · 소장자료 해설 Abstract (1843년 도서목록 서지와 구별) · https://eprints.utas.edu.au/23823/
 
 [4] Petrow, S. (2006). Mechanics' institutes. In The companion to Tasmanian history. Centre for Tasmanian Historical Studies, University of Tasmania. · 본문 Mechanics’ Institutes · https://www.utas.edu.au/library/companion_to_tasmanian_history/M/Mechanics%20Institutes.htm
 
@@ -310,7 +310,7 @@ NSW는 New South Wales(뉴사우스웨일스주)입니다. TAFE NSW는 1833년 �
 
 [12] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 20 · PDF p. 23 · https://archive.org/details/foochowarsenala00giqugoog/page/n22/mode/2up
 
-[13] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · pp. 23–24, 29–30 · https://doi.org/10.3724/SP.J.1461.2020.02001
+[13] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · pp. 23–24, 29–30 · https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=29
 
 [14] Trevor, W. C. (1869). The Sydney Mechanics’ School of Arts, Pitt Street [Photograph]. State Library of New South Wales. · 1869년 촬영 · NSW 주립도서관 · https://commons.wikimedia.org/wiki/File:School_of_Arts,_Sydney_1869.jpg
 
@@ -344,15 +344,23 @@ NSW는 New South Wales(뉴사우스웨일스주)입니다. TAFE NSW는 1833년 �
 
 1874년 보고서 20쪽은 조선 과정에 들어온 105명 가운데 39명만 남았다고 기록합니다. 6명은 사망했고 60명은 교육과정을 따라가기 어렵다는 이유로 퇴교하였다고 보고했습니다. 외국어, 수학, 물리와 조선기술을 단기간에 함께 습득하는 과정의 부담 및 당시 교육체제의 선발 방식을 보여줍니다. 39명은 보고 시점에 남아 있던 인원이지 졸업자가 아니며, 초기 조선교육 전체의 취업률이나 사망률로 일반화할 수 없습니다. [10]
 
+### 1875년 예신호 제작: 선체·증기기관 설계 업무
+
+1874년 작업부서 배치 이후의 실제 기술활동도 확인됩니다. Li(2020, p. 23)는 정일창(丁日昌)의 1876년 상주문을 인용하여, 1875년 착수한 소형 목조 선박 예신(藝新, Yixin)의 제작을 첫 조선학교 교육생 집단이 주도했다고 설명합니다. 오덕장(吳德章), 나진록(羅臻祿), 유학시(遊學詩)는 선체 설계도를 작성했고 왕교년(汪喬年)은 증기기관 설계도를 작성했습니다. 교육을 받아 현장에 배치된 인력이 실제 생산의 설계 업무를 수행한 사례입니다. 다만 당시 선박의 기술적 수준과 해외 설계·부품 의존 문제는 별도로 살펴야 합니다. 특정 사례가 전체 교육생의 기술자립을 입증하지는 않습니다. [11] [2]
+
+### 1877년 이후 유럽 유학과 귀국 후 경력
+
+조선기관은 교육생의 후속 학습도 추진했습니다. Li(2020, pp. 25–26, 29)에 따르면 첫 유학단은 1877년 3월 유럽으로 파견되었고, 첫 집단의 다수는 귀국 후 푸저우 조선기관의 생산부서 책임자 또는 학교 교원으로 활동했습니다. 19세기 조선교육의 의미는 처음 배운 기술을 현장에서 사용하는 것뿐 아니라 추가 학습을 거쳐 기술관리와 후속 인력양성을 담당하는 경력경로를 형성했다는 데 있습니다. 이 기록은 첫 유학단의 경력에 관한 후대 연구이며 모든 선정학당 학생의 장기 취업성과를 나타내는 것은 아닙니다. [12] [2]
+
 ### 산업과 교육의 관계 및 성과 범위
 
-조선소 자체가 교육의 수요처이자 실습장이자 주요 인력 배치처였다는 점에서 호주의 초기 성인 강연·교육기관과 차이가 있습니다. 그러나 기술사 연구는 당시 조선기관이 유럽의 선진 설계와 기술·부품에 계속 의존하고, 다른 근대 산업으로 이동할 수 있는 기회에도 제약이 있었다고 설명합니다. 지켈의 보고서는 해당 사업을 운영한 책임자의 자체 평가라는 성격도 고려해야 합니다. 따라서 특정 인력의 실제 업무 배치와 국가 산업 전반의 기술 자립·취업성과는 구별하겠습니다. [5] [8] [2]
+조선소 자체가 기술교육의 수요처이자 실습장, 주요 인력 배치처였다는 점에서 호주의 초기 성인 강연·교육기관과 차이가 있습니다. 1874년 지켈 보고서는 실제 교육생의 배치를 기록하고, 2020년 역사연구는 1875년 실제 설계업무와 이후 유학·귀국 경력까지 추적합니다. 동시에 초기 입학생의 탈락, 유럽 설계·기술 및 자재 의존이라는 제약도 존재했습니다. 특정 인력의 기술적 진출과 교육기회, 장기 산업의 기술자립을 함께 살펴보아야 합니다. [5] [8] [11] [12] [2]
 
 #### 주석
 
 [1] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
 
-[2] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · pp. 23–24, 29–30 · https://doi.org/10.3724/SP.J.1461.2020.02001
+[2] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · pp. 23–24, 29–30 · https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=29
 
 [3] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 21 · PDF p. 24 · https://archive.org/details/foochowarsenala00giqugoog/page/n23/mode/2up
 
@@ -369,6 +377,10 @@ NSW는 New South Wales(뉴사우스웨일스주)입니다. TAFE NSW는 1833년 �
 [9] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. · 别具特色的艺圃 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
 
 [10] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 20 · PDF p. 23 · https://archive.org/details/foochowarsenala00giqugoog/page/n22/mode/2up
+
+[11] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · p. 23 · PDF p. 23 · https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=23
+
+[12] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · p. 29 · PDF p. 29 · https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=29
 
 ---
 
@@ -1016,15 +1028,15 @@ RII21222는 Certificate II in Autonomous Workplace Operations라는 호주의 �
 
 ### 학습기회: 초기 교육에서 계속교육까지
 
-호주의 1944년 재건훈련은 제대군인 등의 직업 복귀, 1974~1975년 캉간 개혁 및 법제화는 계속교육과 공공교육의 접근 확대, 최근 Free TAFE는 비용 부담 완화라는 문제를 다룹니다. 중국의 1996년 법은 취업 전·견습·재직·전환훈련을 포괄하고, 2022년 법은 학교 단계 이후의 진학과 직업발전 기회를 다룹니다. 교육을 받을 권리와 실제 접근·참여를 구별하여 비교합니다. [6] [7] [8] [9] [10] [11]
+초기 호주의 기계공교육기관은 기능공을 대상으로 교육을 계획했으나 실제 기능공 참여가 제한적이었습니다. 중국 선정학당은 조선 과정의 두 모집 집단 105명 중 1874년 초 39명만 남았다는 기록이 있어 교육을 받는 기회와 교육을 계속할 수 있는 조건의 차이가 나타났습니다. 이후 호주의 1944년 재건훈련, 1974~1975년 캉간 개혁과 법제화, 최근 Free TAFE는 성인의 계속교육 및 교육비·시설에 대한 접근 문제를 각기 다룹니다. 중국의 1996년 법은 취업 전·견습·재직·전환훈련을 포괄하고 2022년 법은 진학과 직업발전의 기회를 규정합니다. 이 사건들이 초기 기관의 한계에서 직접 유발되었다고 단정할 수는 없지만, 서로 다른 역사적 조건에서 산업인력 양성의 목적과 실제 학습 참여·지속의 조건이 중요한 과제로 나타났다는 점을 비교할 수 있습니다. [6] [7] [8] [9] [10] [11] [12] [13] [14]
 
 ### 교육내용과 방법: 산업의 요구와 일터 연결
 
-호주의 산업별 역량기준과 훈련패키지는 직무능력을 교육에 반영하려는 방법이며, 견습은 기업의 일터훈련과 기관의 교육을 연결합니다. 중국의 충칭 협력사업은 역량 기반 교육과정, 교원의 산업체 연수, 학생 일터훈련 확대를 보고하였고 ICC의 운영 제약도 확인되었습니다. 현대학도제와 공동 실습시설은 학교와 기업의 교육활동을 연결하는 별도의 제도적 방식입니다. [12] [13] [14] [15] [16] [5]
+호주의 초기 기관은 과학·기술의 응용교육을, 이후의 산업별 역량기준과 훈련패키지는 직무에 필요한 능력을 교육내용에 반영하려 했습니다. 중국 선정학당의 실제 작업장 배치와 1875년 설계 업무, 첫 유학단의 귀국 후 경력은 교육과 생산·계속학습의 연결을 보여줍니다. 2000년대 충칭 협력사업은 교육과정 개발, 교원 산업체 연수 및 학생 일터훈련 확대를 기록했고 산업계 조정위원회의 운영 제약도 드러냈습니다. 현대학도제와 공동 실습시설은 학교·기업의 교육활동을 연결하는 별도의 제도적 방식입니다. 초기와 현대의 교육내용 및 제도는 다르지만 산업기술을 실제 교육과 일터 경험에 연결해야 한다는 문제를 반복해서 확인할 수 있습니다. [15] [16] [17] [18] [19] [20] [21] [22] [23] [5]
 
 ### 공통의 역사적 과제
 
-산업수요, 교육 제공주체의 운영조건, 개인의 학습기회가 함께 조정되어야 새로운 산업기술에 대응한 교육이 실제로 제공될 수 있습니다. 이는 여러 시기의 사료와 사례를 종합한 비교 결과입니다. 어느 국가의 교육훈련이 더 우수한지, 어떤 하나의 정책이 숙련 향상을 일으켰는지까지 검증한 결과는 아닙니다.
+종합하면 국가·기업·교육기관의 역할 조정, 필요한 직업능력의 교육, 교육에 참여하고 학습을 지속할 수 있는 조건이 직업교육훈련 역사에서 반복적으로 등장합니다. 호주의 공공 계속교육과 중국의 생산기관·학교 연결은 서로 다른 역사적 조건에서 나타난 대응입니다. 이러한 비교는 한국의 산업기술 변화에 대응한 교육훈련의 역사적 연구 질문으로 이어집니다.
 
 #### 주석
 
@@ -1038,27 +1050,41 @@ RII21222는 Certificate II in Autonomous Workplace Operations라는 호주의 �
 
 [5] Ministry of Education of the People’s Republic of China. (2015, June 30). 教育部关于深入推进职业教育集团化办学的意见 [Opinions on advancing grouped vocational education provision] (教职成〔2015〕4号). · 2015년 지침, 제13항 · https://www.moe.gov.cn/srcsite/A07/zcs_zhgg/201507/t20150714_193833.html
 
-[6] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 18 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+[6] Petrow, S. (2006). Mechanics' institutes. In The companion to Tasmanian history. Centre for Tasmanian Historical Studies, University of Tasmania. · 본문 Mechanics’ Institutes · https://www.utas.edu.au/library/companion_to_tasmanian_history/M/Mechanics%20Institutes.htm
 
-[7] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 26 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+[7] Freyne, C. (2010). The school of arts movement. Dictionary of Sydney. · A makeshift mechanics’ institute at sea; Top-down or bottom-up? · https://dictionaryofsydney.org/entry/the_school_of_arts_movement
 
-[8] Technical and Further Education Commission Act 1975 (Cth) No. 42, ss. 3, 6–7 (Austl.). · 제7조 제2항 (b) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
+[8] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 20 · PDF p. 23 · https://archive.org/details/foochowarsenala00giqugoog/page/n22/mode/2up
 
-[9] Department of Employment and Workplace Relations. (n.d.-a). Free TAFE. Retrieved November 27, 2026, from · Ongoing Free TAFE · https://www.dewr.gov.au/skills-reform/free-tafe
+[9] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 18 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[10] Vocational Education Law of the People’s Republic of China, Presidential Order No. 69 (1996). · 제14조 · 공식 영문판 · https://en.moe.gov.cn/documents/laws_policies/201506/t20150626_191390.html
+[10] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 26 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[11] Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). · 제53조 · https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
+[11] Technical and Further Education Commission Act 1975 (Cth) No. 42, ss. 3, 6–7 (Austl.). · 제7조 제2항 (b) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
 
-[12] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 97 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+[12] Department of Employment and Workplace Relations. (n.d.-a). Free TAFE. Retrieved November 27, 2026, from · Ongoing Free TAFE · https://www.dewr.gov.au/skills-reform/free-tafe
 
-[13] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 24 · Teaching and Learning Outcomes · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=25
+[13] Vocational Education Law of the People’s Republic of China, Presidential Order No. 69 (1996). · 제14조 · 공식 영문판 · https://en.moe.gov.cn/documents/laws_policies/201506/t20150626_191390.html
 
-[14] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 25, 상단 표 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=26
+[14] Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). · 제53조 · https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
 
-[15] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 16, Design Assumption 7 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=17
+[15] University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen's Land Mechanics' Institution (1843) [Repository record]. · 소장자료 해설 Abstract (1843년 도서목록 서지와 구별) · https://eprints.utas.edu.au/23823/
 
-[16] Ministry of Education of the People’s Republic of China. (2014, August 25). 教育部关于开展现代学徒制试点工作的意见 [Opinions on piloting modern apprenticeship] (教职成〔2014〕9号). · 2014년 시범 지침, 기본 원칙 · https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
+[16] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 97 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+
+[17] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 19 · PDF p. 22 · https://archive.org/details/foochowarsenala00giqugoog/page/n21/mode/2up
+
+[18] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · p. 23 · PDF p. 23 · https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=23
+
+[19] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · p. 29 · PDF p. 29 · https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=29
+
+[20] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 24 · Teaching and Learning Outcomes · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=25
+
+[21] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 25, 상단 표 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=26
+
+[22] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 16, Design Assumption 7 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=17
+
+[23] Ministry of Education of the People’s Republic of China. (2014, August 25). 教育部关于开展现代学徒制试点工作的意见 [Opinions on piloting modern apprenticeship] (教职成〔2014〕9号). · 2014년 시범 지침, 기본 원칙 · https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
 
 ---
 
@@ -1184,7 +1210,7 @@ Trevor, W. C. (1869). The Sydney Mechanics’ School of Arts, Pitt Street [Photo
 
 UNESCO. (2015). Recommendation concerning technical and vocational education and training (TVET). https://www.unesco.org/en/legal-affairs/recommendation-concerning-technical-and-vocational-education-and-training-tvet?hub=249867
 
-University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen's Land Mechanics' Institution (1842) [Repository record]. https://eprints.utas.edu.au/23823/
+University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen's Land Mechanics' Institution (1843) [Repository record]. https://eprints.utas.edu.au/23823/
 
 Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
 
