@@ -1,6 +1,6 @@
 # 호주·중국 직업교육훈련의 역사
 
-슬라이드별 상세 학습·발표 스크립트. 문단별 번호는 장표별 원문 주석이며 발표자가 필요한 부분을 선택하여 활용합니다.
+슬라이드별 상세 학습 대본 · 번호 주석
 
 ## 01. 직업교육 관련 학술단체의 역사
 
@@ -258,97 +258,157 @@ NSW는 New South Wales(뉴사우스웨일스주)입니다. TAFE NSW는 1833년 �
 
 ---
 
-## 08. 근대 기술교육기관의 기원과 형성 배경
+## 08. 근대 기술교육기관의 형성과 산업인력 양성
 
-### 호바트·시드니 기계공교육기관
+### 호주: 설립 배경과 교육대상
 
-Mechanics' Institute는 산업 현장에서 일하는 사람에게 과학·기술 지식과 교양교육을 제공하려는 영국의 노동자 교육운동에서 발전한 기관 유형입니다. 호주에서는 1827년 호바트, 1833년 시드니에 이러한 기관이 설립되었습니다. '기계공교육기관'이라는 번역은 명칭의 역사적 맥락을 반영한 것이며 현대의 기계공학 전문대학만을 의미하지 않습니다. 식민지별 기술교육의 전통은 주별 공공기술교육기관 발전과 연결됩니다. [1] [2]
+1827년 호바트와 1833년 시드니의 기계공교육기관은 영국의 노동자 교육운동을 바탕으로 당시 직업을 가지고 일하는 기능공·장인에게 과학 지식과 교양을 제공하려 했습니다. 오늘날의 기계공학 전문학교와 달리 도서관·강연·수업을 제공하는 성인교육기관이었습니다. 1831년 호주로 이주하던 스코틀랜드 출신 목수·석공·대장장이 등은 시드니의 대학 건축을 위해 모집되어 항해 중 교육을 받았습니다. 일부는 1833년 시드니 기관의 설립 활동에도 참여하였습니다. [1] [2] [3]
 
-### 양무운동과 푸저우 조선기관
+### 호주: 교육내용과 산업 활용
 
-양무운동(洋務運動)은 19세기 후반 청이 군사·산업의 현대화를 위해 서구 기술과 제도를 선택적으로 도입하려 했던 움직임입니다. 선박의 제작·운항, 기계와 설비의 운용 등을 위해 관련 기술을 교육하는 기관이 등장했습니다. 푸저우는 조선시설과 기술교육이 결합된 대표 사례입니다. 영국의 노동자 교육 전통을 수용한 호주와 국가의 군사·산업 역량을 강화하려 한 중국은 설립 배경에서 차이를 보입니다. [3] [4]
+호바트의 교육계획에는 산술·대수·기하·삼각법과 이를 건축, 측량, 항해에 적용하는 학습이 포함되었습니다. 과학·응용역학과 함께 교양교육도 이루어졌습니다. 이러한 지식은 건설·조선·기계 관련 직무에 활용될 수 있었으나 초기 기관의 개별 학생이 교육을 마친 뒤 어느 회사에 취업했는지를 보여주는 기록은 확인하지 못했습니다. 재직 기능공의 지식 향상과 직업 활동의 연결이라는 관점으로 읽는 것이 정확합니다. [3] [2]
 
-### 사진 사료: 1869년과 1867~1871년경
+### 호주: 교육기회의 제약과 후속 변화
 
-왼쪽 사진은 1869년 시드니 기계공교육기관으로 NSW 주립도서관 소장 자료입니다. 1833년 창립 당시 사진은 아닙니다. 오른쪽은 캐나다 건축센터(CCA, Canadian Centre for Architecture) 소장 푸저우 조선기관 전경으로 1867~1871년경 촬영되었습니다. 기관과 시설의 존재 및 공간적 배경을 확인할 수 있으며, 설립 목적과 교육과정은 별도의 문서·역사연구로 확인해야 합니다. [5] [6]
+당초 기능공을 주요 대상으로 삼았지만 실제 호바트의 기능공 참여는 낮았고 시드니에서는 상인·사무원 등 중산층 회원이 확대되었습니다. 일하는 사람에게 교육을 제공한다는 목표와 실제 참여의 차이가 생겼습니다. 호바트 기관은 1871년 재정난과 지지 감소로 폐쇄되었습니다. 시드니에서는 산업화에 따라 보다 실용적인 교육 수요가 커져 1878년 실험실 수업 개시, 1879년 기술·노동자대학 공식 개교, 1883년 주정부 인수로 이어졌습니다. [4] [2] [5]
+
+### 중국: 설립 배경과 교육대상
+
+청말 양무운동은 서구 군사·산업기술을 도입하여 국가의 역량을 강화하려는 움직임이었습니다. 푸저우 조선기관의 교육조직은 1866년 창립과 1867년 개학을 거쳐 조선·항해에 필요한 전문인력을 양성했습니다. 청소년을 대상으로 조선·항해·제도 과정을 운영했고, 1868년에는 15~18세 견습생을 대상으로 예포(艺圃)를 운영하였습니다. 과거제가 주류였던 당시에는 서학 교육의 지원자 모집이 쉽지 않았다는 지역사 기록도 있습니다. [6] [7] [8] [9]
+
+### 중국: 교육내용·산업 배치·교육기회
+
+조선 및 항해 과정에서는 외국어와 수학·물리학, 실제 조선·항해 기술을 가르쳤고, 제도 과정에서는 작업 도면 작성, 견습 과정에서는 주간 공장 작업과 이론수업을 결합했습니다. 교육기관은 조선소의 기술관리자, 선박 운항 및 기관 담당 인력, 기능공을 공급하는 목적을 가지고 있었습니다. 1874년 보고서에서 실제 작업부서 배치와 선박 근무 기록을 확인할 수 있지만 엄격한 선발과 중도 이탈도 발생했습니다. 다음 장표에서 구체적인 인력 배치를 살펴보겠습니다. [10] [11] [12] [13]
+
+### 사진 사료와 비교의 의미
+
+왼쪽은 1869년 시드니 기계공교육기관, 오른쪽은 1867~1871년경 푸저우 조선기관의 전경입니다. 두 사진은 교육기관과 생산시설의 공간적 배경을 보여줍니다. 호주의 초기 기관은 기존 직업인의 지식 및 교양 향상과 교육 접근이 주요 과제였고, 중국은 조선소·해군에 필요한 전문인력의 양성과 배치가 주요 과제였습니다. 두 나라의 교육대상·교육내용·산업과의 연결·학습기회를 같은 기준에서 비교하되 서로 다른 자료로 계산한 취업률을 비교하지 않습니다. [14] [15] [4] [10]
 
 #### 주석
 
 [1] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 11 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[2] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 11 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+[2] Freyne, C. (2010). The school of arts movement. Dictionary of Sydney. · A makeshift mechanics’ institute at sea; Top-down or bottom-up? · https://dictionaryofsydney.org/entry/the_school_of_arts_movement
 
-[3] Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. https://doi.org/10.1007/s12186-025-09368-3 · pp. 1, 15, 17 · https://doi.org/10.1007/s12186-025-09368-3
+[3] University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen's Land Mechanics' Institution (1842) [Repository record]. · 소장자료 해설 Abstract · https://eprints.utas.edu.au/23823/
 
-[4] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
+[4] Petrow, S. (2006). Mechanics' institutes. In The companion to Tasmanian history. Centre for Tasmanian Historical Studies, University of Tasmania. · 본문 Mechanics’ Institutes · https://www.utas.edu.au/library/companion_to_tasmanian_history/M/Mechanics%20Institutes.htm
 
-[5] Trevor, W. C. (1869). The Sydney Mechanics’ School of Arts, Pitt Street [Photograph]. State Library of New South Wales. · 1869년 촬영 · NSW 주립도서관 · https://commons.wikimedia.org/wiki/File:School_of_Arts,_Sydney_1869.jpg
+[5] Dunn, M. (2011). Technical and Working Men's College. Dictionary of Sydney. · The college opens; The government takes over · https://dictionaryofsydney.org/index.php/entry/technical_and_working_mens_college
 
-[6] Panorama of the Foochow Arsenal [Photograph]. (ca. 1867–1871). Canadian Centre for Architecture. · 1867~1871년경 · CCA 소장 · https://commons.wikimedia.org/wiki/File:Foochow_Arsenal.jpg
+[6] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
+
+[7] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. · 求是堂艺局开创 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
+
+[8] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 22 · PDF p. 25 · https://archive.org/details/foochowarsenala00giqugoog/page/n24/mode/2up
+
+[9] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. · 别具特色的艺圃 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
+
+[10] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 19 · PDF p. 22 · https://archive.org/details/foochowarsenala00giqugoog/page/n21/mode/2up
+
+[11] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 32 · PDF p. 35 · https://archive.org/details/foochowarsenala00giqugoog/page/n34/mode/2up
+
+[12] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 20 · PDF p. 23 · https://archive.org/details/foochowarsenala00giqugoog/page/n22/mode/2up
+
+[13] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · pp. 23–24, 29–30 · https://doi.org/10.3724/SP.J.1461.2020.02001
+
+[14] Trevor, W. C. (1869). The Sydney Mechanics’ School of Arts, Pitt Street [Photograph]. State Library of New South Wales. · 1869년 촬영 · NSW 주립도서관 · https://commons.wikimedia.org/wiki/File:School_of_Arts,_Sydney_1869.jpg
+
+[15] Panorama of the Foochow Arsenal [Photograph]. (ca. 1867–1871). Canadian Centre for Architecture. · 1867~1871년경 · CCA 소장 · https://commons.wikimedia.org/wiki/File:Foochow_Arsenal.jpg
 
 ---
 
-## 09. 푸저우 선정학당과 근대 조선기술 교육
+## 09. 푸저우 선정학당의 교육과정과 인력 진출
 
-### 1866년 창립·1867년 개학
+### 교육대상과 네 교육경로
 
-선정학당(船政学堂)은 청말 푸저우 조선기관에 설치된 근대 조선·항해 기술교육기관입니다. 푸저우시가 공개한 《선정지》의 기록에 따르면 1866년 공사 착수와 학생 모집이 이루어졌고 이듬해 정식 개학했습니다. 1866년 창립과 1867년 개학이라는 두 연도를 구별하면 서로 다른 역사 서술을 이해할 수 있습니다. [1] [2]
+푸저우 선정학당은 1866년 설립되어 1867년 개학했습니다. 조선기관의 교육조직은 전학당(前学堂) 조선 과정, 후학당(后学堂)의 항해·기관 운용 과정, 회사원(绘事院, 공학제도 교육·설계부서), 예포(艺圃, 견습교육) 등으로 분화했습니다. 하나의 교육조직이 기술관리자, 운항 인력, 도면 작성 인력 및 숙련 기능공이라는 서로 다른 과업의 인력을 양성하는 체계를 형성한 것입니다. [1] [2] [3] [4]
 
-### 프랑스어 조선 과정
+### 전학당: 조선기술과 실제 작업부서 배치
 
-프랑스어 과정은 선박을 설계하고 건조하는 기술을 배우는 교육입니다. 외국인 기술자와 전문교재를 활용하기 위해 언어를 배웠고, 수학은 크기와 수량의 계산, 물리는 힘·압력·열의 이해, 제도는 설계도를 이해하고 그리는 기초로 기능했습니다. 이를 조선 관련 기술과 연결하는 과정이었습니다. 개별 교과의 실제 세부 수업은 후대 연구에서 확인된 범위로 설명합니다. [3]
+프랑스어로 조선기술과 수학·물리·제도를 가르쳤고 이론교육을 기관 제작과 선체 건조에 결합했습니다. 1874년 지켈(Prosper Giquel) 보고서 19쪽은 조선 과정의 상위 두 반 14명을 구체적으로 기록합니다. 6명은 기관 조립 작업장, 6명은 선체 관련 목공 작업장, 1명은 건강상의 이유로 교사 보조, 1명은 정밀시계 작업장에 배치되었습니다. 이는 추정 진출 분야가 아니라 보고서에 기록된 당시 업무 배치입니다. [5] [6]
 
-### 영어 항해 과정
+### 후학당: 항해 이론·실습선과 선박기관 운용
 
-영어 과정은 선박을 운용할 인력을 위한 항해교육입니다. 수학과 지리·천문은 위치와 항로를 계산하고 이해하는 데 필요한 기초지식이었습니다. 조선 과정과 항해 과정은 선박을 만드는 일과 운항하는 일이라는 서로 다른 직업적 과업에 대응한 교육내용의 구분입니다. [3]
+영어 항해 과정은 산술·대수·기하·천문·지리 및 항해 계산을 교육했습니다. 1871년 5월 보고에서 이론 항해 과정 23명이 이수했고 20명이 실습선에 승선했으며, 나머지 3명은 건강상의 이유로 승선하지 못해 교사 보조와 번역 등의 역할을 맡았습니다. 별도의 영어 기관 운용 과정은 이미 상하이·홍콩 등의 공장에서 일한 청년을 대상으로 영어, 수학, 기관 지식과 실습을 가르쳤습니다. 1874년 보고서에는 이 기관 과정 학생 14명이 이미 조선기관의 선박에서 근무하였다고 기록합니다. 두 과정의 수치는 각각 이론 이수·실습 참여 및 실제 선박 근무의 기록이지 동일한 졸업자 수가 아닙니다. [7] [8]
 
-### 1874년부터 기관·선체 제작 실습
+### 회사원: 제도교육과 조선 과정으로의 이동
 
-Yang과 Zheng의 2025년 연구는 1874년부터 조선 과정 학생이 프랑스인 기술자의 지도 아래 실제 기관 제작(engine building)과 선체 건조(hull construction) 등 작업에 참여해야 했다고 설명합니다. 외국어와 이론을 실제 생산과업에 연결한 교육방법을 보여줍니다. 이 연구는 당시 원문을 활용한 후대 역사연구이며, 화면의 조선소 전경 사진만으로 학생의 실습을 입증하는 것은 아닙니다. [4] [2]
+회사원은 선박·기계의 제작에 필요한 도면을 작성하는 인력을 양성하기 위한 조직입니다. 산술·기하·제도와 기관의 구성 및 부품의 도면 작성, 작업장 체험을 결합하였습니다. 지켈 보고서에는 제도학교 상위 반의 학생 10명이 조선 과정으로 이동한 기록이 나타납니다. 제도 과정에서 상위 기술교육으로 이어지는 학습경로가 실제로 존재했음을 보여줍니다. 모든 제도 과정 이수자의 취업처를 확인한 것은 아닙니다. [3]
+
+### 예포: 견습 기능공과 작업반장
+
+예포는 조선소의 실제 생산 작업에 참여하는 견습생의 기술을 기르기 위한 과정입니다. 15~18세 청소년 등이 낮에는 작업장에서 배우고 밤에는 학교에서 이론교육을 받는 구조였습니다. 1874년 보고서는 산술·기하·제도와 기관의 부품 계산을 실제 작업과 연결하고, 상위 반 견습생 중 작업반장 후보로 발전할 수 있는 사람이 있었다고 평가합니다. 지역사 해설은 교육에 합격한 사람이 작업반장이나 정식 기능공이 되거나 전학당으로 진학하는 경로를 설명합니다. 실제 승진·고용의 전체 인원은 이 자료만으로 확정하지 않습니다. [4] [9]
+
+### 교육기회의 한계: 입학 105명 중 39명 잔류
+
+1874년 보고서 20쪽은 조선 과정에 들어온 105명 가운데 39명만 남았다고 기록합니다. 6명은 사망했고 60명은 교육과정을 따라가기 어렵다는 이유로 퇴교하였다고 보고했습니다. 외국어, 수학, 물리와 조선기술을 단기간에 함께 습득하는 과정의 부담 및 당시 교육체제의 선발 방식을 보여줍니다. 39명은 보고 시점에 남아 있던 인원이지 졸업자가 아니며, 초기 조선교육 전체의 취업률이나 사망률로 일반화할 수 없습니다. [10]
+
+### 산업과 교육의 관계 및 성과 범위
+
+조선소 자체가 교육의 수요처이자 실습장이자 주요 인력 배치처였다는 점에서 호주의 초기 성인 강연·교육기관과 차이가 있습니다. 그러나 기술사 연구는 당시 조선기관이 유럽의 선진 설계와 기술·부품에 계속 의존하고, 다른 근대 산업으로 이동할 수 있는 기회에도 제약이 있었다고 설명합니다. 지켈의 보고서는 해당 사업을 운영한 책임자의 자체 평가라는 성격도 고려해야 합니다. 따라서 특정 인력의 실제 업무 배치와 국가 산업 전반의 기술 자립·취업성과는 구별하겠습니다. [5] [8] [2]
 
 #### 주석
 
 [1] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
 
-[2] Panorama of the Foochow Arsenal [Photograph]. (ca. 1867–1871). Canadian Centre for Architecture. · 1867~1871년경 · CCA 소장 · https://commons.wikimedia.org/wiki/File:Foochow_Arsenal.jpg
+[2] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · pp. 23–24, 29–30 · https://doi.org/10.3724/SP.J.1461.2020.02001
 
-[3] Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. https://doi.org/10.1007/s12186-025-09368-3 · p. 17 (조선·항해 과정의 교육내용과 실습) · https://doi.org/10.1007/s12186-025-09368-3
+[3] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 21 · PDF p. 24 · https://archive.org/details/foochowarsenala00giqugoog/page/n23/mode/2up
 
-[4] Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. https://doi.org/10.1007/s12186-025-09368-3 · PDF p. 17 · https://doi.org/10.1007/s12186-025-09368-3
+[4] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 22 · PDF p. 25 · https://archive.org/details/foochowarsenala00giqugoog/page/n24/mode/2up
+
+[5] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 19 · PDF p. 22 · https://archive.org/details/foochowarsenala00giqugoog/page/n21/mode/2up
+
+[6] Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. https://doi.org/10.1007/s12186-025-09368-3 · PDF p. 17 · https://doi.org/10.1007/s12186-025-09368-3
+
+[7] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 30 · PDF p. 33 · https://archive.org/details/foochowarsenala00giqugoog/page/n32/mode/2up
+
+[8] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 32 · PDF p. 35 · https://archive.org/details/foochowarsenala00giqugoog/page/n34/mode/2up
+
+[9] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. · 别具特色的艺圃 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
+
+[10] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 20 · PDF p. 23 · https://archive.org/details/foochowarsenala00giqugoog/page/n22/mode/2up
 
 ---
 
 ## 10. 기술교육의 제도화와 직업교육 진흥단체
 
+### 1878~1883년 시드니 기술교육기관의 발전
+
+시드니 기계공교육기관은 산업의 기계화와 노동계·기술자 단체의 요구에 대응하여 더욱 실용적인 교육을 제공하는 노동자 기술대학을 발전시켰습니다. 1878년 화학실험실 수업이 시작되었고 1879년 5월 공식 개교했습니다. 1879년 478명, 1880년 1,198명의 등록 기록이 있으며, 산술·글쓰기뿐 아니라 화학·역학·기계제도·건축제도 등 여러 과목을 가르쳤습니다. 1883년 주정부가 기술교육 운영을 인수하는 흐름은 후속 주별 기술교육체제의 성립과 연결됩니다. 등록 건수는 취업 인원이 아닙니다. [1] [2]
+
 ### 1899년 Fink 위원회와 주별 기술교육
 
-Fink Commission(핑크 위원회)은 1899년 호주 빅토리아주에서 기술교육의 개선과 확대 요구를 검토하기 위해 구성된 조사위원회입니다. 이후 다른 주의 조사도 기술교육과 학교교육의 관계를 다루었습니다. 지역별 기술교육의 형성은 전국 단일 체제로 즉시 통합되었다는 의미가 아니라 주정부별 교육행정의 발전을 보여줍니다. [1]
+Fink Commission(핑크 위원회)은 1899년 호주 빅토리아주에서 기술교육의 개선과 확대 요구를 검토하기 위해 구성된 조사위원회입니다. 이후 다른 주의 조사도 기술교육과 학교교육의 관계를 다루었습니다. 지역별 기술교육의 형성은 전국 단일 체제로 즉시 통합되었다는 의미가 아니라 주정부별 교육행정의 발전을 보여줍니다. [3]
 
 ### 1910년 서호주 도제생 교육과 제화학교
 
-도제훈련(apprenticeship)은 숙련된 직업인의 실제 작업에 참여하면서 직업에 필요한 기술을 익히는 교육방식입니다. 1910년 서호주의 결정에서는 도제생이 기술학교 수업을 받을 수 있도록 하고 고용주가 비용을 부담하는 방식이 나타났습니다. 왼쪽 1908~1909년 어스킨빌 제화학교 사진은 재단실에서 신발 제작에 필요한 본뜨기와 재료 재단을 배우는 모습을 보여줍니다. 이 두 자료는 학교의 기술교육과 기업의 견습이 서로 연결되는 역사적 배경입니다. [2] [3]
+도제훈련(apprenticeship)은 숙련된 직업인의 실제 작업에 참여하면서 직업에 필요한 기술을 익히는 교육방식입니다. 1910년 서호주의 결정에서는 도제생이 기술학교 수업을 받을 수 있도록 하고 고용주가 비용을 부담하는 방식이 나타났습니다. 왼쪽 1908~1909년 어스킨빌 제화학교 사진은 재단실에서 신발 제작에 필요한 본뜨기와 재료 재단을 배우는 모습을 보여줍니다. 이 두 자료는 학교의 기술교육과 기업의 견습이 서로 연결되는 역사적 배경입니다. [2] [4]
 
 ### 1902·1904·1913년 중국 학제
 
-학제는 학교의 종류, 교육단계와 수업연한 등을 조직하는 제도입니다. 1902년 임인학제(壬寅學制)는 청말의 근대 학제 시도였으나 본격적으로 시행되지 못했고, 1904년 계묘학제(癸卯學制)는 이를 수정하여 시행된 학제입니다. 중화민국 성립 이후 1912~1913년에는 임자·계축학제가 형성되었습니다. Yang과 Chia의 연구는 1902·1904·1913년의 직업교육제도 형성에서 일본의 제도를 선택적으로 수용한 과정을 분석합니다. 단순 복제보다는 각 시기의 중국 개혁 요구를 고려한 정책 수용이라는 의미입니다. [4] [5]
+학제는 학교의 종류, 교육단계와 수업연한 등을 조직하는 제도입니다. 1902년 임인학제(壬寅學制)는 청말의 근대 학제 시도였으나 본격적으로 시행되지 못했고, 1904년 계묘학제(癸卯學制)는 이를 수정하여 시행된 학제입니다. 중화민국 성립 이후 1912~1913년에는 임자·계축학제가 형성되었습니다. Yang과 Chia의 연구는 1902·1904·1913년의 직업교육제도 형성에서 일본의 제도를 선택적으로 수용한 과정을 분석합니다. 단순 복제보다는 각 시기의 중국 개혁 요구를 고려한 정책 수용이라는 의미입니다. [5] [6]
 
 ### 1917년 중화직업교육사
 
-중화직업교육사(中华职业教育社)는 황염배(黄炎培) 등의 교육·실업계 인사들이 1917년 상하이에서 창립한 직업교육 진흥단체입니다. 실업계는 상업·산업 등 경제활동에 종사하는 사람들을 뜻합니다. 교육과 실제 생산·사회생활의 관계를 개선하려는 활동이 이루어졌습니다. 오른쪽은 2021년 이 단체가 유엔에 제출한 설립 회고 자료이므로 1917년의 직접 촬영·작성 원사료로 해석하지 않습니다. 전주에 살펴본 연구학회와는 조직의 주요 기능이 다릅니다. 전후 산업화에서는 국가와 기업이 교육훈련을 제공하는 방식이 새롭게 정비됩니다. [6]
+중화직업교육사(中华职业教育社)는 황염배(黄炎培) 등의 교육·실업계 인사들이 1917년 상하이에서 창립한 직업교육 진흥단체입니다. 실업계는 상업·산업 등 경제활동에 종사하는 사람들을 뜻합니다. 교육과 실제 생산·사회생활의 관계를 개선하려는 활동이 이루어졌습니다. 오른쪽은 2021년 이 단체가 유엔에 제출한 설립 회고 자료이므로 1917년의 직접 촬영·작성 원사료로 해석하지 않습니다. 전주에 살펴본 연구학회와는 조직의 주요 기능이 다릅니다. 전후 산업화에서는 국가와 기업이 교육훈련을 제공하는 방식이 새롭게 정비됩니다. [7]
 
 #### 주석
 
-[1] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 14 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+[1] Dunn, M. (2011). Technical and Working Men's College. Dictionary of Sydney. · The college opens; The government takes over · https://dictionaryofsydney.org/index.php/entry/technical_and_working_mens_college
 
 [2] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · pp. 14–16 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[3] Bootmaking class in the pattern cutting and clicking room, Erskineville Bootmaking School [Photograph]. (1909). In A quarter century of technical education in New South Wales (p. 264). Government Printer. · 1909년 간행물 p. 264 · https://commons.wikimedia.org/wiki/File:Bootmaking_class_in_the_pattern_cutting_and_clicking_room,_Erskineville_Bootmaking_School_1909.png
+[3] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 14 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[4] Yang, Y., & Chia, Y.-T. (2024). Understanding educational policy transfer: An analysis of the Japanese influence on China’s vocational education. Compare: A Journal of Comparative and International Education, 54(8), 1271–1289. · 1902·1904·1913 학제 관련 본문 검색 결과 · https://doi.org/10.1080/03057925.2023.2204990
+[4] Bootmaking class in the pattern cutting and clicking room, Erskineville Bootmaking School [Photograph]. (1909). In A quarter century of technical education in New South Wales (p. 264). Government Printer. · 1909년 간행물 p. 264 · https://commons.wikimedia.org/wiki/File:Bootmaking_class_in_the_pattern_cutting_and_clicking_room,_Erskineville_Bootmaking_School_1909.png
 
-[5] 이경자, 노하영. (2023). 계묘학제가 중국 근대교육에 미친 영향. 동아시아고대학, 71, 187–214. · 초록: 1902 임인학제·1904 계묘학제·1912~1913 학제 · https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003005187
+[5] Yang, Y., & Chia, Y.-T. (2024). Understanding educational policy transfer: An analysis of the Japanese influence on China’s vocational education. Compare: A Journal of Comparative and International Education, 54(8), 1271–1289. · 1902·1904·1913 학제 관련 본문 검색 결과 · https://doi.org/10.1080/03057925.2023.2204990
 
-[6] National Association of Vocational Education of China. (2021). Building a path for the right to development through vocational education (A/HRC/48/NGO/29). United Nations. · p. 2 · https://digitallibrary.un.org/record/3937489/files/A_HRC_48_NGO_29-EN.pdf
+[6] 이경자, 노하영. (2023). 계묘학제가 중국 근대교육에 미친 영향. 동아시아고대학, 71, 187–214. · 초록: 1902 임인학제·1904 계묘학제·1912~1913 학제 · https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003005187
+
+[7] National Association of Vocational Education of China. (2021). Building a path for the right to development through vocational education (A/HRC/48/NGO/29). United Nations. · p. 2 · https://digitallibrary.un.org/record/3937489/files/A_HRC_48_NGO_29-EN.pdf
 
 ---
 
@@ -1034,7 +1094,7 @@ RII21222는 Certificate II in Autonomous Workplace Operations라는 호주의 �
 
 [4] Jobs and Skills Australia. (2025, August 14). Our Gen AI transition: Implications for work and skills (Final overarching report). · 인쇄 p. 7 · PDF p. 8, Executive summary · https://www.jobsandskills.gov.au/publications/our-gen-ai-transition-implications-work-and-skills
 
-## 참고문헌 45건
+## 참고문헌 52건
 
 Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. https://doi.org/10.22617/TCS220019-2
 
@@ -1062,13 +1122,23 @@ Department of Employment and Workplace Relations. (n.d.-a). Free TAFE. Retrieved
 
 Department of Employment and Workplace Relations. (n.d.-b). National Skills Agreement. Retrieved November 27, 2026, from https://www.dewr.gov.au/national-skills-agreement
 
+Dunn, M. (2011). Technical and Working Men's College. Dictionary of Sydney. https://dictionaryofsydney.org/index.php/entry/technical_and_working_mens_college
+
+Freyne, C. (2010). The school of arts movement. Dictionary of Sydney. https://dictionaryofsydney.org/entry/the_school_of_arts_movement
+
 Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
+
+Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
+
+Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. https://archive.org/details/foochowarsenala00giqugoog
 
 Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
 House of Representatives Standing Committee on Education and Employment. (2014, November 24). TAFE – An Australian asset [Video]. Parliament of Australia. https://www.aph.gov.au/Parliamentary_Business/Committees/House/Education_and_Employment/TAFE
 
 Jobs and Skills Australia. (2025, August 14). Our Gen AI transition: Implications for work and skills (Final overarching report). https://www.jobsandskills.gov.au/publications/our-gen-ai-transition-implications-work-and-skills
+
+Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. https://doi.org/10.3724/SP.J.1461.2020.02001
 
 Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
 
@@ -1092,6 +1162,8 @@ OECD. (1998). Pathways and participation in vocational and technical education a
 
 Panorama of the Foochow Arsenal [Photograph]. (ca. 1867–1871). Canadian Centre for Architecture. https://commons.wikimedia.org/wiki/File:Foochow_Arsenal.jpg
 
+Petrow, S. (2006). Mechanics' institutes. In The companion to Tasmanian history. Centre for Tasmanian Historical Studies, University of Tasmania. https://www.utas.edu.au/library/companion_to_tasmanian_history/M/Mechanics%20Institutes.htm
+
 South Metropolitan TAFE. (n.d.). 2025 VETDSS pathway opportunities [Course guide]. https://www.southmetrotafe.wa.edu.au/sites/default/files/2024-07/2025%20VETDSS%20bk_v10.pdf#page=63
 
 State Council of the People’s Republic of China. (2019, January 24). 国家职业教育改革实施方案 [National vocational education reform implementation plan] (国发〔2019〕4号). https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/201904/t20190404_376701.html
@@ -1111,6 +1183,8 @@ Tippett, P., & Simmons, V. (2007, November). Independent completion report: Aust
 Trevor, W. C. (1869). The Sydney Mechanics’ School of Arts, Pitt Street [Photograph]. State Library of New South Wales. https://commons.wikimedia.org/wiki/File:School_of_Arts,_Sydney_1869.jpg
 
 UNESCO. (2015). Recommendation concerning technical and vocational education and training (TVET). https://www.unesco.org/en/legal-affairs/recommendation-concerning-technical-and-vocational-education-and-training-tvet?hub=249867
+
+University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen's Land Mechanics' Institution (1842) [Repository record]. https://eprints.utas.edu.au/23823/
 
 Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
 
