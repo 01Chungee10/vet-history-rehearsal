@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "cache_tag": "study-images-20261130",
+  "cache_tag": "r017-20261130",
   "image_count": 46,
-  "linked_sources": 7,
+  "linked_sources": 9,
   "items": [
     {
       "slide": "03",
@@ -976,12 +976,12 @@
       }
     },
     {
-      "slide": "17",
-      "after": "speech-17-02",
+      "slide": "16",
+      "after": "speech-16-07",
       "evidence": "autonomous",
       "title": "자율 작업장 운영 과정 안내",
       "cue": "과정의 역량단위에서 데이터 활용, 의사소통·팀워크, 기능안전과 연결되는 내용을 찾아보세요. 자율설비가 운영되는 환경에서 사람이 배울 능력을 교육과정으로 제시한 자료입니다.",
-      "note": "note-17-02",
+      "note": "note-16-10",
       "source": "southtafe",
       "source_url": "https://www.southmetrotafe.wa.edu.au/sites/default/files/2024-07/2025%20VETDSS%20bk_v10.pdf#page=63",
       "source_ref": "South Metropolitan TAFE. (n.d.). 2025 VETDSS pathway opportunities [Course guide].",
@@ -996,12 +996,12 @@
       }
     },
     {
-      "slide": "17",
-      "after": "speech-17-03",
+      "slide": "16",
+      "after": "speech-16-08",
       "evidence": "robot",
       "title": "새 기술을 직업교육 전공으로",
       "cue": "휴머노이드 로봇·디지털트윈·차량인터넷 관련 전공명을 확인하세요. 새로운 산업기술을 공식 교육대상으로 편성하는 단계의 자료입니다.",
-      "note": "note-17-04",
+      "note": "note-16-12",
       "source": "cnrobot",
       "source_url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202607/t20260715_1443823.html",
       "source_ref": "Ministry of Education of the People’s Republic of China. (2026, July 16). 《职业教育专业目录》增补27个新专业 为经济社会高质量发展提供人才支撑 [Addition of 27 majors to the vocational education catalogue].",
@@ -1014,6 +1014,32 @@
         "kind": "html",
         "loc": "2026년 7월 16일 교육부 보도"
       }
+    },
+    {
+      "slide": "16",
+      "after": "speech-16-10",
+      "evidence": "ramc25",
+      "title": "TAFE Queensland, 2025",
+      "cue": "공식 웹 본문 대조 · 개소 및 제공 안내",
+      "note": "note-16-15",
+      "source": "ramc25",
+      "source_url": "https://tafeqld.edu.au/news-and-events/news/2025/robotics-and-advanced-manufacturing-centre-opened",
+      "source_ref": "TAFE Queensland. (2025). Robotics and Advanced Manufacturing Centre opened.",
+      "location": "2025년 7월 14일 학생 훈련 시작 안내, 로봇·자동화 교육시설 및 과정",
+      "image": null
+    },
+    {
+      "slide": "16",
+      "after": "speech-16-11",
+      "evidence": "chengdu26",
+      "title": "Chengdu Vocational & Technical College, 2026",
+      "cue": "공식 웹 본문 대조 · 학교 자체 보고, 교육효과 독립 검증 아님",
+      "note": "note-16-16",
+      "source": "chengdu26",
+      "source_url": "https://www.cdp.edu.cn/rgzn/info/1039/4711.htm",
+      "source_ref": "Chengdu Vocational & Technical College. (2026, October 22). 成职方案闪耀世界职教大会！我校牵头制定具身智能机器人数据标准 [Development of embodied-intelligence robot data competency standards].",
+      "location": "학생 산업기지 실습 및 기업 공동 직무능력기준 제정",
+      "image": null
     }
   ]
 }
