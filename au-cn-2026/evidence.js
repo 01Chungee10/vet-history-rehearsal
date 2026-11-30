@@ -20,6 +20,6 @@ document.addEventListener('click',e=>{
   requestAnimationFrame(()=>{card.scrollIntoView({block:'start',behavior:'instant'});const summary=card.querySelector('summary');if(summary)summary.focus({preventScroll:true})});
   return}
  const back=e.target.closest('button.back-to-explanation');
- if(back){const c=back.closest('details.reference-card');const el=c&&document.getElementById(c.dataset.returnTo||'');if(el){el.closest('.explanation')?.scrollIntoView({block:'start',behavior:'instant'});el.focus({preventScroll:true});c.classList.remove('highlight-note')}}
+ if(back){const c=back.closest('details.reference-card');const el=c&&document.getElementById(c.dataset.returnTo||'');if(el){el.closest('.spoken-paragraph,.explanation')?.scrollIntoView({block:'start',behavior:'instant'});el.focus({preventScroll:true});c.classList.remove('highlight-note')}}
 });
 })();
