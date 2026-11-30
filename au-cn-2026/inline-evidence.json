@@ -1,0 +1,1019 @@
+{
+  "schema": 1,
+  "cache_tag": "study-images-20261130",
+  "image_count": 46,
+  "linked_sources": 7,
+  "items": [
+    {
+      "slide": "03",
+      "after": "speech-03-01",
+      "evidence": "law22_scope",
+      "title": "직업교육의 법적 범위",
+      "cue": "중국 법 제2조에서 직업학교교육과 직업훈련을 함께 명시한 대목을 보세요. 발표에서 학교 밖 훈련까지 살펴보는 범위를 확인할 수 있습니다.",
+      "note": "note-03-02",
+      "source": "law22",
+      "source_url": "https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+      "source_ref": "Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022).",
+      "location": "제2조",
+      "image": {
+        "path": "evidence-r016/law22_scope.png",
+        "width": 413,
+        "height": 67,
+        "sha256": "8e832405c6d1feb8b5bf8376e4e0b1ba75e0a90304adb9f2986fbb1c6f35a8f5",
+        "kind": "html",
+        "loc": "제2조"
+      }
+    },
+    {
+      "slide": "05",
+      "after": "speech-05-02",
+      "evidence": "tafe_hist",
+      "title": "TAFE NSW가 설명하는 역사적 계보",
+      "cue": "기관 연혁의 1833년 항목을 보세요. 오늘날의 공공훈련기관이 시드니 기계공교육기관을 역사적 전신으로 설명하는 방식입니다.",
+      "note": "note-05-09",
+      "source": "tafehistory",
+      "source_url": "https://www.tafensw.edu.au/about/history",
+      "source_ref": "TAFE NSW. (n.d.-c). History of TAFE NSW. Retrieved November 27, 2026, from",
+      "location": "기관 공식 연혁, 1800s",
+      "image": {
+        "path": "evidence-r016/tafe_hist.png",
+        "width": 1180,
+        "height": 67,
+        "sha256": "6262e9874bd9af2eb43822efb6bc95890076b9e90785fe402bba8bba8674930e",
+        "kind": "html",
+        "loc": "기관 공식 연혁, 1800s"
+      }
+    },
+    {
+      "slide": "06",
+      "after": "speech-06-02",
+      "evidence": "sydney",
+      "title": "1869년 시드니 기계공교육기관",
+      "cue": "당시 교육기관의 건물과 도시 공간을 보세요. 사진의 촬영 시점은 1869년이며, 기관 설립연도인 1833년과 구별해 읽습니다.",
+      "note": "note-06-21",
+      "source": "sydneyphoto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:School_of_Arts,_Sydney_1869.jpg",
+      "source_ref": "Trevor, W. C. (1869). The Sydney Mechanics’ School of Arts, Pitt Street [Photograph]. State Library of New South Wales.",
+      "location": "1869년 촬영 · NSW 주립도서관",
+      "image": {
+        "path": "evidence-r016/sydney.jpg",
+        "width": 1400,
+        "height": 865,
+        "sha256": "cb7396313d72e0b812d2c0a85d7c75388bd4290dc16e34e74d4eb93ce7e5584b",
+        "kind": "photo",
+        "loc": "1869년 촬영 · NSW 주립도서관"
+      }
+    },
+    {
+      "slide": "06",
+      "after": "speech-06-02",
+      "evidence": "goozee_origin",
+      "title": "호바트·시드니 기관이 성립한 배경",
+      "cue": "숙련인력의 수요와 도제제도에 관한 설명에서 호바트·시드니의 교육기관으로 이어지는 부분을 읽어보세요. 기존 직업인에게 기술과 기초지식을 가르친 맥락을 확인할 수 있습니다.",
+      "note": "note-06-03",
+      "source": "goozee",
+      "source_url": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia",
+      "source_ref": "Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research.",
+      "location": "인쇄 p. 11 · PDF p. 11",
+      "image": {
+        "path": "evidence-inline/goozee_origin-context.webp",
+        "width": 1601,
+        "height": 1159,
+        "sha256": "fece68093044bafe355147f6e74738377e0a9ace22db5c2689f2d6cbaa0746af",
+        "kind": "pdf",
+        "loc": "인쇄 p. 11 · PDF p. 11"
+      }
+    },
+    {
+      "slide": "06",
+      "after": "speech-06-04",
+      "evidence": "li_navy_context",
+      "title": "근대 군함을 자체 건조하려는 목표",
+      "cue": "근대 함선을 독자적으로 건조하려 했다는 연구의 설명을 읽어보세요. 조선·항해 인력을 교육해야 했던 국가적 목적과 연결됩니다.",
+      "note": "note-06-11",
+      "source": "li20",
+      "source_url": "https://doi.org/10.3724/SP.J.1461.2020.02001",
+      "source_ref": "Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34.",
+      "location": "p. 1",
+      "image": {
+        "path": "evidence-r016/li_navy_context.png",
+        "width": 1149,
+        "height": 110,
+        "sha256": "812dd0dc76b5b984125cc88a231e8938412024d0fd79c95ea9ee7d78cbe38427",
+        "kind": "pdf",
+        "loc": "p. 1"
+      }
+    },
+    {
+      "slide": "06",
+      "after": "speech-06-04",
+      "evidence": "foochow",
+      "title": "푸저우 조선기관의 실제 공간",
+      "cue": "조선·생산시설이 놓인 공간을 살펴보세요. 바로 앞 대본의 학교와 작업장 연결을 장소의 모습과 함께 이해할 수 있습니다.",
+      "note": "note-06-22",
+      "source": "foochowphoto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foochow_Arsenal.jpg",
+      "source_ref": "Panorama of the Foochow Arsenal [Photograph]. (ca. 1867–1871). Canadian Centre for Architecture.",
+      "location": "1867~1871년경 · CCA 소장",
+      "image": {
+        "path": "evidence-r016/foochow.jpg",
+        "width": 1800,
+        "height": 512,
+        "sha256": "ff90c1767e6e00d92a4b1b1f16f6571c26a9112173fa501bd47adcd707668bdc",
+        "kind": "photo",
+        "loc": "1867~1871년경 · CCA 소장"
+      }
+    },
+    {
+      "slide": "07",
+      "after": "speech-07-02",
+      "evidence": "giquel_placement",
+      "title": "조선학교 상위 두 반 14명의 배치",
+      "cue": "기관 조립 6명, 선체 목공 6명, 교사 보조와 크로노미터 작업장 각 1명이라는 배치를 따라 읽어보세요. 학교교육이 어떤 실제 업무로 이어졌는지 확인하는 기록입니다.",
+      "note": "note-07-08",
+      "source": "giquel74",
+      "source_url": "https://archive.org/details/foochowarsenala00giqugoog/page/n21/mode/2up",
+      "source_ref": "Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier.",
+      "location": "p. 19 · PDF p. 22",
+      "image": {
+        "path": "evidence-r016/giquel_placement.png",
+        "width": 794,
+        "height": 558,
+        "sha256": "9e7cec3c8178fe6ae3fa841c693bb43bb85c4f953ab6965b8fc0b46c6858f7ff",
+        "kind": "pdf",
+        "loc": "p. 19 · PDF p. 22"
+      }
+    },
+    {
+      "slide": "07",
+      "after": "speech-07-03",
+      "evidence": "giquel_navigation",
+      "title": "항해 이론과정에서 실습선으로",
+      "cue": "이론과정 이수 23명과 실습선에 승선한 20명을 구별해 보세요. 승선하지 못한 3명이 맡은 다른 역할도 같은 대목에 기록되어 있습니다.",
+      "note": "note-07-03",
+      "source": "giquel74",
+      "source_url": "https://archive.org/details/foochowarsenala00giqugoog/page/n32/mode/2up",
+      "source_ref": "Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier.",
+      "location": "p. 30 · PDF p. 33",
+      "image": {
+        "path": "evidence-r016/giquel_navigation.png",
+        "width": 786,
+        "height": 331,
+        "sha256": "7b31b098ea6e6aa54aba58fa7b7968cda3637731071a90a2f28ece04fb4ee9dd",
+        "kind": "pdf",
+        "loc": "p. 30 · PDF p. 33"
+      }
+    },
+    {
+      "slide": "07",
+      "after": "speech-07-03",
+      "evidence": "giquel_engines",
+      "title": "기관 운용 과정의 선상 근무",
+      "cue": "기관 운용 과정에 들어오기 전 공장 경험과 학생 14명의 선상 업무를 함께 보세요. 이 페이지의 14명은 앞의 조선학교 상위 두 반과 다른 집단입니다.",
+      "note": "note-07-04",
+      "source": "giquel74",
+      "source_url": "https://archive.org/details/foochowarsenala00giqugoog/page/n34/mode/2up",
+      "source_ref": "Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier.",
+      "location": "p. 32 · PDF p. 35",
+      "image": {
+        "path": "evidence-r016/giquel_engines.png",
+        "width": 767,
+        "height": 598,
+        "sha256": "edeaf846da286f526dff3b5a4e4dd64c2bf7a39d07eb03443c6754f8c0b63085",
+        "kind": "pdf",
+        "loc": "p. 32 · PDF p. 35"
+      }
+    },
+    {
+      "slide": "07",
+      "after": "speech-07-04",
+      "evidence": "giquel_design",
+      "title": "제도학교에서 길러내려던 능력",
+      "cue": "제작에 필요한 도면을 작성할 인력을 기른다는 목적을 먼저 읽어보세요. 이어지는 산술·기하·제도와 기관 부품의 설명을 대본의 교육내용과 대조할 수 있습니다.",
+      "note": "note-07-01",
+      "source": "giquel74",
+      "source_url": "https://archive.org/details/foochowarsenala00giqugoog/page/n23/mode/2up",
+      "source_ref": "Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier.",
+      "location": "p. 21 · PDF p. 24",
+      "image": {
+        "path": "evidence-r016/giquel_design.png",
+        "width": 804,
+        "height": 583,
+        "sha256": "a4e5c7c8f7a5bba99f24917ca558d7d8f06aca53527aaf2053fa5769ab201467",
+        "kind": "pdf",
+        "loc": "p. 21 · PDF p. 24"
+      }
+    },
+    {
+      "slide": "07",
+      "after": "speech-07-04",
+      "evidence": "giquel_apprentice",
+      "title": "조선소 작업과 아침·저녁 수업",
+      "cue": "주간 작업에 저녁 1시간 30분 수업을 결합하고 이후 아침 수업을 더한 부분을 보세요. 일과 이론교육을 어떤 시간 배치로 연결했는지 드러납니다.",
+      "note": "note-07-02",
+      "source": "giquel74",
+      "source_url": "https://archive.org/details/foochowarsenala00giqugoog/page/n24/mode/2up",
+      "source_ref": "Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier.",
+      "location": "p. 22 · PDF p. 25",
+      "image": {
+        "path": "evidence-r016/giquel_apprentice.png",
+        "width": 772,
+        "height": 509,
+        "sha256": "ee70eec86c4096407535ea48ca5c5382201faec697255c341dd978048ea3fbab",
+        "kind": "pdf",
+        "loc": "p. 22 · PDF p. 25"
+      }
+    },
+    {
+      "slide": "07",
+      "after": "speech-07-05",
+      "evidence": "giquel_report_date",
+      "title": "보고일: 1873년 11월 18일",
+      "cue": "본문 머리의 날짜를 먼저 확인하세요. 아래 잔류 인원과 앞의 작업장 배치는 이 보고 시점을 기준으로 읽습니다.",
+      "note": "note-07-13",
+      "source": "giquel74",
+      "source_url": "https://archive.org/details/foochowarsenala00giqugoog/page/n19/mode/2up",
+      "source_ref": "Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier.",
+      "location": "p. 17 · PDF p. 20",
+      "image": {
+        "path": "evidence-r016/giquel_report_date.png",
+        "width": 1105,
+        "height": 191,
+        "sha256": "d39506d8330410a0868f9932fbbdd3fcb47208894249811d9b8a0e0ffcbce512",
+        "kind": "pdf",
+        "loc": "p. 17 · PDF p. 20"
+      }
+    },
+    {
+      "slide": "07",
+      "after": "speech-07-05",
+      "evidence": "giquel_attrition",
+      "title": "입학생 105명 가운데 남아 있던 39명",
+      "cue": "입학생 105명, 잔류 39명, 사망 6명, 퇴교 60명의 관계를 원문에서 확인하세요. 기준은 1873년 11월 보고 당시 조선학교의 재학 상황입니다.",
+      "note": "note-07-07",
+      "source": "giquel74",
+      "source_url": "https://archive.org/details/foochowarsenala00giqugoog/page/n22/mode/2up",
+      "source_ref": "Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier.",
+      "location": "pp. 17, 20 · PDF pp. 20, 23",
+      "image": {
+        "path": "evidence-r016/giquel_attrition.png",
+        "width": 823,
+        "height": 252,
+        "sha256": "07db5eac476c12d0413ec18b7c2b69f453e4ce5a9f9027ebd1296a54e11f540e",
+        "kind": "pdf",
+        "loc": "pp. 17, 20 · PDF pp. 20, 23"
+      }
+    },
+    {
+      "slide": "07",
+      "after": "speech-07-06",
+      "evidence": "li_design1875",
+      "title": "교육생이 맡은 증기기관 설계",
+      "cue": "증기기관 설계도를 작성했다는 구절에 주목하세요. 앞에서 본 제도·수학·기관 교육이 후속 설계 업무와 연결되는 사례입니다.",
+      "note": "note-07-11",
+      "source": "li20",
+      "source_url": "https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=23",
+      "source_ref": "Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34.",
+      "location": "p. 23 · PDF p. 23",
+      "image": {
+        "path": "evidence-r016/li_design1875.png",
+        "width": 644,
+        "height": 65,
+        "sha256": "9edc8523537ab7939e9e495c9ce76cf73bb114b06ac307e14c6f82a5ad2f0b32",
+        "kind": "pdf",
+        "loc": "p. 23 · PDF p. 23"
+      }
+    },
+    {
+      "slide": "07",
+      "after": "speech-07-06",
+      "evidence": "li_returned",
+      "title": "귀국 후 생산 책임자와 교원으로",
+      "cue": "생산부서 책임자와 학교 교원이라는 후속 역할을 읽어보세요. 유학 경험이 생산 운영과 다음 인력의 교육으로 이어진 경로입니다.",
+      "note": "note-07-12",
+      "source": "li20",
+      "source_url": "https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=29",
+      "source_ref": "Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34.",
+      "location": "p. 29 · PDF p. 29",
+      "image": {
+        "path": "evidence-r016/li_returned.png",
+        "width": 1193,
+        "height": 65,
+        "sha256": "72c85fe7dc62882e676c7e26c597f15a8e7523ddc2853a9eadba4e4cc2e8b5d0",
+        "kind": "pdf",
+        "loc": "p. 29 · PDF p. 29"
+      }
+    },
+    {
+      "slide": "08",
+      "after": "speech-08-02",
+      "evidence": "fink_context",
+      "title": "기술교육 조사를 요구한 여러 집단",
+      "cue": "여러 이해집단의 요구에 따라 조사가 추진됐다는 대목을 보세요. 핑크 위원회를 기술교육의 개선을 요구한 사회적 맥락과 연결해 읽을 수 있습니다.",
+      "note": "note-08-03",
+      "source": "goozee",
+      "source_url": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia",
+      "source_ref": "Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research.",
+      "location": "인쇄 p. 14 · PDF p. 14",
+      "image": {
+        "path": "evidence-inline/fink_context-context.webp",
+        "width": 1601,
+        "height": 1256,
+        "sha256": "6dadd672d02d6a61a69820c4e45f979df64ae44f6fe4c8b206e6d36784f0c0ba",
+        "kind": "pdf",
+        "loc": "인쇄 p. 14 · PDF p. 14"
+      }
+    },
+    {
+      "slide": "08",
+      "after": "speech-08-02",
+      "evidence": "boot",
+      "title": "제화학교의 본뜨기·재단 실습",
+      "cue": "작업대와 도구를 이용해 신발 본뜨기와 재단을 배우는 모습을 살펴보세요. 산업의 구체적인 작업이 학교 실습으로 조직된 사례입니다.",
+      "note": "note-08-08",
+      "source": "bootphoto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bootmaking_class_in_the_pattern_cutting_and_clicking_room,_Erskineville_Bootmaking_School_1909.png",
+      "source_ref": "Bootmaking class in the pattern cutting and clicking room, Erskineville Bootmaking School [Photograph]. (1909). In A quarter century of technical education in New South Wales (p. 264). Government Printer.",
+      "location": "1909년 간행물 p. 264",
+      "image": {
+        "path": "evidence-r016/boot.jpg",
+        "width": 698,
+        "height": 504,
+        "sha256": "7cdcafd2e1f4b8f6c754c85cbc30b698db288384e1e5b631e024d2830c4fdc69",
+        "kind": "photo",
+        "loc": "1909년 간행물 p. 264"
+      }
+    },
+    {
+      "slide": "08",
+      "after": "speech-08-04",
+      "evidence": "crts",
+      "title": "1944년 연방재건훈련제도",
+      "cue": "제도의 영문 명칭과 1944년이라는 도입 시점을 확인하세요. 제2차 세계대전 종결을 앞두고 민간 직업 복귀를 준비한 훈련이라는 맥락으로 읽습니다.",
+      "note": "note-08-10",
+      "source": "goozee",
+      "source_url": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia",
+      "source_ref": "Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research.",
+      "location": "p. 18",
+      "image": {
+        "path": "evidence-r016/crts.png",
+        "width": 1138,
+        "height": 67,
+        "sha256": "9dd7774c136cc9041bdd56ac106d565a58c9c655b047d59d37a95a4e878c5b17",
+        "kind": "pdf",
+        "loc": "p. 18"
+      }
+    },
+    {
+      "slide": "08",
+      "after": "speech-08-05",
+      "evidence": "factory",
+      "title": "국유기업과 공장 안의 학교",
+      "cue": "국유기업 부설 기술학교와 공장 안의 학교라는 서술을 보세요. 계획경제기의 인력양성이 생산시설·기업과 가까운 곳에서 이루어진 구조를 설명합니다.",
+      "note": "note-08-11",
+      "source": "adb",
+      "source_url": "https://doi.org/10.22617/TCS220019-2",
+      "source_ref": "Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea.",
+      "location": "인쇄 p. 57 · PDF p. 71",
+      "image": {
+        "path": "evidence-r016/factory.png",
+        "width": 1405,
+        "height": 124,
+        "sha256": "dba11b007ad651a2a1a5563017fe845085ce28fb10c97defa220e94765c0427e",
+        "kind": "pdf",
+        "loc": "인쇄 p. 57 · PDF p. 71"
+      }
+    },
+    {
+      "slide": "09",
+      "after": "speech-09-01",
+      "evidence": "kangan_origin",
+      "title": "보고서에 캉간의 이름이 붙은 이유",
+      "cue": "마이어 캉간을 위원장으로 지명한 대목을 확인하세요. 지금 보는 자료는 캉간 개혁의 성립 과정을 정리한 Goozee의 역사연구입니다.",
+      "note": "note-09-03",
+      "source": "goozee",
+      "source_url": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia",
+      "source_ref": "Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research.",
+      "location": "인쇄 p. 24 · PDF p. 24",
+      "image": {
+        "path": "evidence-inline/kangan_origin-context.webp",
+        "width": 1601,
+        "height": 1170,
+        "sha256": "2821e9cf06e6ff0dd7fcd09aebe3b7a7030dd82228c971575924806c03101f0d",
+        "kind": "pdf",
+        "loc": "인쇄 p. 24 · PDF p. 24"
+      }
+    },
+    {
+      "slide": "09",
+      "after": "speech-09-02",
+      "evidence": "kangan",
+      "title": "계속교육을 기술교육의 핵심으로",
+      "cue": "계속교육을 중요한 구성요소로 인식했다는 대목을 읽어보세요. 직업생활 중에도 다시 배울 수 있는 교육기회를 강조한 의미와 연결됩니다.",
+      "note": "note-09-02",
+      "source": "goozee",
+      "source_url": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia",
+      "source_ref": "Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research.",
+      "location": "p. 26",
+      "image": {
+        "path": "evidence-r016/kangan.png",
+        "width": 1292,
+        "height": 104,
+        "sha256": "d26b0cb2ccad5c1879a7e1ff2e332a45daad823625f8a76a9abf9c2e36739ecf",
+        "kind": "pdf",
+        "loc": "p. 26"
+      }
+    },
+    {
+      "slide": "09",
+      "after": "speech-09-03",
+      "evidence": "law75_access",
+      "title": "법 제7조 제2항: 균형과 시설 접근",
+      "cue": "(a)의 균형 있는 교육 제공과 (b)의 비교 가능한 시설 이용 기회를 나누어 읽어보세요. 대본에서 설명한 두 책무가 실제 조문에서 어떻게 쓰였는지 확인할 수 있습니다.",
+      "note": "note-09-05",
+      "source": "auact",
+      "source_url": "https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1",
+      "source_ref": "Technical and Further Education Commission Act 1975 (Cth) No. 42, ss. 3, 6–7 (Austl.).",
+      "location": "제7조 제2항 (b) · PDF p. 4",
+      "image": {
+        "path": "evidence-r016/law75_section2.png",
+        "width": 1139,
+        "height": 310,
+        "sha256": "79caf21a26630bd3aae7a23005e62a13a921a624acb2d6cadc84225c3e9c7afc",
+        "kind": "pdf",
+        "loc": "제7조 제2항 (b) · PDF p. 4"
+      }
+    },
+    {
+      "slide": "09",
+      "after": "speech-09-04",
+      "evidence": "law75_duties",
+      "title": "법 제7조 제3항: 세 가지 고려사항",
+      "cue": "(a) 개인의 교육 요구, (b) 호주의 훈련인력·숙련 수요, (c) 교육자원의 경제적 활용을 순서대로 보세요. 교육기회와 산업인력 양성을 함께 고려하는 법적 틀입니다.",
+      "note": "note-09-06",
+      "source": "auact",
+      "source_url": "https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1",
+      "source_ref": "Technical and Further Education Commission Act 1975 (Cth) No. 42, ss. 3, 6–7 (Austl.).",
+      "location": "제7조 제3항 (a)–(c) · PDF p. 4",
+      "image": {
+        "path": "evidence-r016/law75_duties.png",
+        "width": 978,
+        "height": 422,
+        "sha256": "9b6b6144bcdb249702b2398148911c422697207a81534e856c22782bd297e057",
+        "kind": "pdf",
+        "loc": "제7조 제3항 (a)–(c) · PDF p. 4"
+      }
+    },
+    {
+      "slide": "09",
+      "after": "speech-09-05",
+      "evidence": "kangan_significance",
+      "title": "캉간 개혁 이후 TAFE의 위상과 교육기회",
+      "cue": "성인교육의 기회와 기술교육의 위상을 함께 설명한 문단을 보세요. 연방 재정 지원이 교육기관과 학습자의 조건을 바꾸는 과정으로 이어집니다.",
+      "note": "note-09-04",
+      "source": "goozee",
+      "source_url": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia",
+      "source_ref": "Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research.",
+      "location": "인쇄 p. 27 · PDF p. 27",
+      "image": {
+        "path": "evidence-inline/kangan_significance-context.webp",
+        "width": 1601,
+        "height": 714,
+        "sha256": "85a7874112582caacf0c40e20b147f962e3580314e91750f4a578a2c7c9c1150",
+        "kind": "pdf",
+        "loc": "인쇄 p. 27 · PDF p. 27"
+      }
+    },
+    {
+      "slide": "10",
+      "after": "speech-10-01",
+      "evidence": "enrol_policy",
+      "title": "수업료와 학습 지원의 변화",
+      "cue": "수업료 폐지와 지원제도 변화를 설명한 부분을 보세요. 다음 등록 수치를 읽기 전에 교육 참여의 비용 조건이 어떻게 바뀌었는지 확인하는 자료입니다.",
+      "note": "note-10-03",
+      "source": "goozee",
+      "source_url": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia",
+      "source_ref": "Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research.",
+      "location": "인쇄 p. 28 · PDF p. 28",
+      "image": {
+        "path": "evidence-inline/enrol_policy-context.webp",
+        "width": 1601,
+        "height": 1593,
+        "sha256": "1099e8c6b9c22f417ea03bf59bd40f2f0c871c95975c47922f8824e5f9ca428c",
+        "kind": "pdf",
+        "loc": "인쇄 p. 28 · PDF p. 28"
+      }
+    },
+    {
+      "slide": "10",
+      "after": "speech-10-02",
+      "evidence": "enrol",
+      "title": "1973년과 1975년의 등록 기록",
+      "cue": "400,700과 671,013, 그리고 각 숫자에 붙은 연도를 함께 보세요. 이 자료의 지표는 TAFE 등록 건수입니다.",
+      "note": "note-10-02",
+      "source": "goozee",
+      "source_url": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia",
+      "source_ref": "Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research.",
+      "location": "p. 28",
+      "image": {
+        "path": "evidence-r016/enrol.png",
+        "width": 1236,
+        "height": 104,
+        "sha256": "c10e36c2aaf3560d3c1ef871e3acccfbebeff9434db15c405cfd1c11f3dd8812",
+        "kind": "pdf",
+        "loc": "p. 28"
+      }
+    },
+    {
+      "slide": "10",
+      "after": "speech-10-03",
+      "evidence": "culture",
+      "title": "정치적 격변과 직업교육의 변화",
+      "cue": "대약진운동 이후 학교 조정과 문화대혁명기를 설명한 문단을 읽어보세요. 다음 표의 학교 수 변화를 당시의 정치·교육적 상황과 연결하는 근거입니다.",
+      "note": "note-10-05",
+      "source": "miao",
+      "source_url": "https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf",
+      "source_ref": "Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74.",
+      "location": "인쇄 p. 49 · PDF p. 5",
+      "image": {
+        "path": "evidence-inline/culture-context.webp",
+        "width": 1601,
+        "height": 923,
+        "sha256": "4a4d709cae5184e330b1a8d9959c4deb84c18ae2affe28d4e44999edaee1aa08",
+        "kind": "pdf",
+        "loc": "인쇄 p. 49 · PDF p. 5"
+      }
+    },
+    {
+      "slide": "10",
+      "after": "speech-10-04",
+      "evidence": "miao_table",
+      "title": "중등전문학교와 일반 고급중학교 비교",
+      "cue": "표의 SSS는 중등전문학교, RSSS는 일반 고급중학교입니다. 두 학교 유형의 증가율과 기간 구분을 비교해 대본의 상대적 불균형을 확인하세요.",
+      "note": "note-10-06",
+      "source": "miao",
+      "source_url": "https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf",
+      "source_ref": "Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74.",
+      "location": "인쇄 p. 63 · PDF p. 19",
+      "image": {
+        "path": "evidence-inline/miao_table-context.webp",
+        "width": 1601,
+        "height": 1879,
+        "sha256": "2abea936ce3c601c1246927661bc689a6f40dd7154ae39a21399d83103c4f147",
+        "kind": "pdf",
+        "loc": "인쇄 p. 63 · PDF p. 19"
+      }
+    },
+    {
+      "slide": "11",
+      "after": "speech-11-01",
+      "evidence": "kirby",
+      "title": "새로운 훈련 대상: 사무·소매업",
+      "cue": "사무직과 소매업을 목표 분야로 제시한 부분을 보세요. 기존 기능직 견습훈련에서 다른 직종으로 훈련 대상을 넓히려 한 배경과 연결됩니다.",
+      "note": "note-11-04",
+      "source": "goozee",
+      "source_url": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia",
+      "source_ref": "Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research.",
+      "location": "p. 55",
+      "image": {
+        "path": "evidence-r016/kirby.png",
+        "width": 1250,
+        "height": 104,
+        "sha256": "82e8a23b1495ba42b5f01d09ce22fed9391dc89f87434044aa66c21faa4baab8",
+        "kind": "pdf",
+        "loc": "p. 55"
+      }
+    },
+    {
+      "slide": "11",
+      "after": "speech-11-02",
+      "evidence": "bowman_table",
+      "title": "국가훈련체제의 목표와 개혁 수단",
+      "cue": "표의 목표·세부 목표·개혁 수단을 가로로 연결해 읽어보세요. 산업수요, 교육기회, 품질과 기관 간 조정이 함께 제시되어 있습니다.",
+      "note": "note-11-06",
+      "source": "bowman",
+      "source_url": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility",
+      "source_ref": "Bowman, K., & McKenna, S. (2016). The development of Australia's national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research.",
+      "location": "p. 16, Table 1",
+      "image": {
+        "path": "evidence-r016/bowman_table.png",
+        "width": 1116,
+        "height": 785,
+        "sha256": "95bc8159c0fc34819dd00be0d019ee379306bb810389113bc357dfafa5eb76a6",
+        "kind": "pdf",
+        "loc": "p. 16, Table 1"
+      }
+    },
+    {
+      "slide": "11",
+      "after": "speech-11-03",
+      "evidence": "training_package",
+      "title": "산업계가 개발하는 훈련패키지",
+      "cue": "산업훈련자문기구가 훈련패키지를 개발했다는 대목을 보세요. 산업의 직무 요구를 교육과 평가 기준으로 옮기는 주체를 확인할 수 있습니다.",
+      "note": "note-11-07",
+      "source": "goozee",
+      "source_url": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia",
+      "source_ref": "Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research.",
+      "location": "p. 97",
+      "image": {
+        "path": "evidence-r016/training_package.png",
+        "width": 643,
+        "height": 67,
+        "sha256": "9a33a515e2e7683183391620e70374e66844d2f3ca8764c0a2e0344c6fe85b6b",
+        "kind": "pdf",
+        "loc": "p. 97"
+      }
+    },
+    {
+      "slide": "11",
+      "after": "speech-11-04",
+      "evidence": "wb1985",
+      "title": "개혁개방기 직업·기술교육의 과제",
+      "cue": "직업·기술교육을 교육체제의 취약한 부분으로 진단한 문장을 읽어보세요. 경제 현대화에 필요한 기술인력을 어떻게 길러낼 것인가라는 문제와 연결됩니다.",
+      "note": "note-11-01",
+      "source": "wb",
+      "source_url": "https://documents1.worldbank.org/curated/en/521811468243259338/pdf/multi-page.pdf",
+      "source_ref": "World Bank. (1987). Technical/vocational education for China's development (Report No. 6789-CHA).",
+      "location": "Appendix 2, p. 1 · PDF p. 94",
+      "image": {
+        "path": "evidence-r016/wb1985.png",
+        "width": 1380,
+        "height": 125,
+        "sha256": "36be3b449933a3387d0b4eba8a75f89213b726572560f49f51a6413c5ac1322d",
+        "kind": "pdf",
+        "loc": "Appendix 2, p. 1 · PDF p. 94"
+      }
+    },
+    {
+      "slide": "11",
+      "after": "speech-11-05",
+      "evidence": "transfer98",
+      "title": "1998년 산업부처 소속 학교의 이관",
+      "cue": "산업 담당 부처에 소속된 중등·고등 교육기관의 이관을 설명한 부분을 보세요. 이후 학교와 산업의 관계를 새롭게 조직해야 했던 제도적 배경입니다.",
+      "note": "note-11-15",
+      "source": "adb",
+      "source_url": "https://doi.org/10.22617/TCS220019-2",
+      "source_ref": "Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea.",
+      "location": "인쇄 p. 57 · PDF p. 71",
+      "image": {
+        "path": "evidence-inline/transfer98-context.webp",
+        "width": 1601,
+        "height": 1255,
+        "sha256": "8c0eb25fc729005d4aed7121d65a48f0c35c12fe4d0c8b611f70d48842691b8c",
+        "kind": "pdf",
+        "loc": "인쇄 p. 57 · PDF p. 71"
+      }
+    },
+    {
+      "slide": "12",
+      "after": "speech-12-01",
+      "evidence": "misko05_focus",
+      "title": "공동연구 보고서에 명시된 연구 목적",
+      "cue": "Key messages 아래 첫 문단에서 호주·중국의 산업계와 직업교육훈련 사이의 협력 활동을 연구대상으로 제시한 부분을 보세요. 그 아래 항목들은 보고서가 요약한 주요 발견입니다.",
+      "note": "note-12-05",
+      "source": "misko05",
+      "source_url": "https://files.eric.ed.gov/fulltext/ED494057.pdf",
+      "source_ref": "Misko, J., Liu, Y., Jiang, D., Wu, Q., & Wang, Z. (2005). Linking vocational education and training with industry in Australia and China. National Centre for Vocational Education Research.",
+      "location": "인쇄 p. 5 · PDF p. 7",
+      "image": {
+        "path": "evidence-inline/misko05_focus-context.webp",
+        "width": 1601,
+        "height": 1311,
+        "sha256": "3c0e0a1ba10897373284b1806bf3b4ee958178f05e36a4f6d7a9787944e0afcc",
+        "kind": "pdf",
+        "loc": "인쇄 p. 5 · PDF p. 7"
+      }
+    },
+    {
+      "slide": "12",
+      "after": "speech-12-02",
+      "evidence": "misko02_collaboration",
+      "title": "협약·상호 방문·공동집필의 기록",
+      "cue": "서문의 협약과 방문 일정을 읽어보세요. 2000년 연구협약, 2001년 양국 방문, 공동 보고서 작성이 2002년 연구에서 어떻게 이어졌는지 확인할 수 있습니다.",
+      "note": "note-12-08",
+      "source": "misko02",
+      "source_url": "https://www.ncver.edu.au/sites/default/files/ncver-documents/linkages-between-secondary-post-secondary-886.pdf#page=8",
+      "source_ref": "Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research.",
+      "location": "인쇄 p. 8 · PDF p. 8, Preface",
+      "image": null
+    },
+    {
+      "slide": "12",
+      "after": "speech-12-04",
+      "evidence": "misko02_path",
+      "title": "학습을 이어주는 교육과정 연계",
+      "cue": "교육과정에 기초한 연계라는 소제목 아래의 3+2와 5년 연속과정 설명을 보세요. 이전 단계의 학습과 다음 교육단계가 어떻게 이어지는지에 관한 비교입니다.",
+      "note": "note-12-01",
+      "source": "misko02",
+      "source_url": "https://www.ncver.edu.au/sites/default/files/ncver-documents/linkages-between-secondary-post-secondary-886.pdf#page=11",
+      "source_ref": "Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research.",
+      "location": "인쇄 p. 11 · PDF p. 11, Curriculum-based linkages",
+      "image": null
+    },
+    {
+      "slide": "12",
+      "after": "speech-12-05",
+      "evidence": "misko05_industry",
+      "title": "산업계 참여를 비교한 2005년 연구",
+      "cue": "호주의 산업협회·조직이 운영되는 방식을 설명한 대목을 보세요. 양국에서 산업계가 교육훈련에 참여하는 조건과 관계를 비교한 연구입니다.",
+      "note": "note-12-04",
+      "source": "misko05",
+      "source_url": "https://files.eric.ed.gov/fulltext/ED494057.pdf",
+      "source_ref": "Misko, J., Liu, Y., Jiang, D., Wu, Q., & Wang, Z. (2005). Linking vocational education and training with industry in Australia and China. National Centre for Vocational Education Research.",
+      "location": "인쇄 p. 8 · PDF p. 10",
+      "image": {
+        "path": "evidence-inline/misko05_industry-context.webp",
+        "width": 1601,
+        "height": 823,
+        "sha256": "4d905094fc093bd6fc8e59f41969c9f9c87048ee3231be39020eec01b097831f",
+        "kind": "pdf",
+        "loc": "인쇄 p. 8 · PDF p. 10"
+      }
+    },
+    {
+      "slide": "13",
+      "after": "speech-13-01",
+      "evidence": "icr_overview",
+      "title": "충칭 사업의 주체와 기간",
+      "cue": "사업 개요의 기간, 지원기관, 중국 측 참여기관을 확인하세요. 앞의 공동 비교연구와 함께 다루는 현장 협력사업의 기본 정보입니다.",
+      "note": "note-13-06",
+      "source": "icr",
+      "source_url": "https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=7",
+      "source_ref": "Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development.",
+      "location": "인쇄 p. 6 · PDF p. 7, Summary Project Details",
+      "image": null
+    },
+    {
+      "slide": "13",
+      "after": "speech-13-02",
+      "evidence": "icr_context",
+      "title": "충칭을 사업지역으로 선택한 배경",
+      "cue": "충칭의 발전 과제와 싼샤댐 이주민 재훈련을 설명한 부분을 읽어보세요. 지역의 산업·사회적 필요와 직업교육 개선의 목적을 연결한 대목입니다.",
+      "note": "note-13-07",
+      "source": "icr",
+      "source_url": "https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=15",
+      "source_ref": "Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development.",
+      "location": "인쇄 p. 14 · PDF p. 15, Design Assumption 2",
+      "image": null
+    },
+    {
+      "slide": "13",
+      "after": "speech-13-05",
+      "evidence": "icr_outcomes",
+      "title": "참여기관·역량·교육과정을 구별하기",
+      "cue": "53개 기관, 승인 역량 485개, 신규 교육과정 23개의 관계를 확인하세요. 기관의 수와 교육과정 개발의 산출물을 각각 읽는 것이 핵심입니다.",
+      "note": "note-13-03",
+      "source": "icr",
+      "source_url": "https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=25",
+      "source_ref": "Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development.",
+      "location": "p. 24 · Teaching and Learning Outcomes",
+      "image": null
+    },
+    {
+      "slide": "13",
+      "after": "speech-13-07",
+      "evidence": "icr_table",
+      "title": "5개 시범학교의 연도별 운영기록",
+      "cue": "산업체 접촉, 교원 산업체 연수, 학생 일터훈련의 행을 찾아 4개 연도를 비교하세요. 표의 행마다 단위와 활동의 의미가 다릅니다.",
+      "note": "note-13-04",
+      "source": "icr",
+      "source_url": "https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=26",
+      "source_ref": "Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development.",
+      "location": "인쇄 p. 25 · PDF p. 26 · 원표 수치 전사",
+      "image": {
+        "path": "evidence-inline/icr-table-transcription.svg",
+        "width": 1280,
+        "height": 620,
+        "sha256": "839cbcbb4afc863e340065a7ae133f6b7148db8ea7158677f8e031446e673e60",
+        "kind": "transcription",
+        "loc": "인쇄 p. 25 · PDF p. 26 · 원표 수치 전사"
+      }
+    },
+    {
+      "slide": "14",
+      "after": "speech-14-03",
+      "evidence": "icr_icc",
+      "title": "산업계 조정위원회의 운영 기반 이전",
+      "cue": "학교에서 운영하던 위원회를 시정부 산업 담당 부서로 옮긴 결정과 자원 문제를 함께 읽어보세요. 기업의 의견을 지속해서 모을 운영 주체를 찾는 과정입니다.",
+      "note": "note-14-01",
+      "source": "icr",
+      "source_url": "https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=17",
+      "source_ref": "Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development.",
+      "location": "p. 16, Design Assumption 7",
+      "image": null
+    },
+    {
+      "slide": "15",
+      "after": "speech-15-02",
+      "evidence": "free",
+      "title": "Free TAFE가 지원하는 교육자리",
+      "cue": "지원 기간과 매년 제공할 교육자리 수를 확인하세요. 대본의 2023~2026년 목표와 2027년 이후 계획을 구분해 읽습니다.",
+      "note": "note-15-09",
+      "source": "fee",
+      "source_url": "https://www.dewr.gov.au/skills-reform/free-tafe",
+      "source_ref": "Department of Employment and Workplace Relations. (n.d.-a). Free TAFE. Retrieved November 27, 2026, from",
+      "location": "Ongoing Free TAFE",
+      "image": null
+    },
+    {
+      "slide": "15",
+      "after": "speech-15-03",
+      "evidence": "modern",
+      "title": "학교와 기업이 함께 인력을 양성하는 방식",
+      "cue": "학교·기업 공동 양성과 학교 교원·기업 지도자의 공동 지도를 뜻하는 구절을 읽어보세요. 현대학도제의 역할 분담을 보여주는 정책 문장입니다.",
+      "note": "note-15-01",
+      "source": "cnmodern14",
+      "source_url": "https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html",
+      "source_ref": "Ministry of Education of the People’s Republic of China. (2014, August 25). 教育部关于开展现代学徒制试点工作的意见 [Opinions on piloting modern apprenticeship] (教职成〔2014〕9号).",
+      "location": "2014년 시범 지침, 기본 원칙",
+      "image": {
+        "path": "evidence-r016/modern.png",
+        "width": 798,
+        "height": 67,
+        "sha256": "01ec0789353f77de8d30973cd7e32a44a27a0948a4364b616373481acc5b33e9",
+        "kind": "html",
+        "loc": "2014년 시범 지침, 기본 원칙"
+      }
+    },
+    {
+      "slide": "15",
+      "after": "speech-15-03",
+      "evidence": "group",
+      "title": "여러 기관이 함께 쓰는 실습기지",
+      "cue": "교육·생산·훈련 기능을 갖춘 공유형 실습기지라는 구절을 보세요. 직업교육그룹이 공동으로 활용할 수 있는 자원의 예입니다.",
+      "note": "note-15-02",
+      "source": "cngroup15",
+      "source_url": "https://www.moe.gov.cn/srcsite/A07/zcs_zhgg/201507/t20150714_193833.html",
+      "source_ref": "Ministry of Education of the People’s Republic of China. (2015, June 30). 教育部关于深入推进职业教育集团化办学的意见 [Opinions on advancing grouped vocational education provision] (教职成〔2015〕4号).",
+      "location": "2015년 지침, 제13항",
+      "image": {
+        "path": "evidence-r016/group.png",
+        "width": 763,
+        "height": 67,
+        "sha256": "5f31cebce17bdf1ffa4dc836cdf92f3f5a7fe739f7a8eb4cc696bc3c623390cd",
+        "kind": "html",
+        "loc": "2015년 지침, 제13항"
+      }
+    },
+    {
+      "slide": "15",
+      "after": "speech-15-04",
+      "evidence": "reform",
+      "title": "실습수업 비중을 제시한 개혁방안",
+      "cue": "실습수업이 전체 수업시간의 절반 이상이 되도록 한다는 원칙을 확인하세요. 교육의 질을 실제 업무와 연결하려는 정책 방향입니다.",
+      "note": "note-15-03",
+      "source": "cnreform",
+      "source_url": "https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/201904/t20190404_376701.html",
+      "source_ref": "State Council of the People’s Republic of China. (2019, January 24). 国家职业教育改革实施方案 [National vocational education reform implementation plan] (国发〔2019〕4号).",
+      "location": "2019년 실시방안, 구체적 지표",
+      "image": {
+        "path": "evidence-r016/reform.png",
+        "width": 798,
+        "height": 67,
+        "sha256": "b8cf33450eb96269a34aa5e184d510ae54aa122ef904e69552ee389df4c70444",
+        "kind": "html",
+        "loc": "2019년 실시방안, 구체적 지표"
+      }
+    },
+    {
+      "slide": "15",
+      "after": "speech-15-05",
+      "evidence": "law22_path",
+      "title": "진학·취업·직업발전의 기회",
+      "cue": "법 제53조가 나열한 진학, 취업, 직업발전이라는 세 영역을 보세요. 직업학교 이후의 학습과 경력 기회를 법에 어떻게 담았는지 확인할 수 있습니다.",
+      "note": "note-15-06",
+      "source": "law22",
+      "source_url": "https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+      "source_ref": "Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022).",
+      "location": "제53조",
+      "image": {
+        "path": "evidence-r016/law22_path.png",
+        "width": 1288,
+        "height": 67,
+        "sha256": "ae5ca8e7731f334c1527ffabc516a680383763b1a95ef975adbd93a6184f2b81",
+        "kind": "html",
+        "loc": "제53조"
+      }
+    },
+    {
+      "slide": "16",
+      "after": "speech-16-02",
+      "evidence": "tafe_auto",
+      "title": "자동차 정비의 36개 역량단위",
+      "cue": "필수 20개와 선택 16개, 총 36개라는 과정 구성을 확인하세요. 학교 과목명을 넘어 실제로 수행할 능력을 기준으로 교육을 조직하는 사례입니다.",
+      "note": "note-16-01",
+      "source": "tafe_course",
+      "source_url": "https://www.tafensw.edu.au/course-areas/automotive/courses/certificate-iii-in-light-vehicle-mechanical-technology--AUR30620-01",
+      "source_ref": "TAFE NSW. (n.d.-b). Certificate III in light vehicle mechanical technology (AUR30620). Retrieved November 27, 2026, from",
+      "location": "공식 과정 안내, Course units",
+      "image": {
+        "path": "evidence-r016/tafe_auto.png",
+        "width": 1897,
+        "height": 124,
+        "sha256": "290310b43dba3831c279a34310c1d3f31d7e7ef9ad3427eecdbaf6ad2127fbf9",
+        "kind": "html",
+        "loc": "공식 과정 안내, Course units"
+      }
+    },
+    {
+      "slide": "16",
+      "after": "speech-16-02",
+      "evidence": "workshop",
+      "title": "자동차 기술을 배우는 실습공간",
+      "cue": "TAFE NSW 학생 안내서에 실린 실제 실습공간을 살펴보세요. 방금 읽은 진단·정비 교육이 어떤 시설과 장비를 활용하는지 함께 이해할 수 있습니다.",
+      "note": "note-16-03",
+      "source": "studentguide",
+      "source_url": "https://cd.tafensw.edu.au/api/-/media/Files/PDFs/Study/support-services/forms-faq/TAFE-NSW-Student-Guide.pdf?rev=e58ecabdf41c485b87b70ebbd7a5c23f",
+      "source_ref": "TAFE NSW. (2026). Student guide 2027.",
+      "location": "2026년 발행, p. 9",
+      "image": {
+        "path": "evidence-r016/workshop.jpg",
+        "width": 1547,
+        "height": 601,
+        "sha256": "8a56890054f40f55feb3d1a7cbe8be7cffe31faa19fb0930bb9c85a59a1640ea",
+        "kind": "photo",
+        "loc": "2026년 발행, p. 9"
+      }
+    },
+    {
+      "slide": "16",
+      "after": "speech-16-03",
+      "evidence": "cn_auto",
+      "title": "신에너지자동차 전공의 핵심과목",
+      "cue": "배터리 기술, 전력전자 기술, 고장진단이 제시된 부분을 읽어보세요. 전동화가 교육내용에 어떤 지식과 기술을 더하는지 확인할 수 있습니다.",
+      "note": "note-16-05",
+      "source": "hvtc_program",
+      "source_url": "https://www.cqhvtc.edu.cn/znclgcxy/2024/1108/c514a3266/page.htm",
+      "source_ref": "Chongqing Hailian Vocational Technical College. (2024, November 8). 新能源汽车技术专业 [New energy vehicle technology program].",
+      "location": "핵심과목(核心课程)",
+      "image": {
+        "path": "evidence-r016/cn_auto.png",
+        "width": 1113,
+        "height": 67,
+        "sha256": "52291c374db82c83bf8fd29d748bad9e6cf3419cc11c858abeffa8bcde075abb",
+        "kind": "html",
+        "loc": "핵심과목(核心课程)"
+      }
+    },
+    {
+      "slide": "16",
+      "after": "speech-16-04",
+      "evidence": "cn_work",
+      "title": "학생들이 경험한 서비스센터 업무",
+      "cue": "고객 접수, 차량 정비, 판금 수리라는 실제 업무 장면을 보세요. 학교 보도에서 확인되는 현장체험의 내용을 대본과 대조할 수 있습니다.",
+      "note": "note-16-08",
+      "source": "hvtc_work",
+      "source_url": "https://www.cqhvtc.edu.cn/2026/0522/c544a6120/page.htm",
+      "source_ref": "Chongqing Hailian Vocational Technical College. (2026a, May 22). 【职业教育活动周】技能点亮梦想，实践润泽成长 [Vocational education week: skills and practical learning].",
+      "location": "2026년 5월 22일 보도, Open Day",
+      "image": {
+        "path": "evidence-r016/cn_work.png",
+        "width": 903,
+        "height": 67,
+        "sha256": "5106ad254b84f208b52c8766a2632dedd4021a05e61a49a5808fa5b7a94288d2",
+        "kind": "html",
+        "loc": "2026년 5월 22일 보도, Open Day"
+      }
+    },
+    {
+      "slide": "17",
+      "after": "speech-17-02",
+      "evidence": "autonomous",
+      "title": "자율 작업장 운영 과정 안내",
+      "cue": "과정의 역량단위에서 데이터 활용, 의사소통·팀워크, 기능안전과 연결되는 내용을 찾아보세요. 자율설비가 운영되는 환경에서 사람이 배울 능력을 교육과정으로 제시한 자료입니다.",
+      "note": "note-17-02",
+      "source": "southtafe",
+      "source_url": "https://www.southmetrotafe.wa.edu.au/sites/default/files/2024-07/2025%20VETDSS%20bk_v10.pdf#page=63",
+      "source_ref": "South Metropolitan TAFE. (n.d.). 2025 VETDSS pathway opportunities [Course guide].",
+      "location": "2025 VETDSS 안내서 PDF p. 63",
+      "image": {
+        "path": "evidence-r016/autonomous.jpg",
+        "width": 1216,
+        "height": 638,
+        "sha256": "e39a1b6956f7666ea038b0016cb80f5c3dbbfc42e6361377c8606ada8f501976",
+        "kind": "photo",
+        "loc": "2025 VETDSS 안내서 PDF p. 63"
+      }
+    },
+    {
+      "slide": "17",
+      "after": "speech-17-03",
+      "evidence": "robot",
+      "title": "새 기술을 직업교육 전공으로",
+      "cue": "휴머노이드 로봇·디지털트윈·차량인터넷 관련 전공명을 확인하세요. 새로운 산업기술을 공식 교육대상으로 편성하는 단계의 자료입니다.",
+      "note": "note-17-04",
+      "source": "cnrobot",
+      "source_url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202607/t20260715_1443823.html",
+      "source_ref": "Ministry of Education of the People’s Republic of China. (2026, July 16). 《职业教育专业目录》增补27个新专业 为经济社会高质量发展提供人才支撑 [Addition of 27 majors to the vocational education catalogue].",
+      "location": "2026년 7월 16일 교육부 보도",
+      "image": {
+        "path": "evidence-r016/robot.png",
+        "width": 938,
+        "height": 67,
+        "sha256": "5c8e4e11630be9c585f6bcf7d91dcf1f7010f3ec6bb153b65c47ec1fc6add91c",
+        "kind": "html",
+        "loc": "2026년 7월 16일 교육부 보도"
+      }
+    }
+  ]
+}
