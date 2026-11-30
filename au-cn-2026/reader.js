@@ -1,7 +1,7 @@
 'use strict';
 const jump=document.getElementById('jump'),current=document.getElementById('currentSlide'),btn=document.getElementById('toggleStudy'),sections=[...document.querySelectorAll('.slide-entry')],studies=[...document.querySelectorAll('details.study')];
 const legacyMap={"01":"01","02":"02","03":"03","04":"04","05":"05","07":"06","08":"07","09":"08","10":"09","12":"10","14":"11","15":"12","17":"13","18":"14","19":"15","20":"16","21":"17","22":"18","23":"19","24":"20","25":"21","26":"22","27":"23","28":"24","29":"25","30":"26","31":"27","32":"28","33":"29","34":"30","35":"31","36":"32","37":"33","38":"34","39":"35","06":"06","11":"10","13":"11","16":"14"}, legacyTags=["8eb9220bdf", "b58685b7ba", "41ba62104a", "20261129r016"];
-function remapLegacy(){const u=new URL(location.href),v=u.searchParams.get('v'),m=u.hash.match(/^#slide[-=](\d{1,2})$/);if(legacyTags.includes(v)&&m){const to=legacyMap[m[1].padStart(2,'0')];if(to)u.hash='slide-'+to;u.searchParams.set('v','31093a18eb');history.replaceState(null,'',u.href);}}
+function remapLegacy(){const u=new URL(location.href),v=u.searchParams.get('v'),m=u.hash.match(/^#slide[-=](\d{1,2})$/);if(legacyTags.includes(v)&&m){const to=legacyMap[m[1].padStart(2,'0')];if(to)u.hash='slide-'+to;u.searchParams.set('v','d3d8b9aafa');history.replaceState(null,'',u.href);}}
 remapLegacy();
 function normalizeHash(){const m=location.hash.match(/^#slide=(\d{1,2})$/);if(m){const n=Number(m[1]);if(n>=1&&n<=sections.length){const id='slide-'+String(n).padStart(2,'0');history.replaceState(null,'','#'+id);document.getElementById(id)?.scrollIntoView({block:'start',behavior:'instant'});jump.value=id;}}}
 jump.addEventListener('change',()=>{if(jump.value)location.hash=jump.value;});

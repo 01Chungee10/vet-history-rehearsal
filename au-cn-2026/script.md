@@ -1,8 +1,12 @@
 # 호주·중국 직업교육훈련의 역사
 
-본론 27장 · 참고문헌 8장 · 상세 학습 대본(시간 제한 없음)
+본론 27장 · 참고문헌 8장 · 발표 흐름 및 상세 학습 해설
 
 ## 01. 직업교육 관련 학술단체의 역사
+
+### 발표 흐름
+
+지난주에는 직업교육학의 연구대상이 학교에서 성인·기업교육으로 확대되고, 교육내용은 상업·공업·농업 등 계열별로 분화되는 과정을 살펴보았습니다. 미국은 실천협회에서 연구학회와 학술지로, 독일은 대학 교수직에서 교육학회 내 연구조직으로, 한국은 계열별 학회에서 통합학회와 인접 분과로 발전했습니다. 오늘은 그 연구대상인 직업교육훈련 자체의 역사로 이동합니다.
 
 ### 가로 방향: 연구대상의 확장
 
@@ -24,9 +28,17 @@
 
 1969년 농업교육 관련 학회지 창간, 1974년 대한공업교육학회 창립은 분야별 연구조직의 형성을 보여줍니다. 여기서 1969년은 전주 자료가 제시한 학회지 창간 연도입니다. 1981년 한국직업교육학회가 창립되며 보다 폭넓은 연구영역을 포괄하게 되었습니다. 이후 1993년 진로교육학회, 1995년 사회교육학회(현 평생교육학회), 1997년 성인교육학회, 1998년 인력개발학회 등 교육대상의 확대와 관련된 연구조직이 발전했습니다. 1900~1950년대 한국 칸의 공란은 이 비교연표에 해당 사건이 제시되지 않았음을 뜻하며 관련 활동이 전혀 없었다는 의미는 아닙니다. 지난주의 학술단체 역사에서 오늘은 연구대상인 교육훈련 자체의 역사로 이어가겠습니다.
 
+### 회고의 핵심
+
+가로는 연구대상의 확대, 세로는 교육내용의 계열별 분화입니다. 국가별 학술단체의 성립 경로를 비교한 전주 발표와 달리 이번 발표는 실제 교육훈련기관·교육과정·학습기회의 역사를 다룹니다.
+
 ---
 
 ## 02. 외국 직업교육훈련의 역사
+
+### 발표 흐름
+
+19세기 식민지 호주의 기술교육과 청말 중국의 조선기술 교육부터 오늘날 자동화·로봇 관련 교육까지 살펴보겠습니다. 산업이 필요로 하는 사람을 양성하는 일과 개인에게 학습할 기회를 제공하는 일이 어떻게 변화했는지 비교하는 것이 이번 발표의 중심입니다.
 
 ### 발표 제목과 역사적 비교의 의미
 
@@ -39,6 +51,10 @@
 ---
 
 ## 03. 직업교육훈련의 개념과 비교 관점
+
+### 발표 흐름
+
+직업교육훈련은 직업 진입뿐 아니라 직무 수행, 숙련 향상, 직업전환까지 포함합니다. 세 가지 질문을 동일하게 적용하겠습니다. 누가 교육을 제공했는가, 누가 배울 기회를 얻었는가, 산업에 필요한 능력을 무엇으로 어떻게 가르쳤는가입니다. 제도의 자격등급 자체보다 교육이 실제로 제공되는 과정을 살펴봅니다.
 
 ### 직업교육훈련(VET)의 정의
 
@@ -56,6 +72,10 @@ VET는 Vocational Education and Training의 약어입니다. UNESCO는 기술·�
 
 세 번째는 무엇을 어떻게 가르쳤는가입니다. 산업기술은 일을 수행하는 데 필요한 지식·설비·작업방법을 바꾸고, 교육과정은 이 지식과 기술을 배울 내용을 조직합니다. 현장훈련은 학교에서 배운 내용을 실제 작업환경에서 활용하는 기회를 제공합니다. 자격제도의 검정과 인정에 관한 상세 설명은 같은 주차의 별도 발표에 맡기고, 이번 발표는 능력이 형성되는 교육훈련 과정에 집중하겠습니다. 세 관점을 기준으로 호주와 중국을 선택한 역사적 근거를 살펴보겠습니다.
 
+### 비교 관점의 적용
+
+법·정책은 제도적 목적, 기관·교육과정은 운영, 참여·배치 기록은 관찰된 결과를 보여줍니다. 각각의 증거를 구별하면서 세 질문에 답합니다. [3] [2]
+
 #### 주석
 
 [1] UNESCO. (2015). Recommendation concerning technical and vocational education and training (TVET). · §§ 1–2 · https://www.unesco.org/en/legal-affairs/recommendation-concerning-technical-and-vocational-education-and-training-tvet?hub=249867
@@ -68,41 +88,45 @@ VET는 Vocational Education and Training의 약어입니다. UNESCO는 기술·�
 
 ## 04. 호주·중국 비교대상 선정근거
 
+### 발표 흐름
+
+두 나라는 지난주 비교한 미국·독일·일본과 중복되지 않습니다. 호주는 영국 식민지의 기술교육과 주정부 공공훈련 전통, 중국은 양무운동과 국가 산업화에서 출발했습니다. 특히 2002년 양국 공동연구는 중등·고등 직업교육 간 이동, 2005년 연구는 산업계의 교육훈련 참여를 비교했습니다. 2002~2007년 충칭 협력사업은 실제 교육과정·교원·실습시설을 개선하며 제도를 현지에서 적용한 사업입니다. 이 연구와 사업은 시기가 겹치므로 직접적인 인과관계를 주장하는 것이 아니라, 비교연구와 운영 경험을 함께 볼 수 있다는 점을 선정의 근거로 삼습니다.
+
+### 두 공동연구와 현지 협력사업의 성격
+
+2002년 연구는 학교 내 직업교육에서 중등 이후 교육으로 이어지는 학습경로를, 2005년 연구는 산업계와 훈련기관의 역할 분담을 비교한 연구보고서입니다. 2002~2007년 충칭 사업은 호주와 중국이 충칭의 직업학교를 중심으로 역량 기반 교육과정, 교원연수, 실습시설과 산업계 협력을 개선하려 한 실제 개발협력사업입니다. 연구보고서와 현장사업을 구별하여 각 자료가 보여주는 근거를 비교하겠습니다. 공동연구에는 호주의 NCVER(국가직업교육연구센터)와 중국 CIVTE(중앙직업기술교육연구소) 등이 참여했습니다. 두 연구와 협력사업의 시기가 겹치므로 연구가 사업의 직접 원인이라고 해석하지 않습니다. 같은 주차의 자격제도 발표와 달리 학습경로와 실제 교육 제공을 중심으로 설명합니다. [1] [2] [3] [4]
+
 ### 13주차 국가와의 중복 회피
 
 지난주 고등학교 직업교육의 역사 발표에서 비교한 미국·독일·일본을 반복하지 않고 호주와 중국의 사례를 선택하여 수업의 국가별 이해 범위를 넓혔습니다. 중복 회피는 수업 구성의 이유이고 다음 두 이유가 역사적 비교의 학술적 근거입니다.
 
 ### 상이한 제도적 기원
 
-호주는 영국 식민지의 노동자 기술교육과 주정부 중심 공공훈련기관, 기업 견습의 전통에서 발전했습니다. 중국은 청말 양무운동에서 서구 기술을 도입하여 인력을 양성하려 했고, 1949년 이후 계획경제하에서는 국유기업과 국가 산업계획이 기술학교의 운영과 연결되었습니다. 따라서 누가 교육을 제공했는지, 어떤 정치경제적 조건에서 그 구조가 변했는지 비교하기에 적합합니다. [1] [2] [3]
-
-### 2002·2005년 직접 공동연구
-
-NCVER(National Centre for Vocational Education Research)는 호주의 국가직업교육연구센터이고 CIVTE는 중국의 중앙직업기술교육연구소입니다. 2002년 양국 공동연구는 중등과 중등 이후의 직업교육을 연결하는 학습경로, 2005년 연구는 산업계와 교육훈련기관의 협력방식을 비교했습니다. 두 연구는 각각 학습기회와 산업계의 참여라는 이번 발표의 질문을 구체화합니다. [4] [5]
-
-### 2002~2007년 충칭 협력사업과 발표 범위
-
-충칭 사업은 양국 연구가 제기한 문제와 같은 시기에 이루어진 실제 교육훈련 개선사업입니다. 시범학교에서 교육과정·실습시설·교원을 개선하고 산업계와의 협력을 시도한 기록이 있어, 국가별 제도 소개에서 한 걸음 더 나아가 제도의 현지 적용과 조정 과정을 살펴볼 수 있습니다. 공동연구가 사업을 직접 유발했다고 단정하지는 않습니다. 자격의 등급·검정 및 국가별 자격 비교는 별도 주제입니다. [6] [7]
+호주는 영국 식민지의 노동자 기술교육과 주정부 중심 공공훈련기관, 기업 견습의 전통에서 발전했습니다. 중국은 청말 양무운동에서 서구 기술을 도입하여 인력을 양성하려 했고, 1949년 이후 계획경제하에서는 국유기업과 국가 산업계획이 기술학교의 운영과 연결되었습니다. 따라서 누가 교육을 제공했는지, 어떤 정치경제적 조건에서 그 구조가 변했는지 비교하기에 적합합니다. [5] [6] [7]
 
 #### 주석
 
-[1] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 11 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+[1] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · Executive summary, Curriculum-based linkages · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/linkages-between-secondary-and-post-secondary-vocational-education-and-training-in-china-and-australia
 
-[2] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · 인쇄 p. 57 · PDF p. 71 · https://doi.org/10.22617/TCS220019-2
+[2] Misko, J., Liu, Y., Jiang, D., Wu, Q., & Wang, Z. (2005). Linking vocational education and training with industry in Australia and China. National Centre for Vocational Education Research. · 인쇄 p. 5 · PDF p. 7 · https://files.eric.ed.gov/fulltext/ED494057.pdf
 
-[3] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
+[3] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 24 · Teaching and Learning Outcomes · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=25
 
-[4] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · Executive summary, Curriculum-based linkages · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/linkages-between-secondary-and-post-secondary-vocational-education-and-training-in-china-and-australia
+[4] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 16, Design Assumption 7 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=17
 
-[5] Misko, J., Liu, Y., Jiang, D., Wu, Q., & Wang, Z. (2005). Linking vocational education and training with industry in Australia and China. National Centre for Vocational Education Research. · 인쇄 p. 5 · PDF p. 7 · https://files.eric.ed.gov/fulltext/ED494057.pdf
+[5] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 11 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[6] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 24 · Teaching and Learning Outcomes · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=25
+[6] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · 인쇄 p. 57 · PDF p. 71 · https://doi.org/10.22617/TCS220019-2
 
-[7] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 16, Design Assumption 7 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=17
+[7] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
 
 ---
 
 ## 05. 호주·중국 직업교육훈련의 주요 전환점
+
+### 발표 흐름
+
+다섯 시기는 동일한 발전단계가 아니라 사건을 동시대에 비교하기 위한 구분입니다. 19세기 호주는 식민지 정착 확대, 중국은 대외 군사 위기 속 기술인력을 필요로 했습니다. 전시·전후에는 호주의 전쟁동원과 재건, 중국의 신국가 수립과 계획경제가 훈련을 조직했습니다. 1978년 이후 중국의 개혁개방과 호주의 산업구조 변화는 교육훈련체제를 재편했습니다. 2000년대에는 양국의 학습경로와 산업계 연계에 관한 연구·협력사업이 전개되었고 최근에는 산업 전환, 교육 접근 및 질 개선을 함께 다룹니다. 한국 열은 동시대의 제도적 대응을 보여주는 참조입니다.
 
 ### 연표를 읽는 방법
 
@@ -128,6 +152,10 @@ NCVER(National Centre for Vocational Education Research)는 호주의 국가직�
 
 호주의 2024~2028년 국가숙련협약은 연방과 주·준주 정부가 공통의 숙련인력 과제를 조정하는 협약이고 Free TAFE는 우선 분야의 교육비 부담을 낮추는 정책입니다. 중국의 2014년 현대학도제는 학교와 기업의 공동 양성, 2019년 직업교육 개혁은 교육 제공 주체의 다원화와 실습 중심의 질적 개선, 2022년 직업교육법은 직업교육의 지위와 진학·직업발전 기회를 다룹니다. 한국도 디지털화와 산업 전환에 따른 교육내용·재직자 훈련과제에 직면해 있습니다. 이제 이 연표에 반복해서 등장하는 TAFE와 중국 직업교육기관의 개념부터 정리하겠습니다. [21] [22] [23] [24] [25] [26]
 
+### 시대별 맥락을 읽는 방법
+
+각 칸의 진한 글자는 전환 사건, 아래의 회색 문구는 그 사건을 이해할 역사적 배경입니다. 중국의 정치경제적 전환을 기준으로 나눈 시기 구분이 호주와 한국의 동일한 변화 시점을 뜻하지는 않습니다. 특히 19세기 호주에는 정착지 확대에 필요한 숙련 수요가, 청에는 외세의 군사·기술적 우위에 대응하는 국가적 수요가 존재했습니다. 두 맥락이 서로 다른 기술교육의 출발 조건입니다. [27] [28] [1] [29] [30] [31] [32] [11] [33] [34]
+
 #### 주석
 
 [1] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 11 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
@@ -136,7 +164,7 @@ NCVER(National Centre for Vocational Education Research)는 호주의 국가직�
 
 [3] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
 
-[4] Yang, Y., & Chia, Y.-T. (2024). Understanding educational policy transfer: An analysis of the Japanese influence on China’s vocational education. Compare: A Journal of Comparative and International Education, 54(8), 1271–1289. · 1902·1904·1913 학제 관련 본문 검색 결과 · https://doi.org/10.1080/03057925.2023.2204990
+[4] Yang, Y., & Chia, Y.-T. (2024). Understanding educational policy transfer: An analysis of the Japanese influence on China’s vocational education. Compare: A Journal of Comparative and International Education, 54(8), 1271–1289. · pp. 1271–1289 · 중국의 일본 직업교육제도 수용 동기 및 1902·1904·1913년 학제 · https://doi.org/10.1080/03057925.2023.2204990
 
 [5] 손인수. (1995; 2023년 2월 7일 최종 수정). 농상공학교. 한국민족문화대백과사전. 한국학중앙연구원. · 「내용」: 1899년 6월 상공학교관제, 1904년 개편 · https://encykorea.aks.ac.kr/Article/E0013123
 
@@ -182,11 +210,31 @@ NCVER(National Centre for Vocational Education Research)는 호주의 국가직�
 
 [26] Jobs and Skills Australia. (2025, August 14). Our Gen AI transition: Implications for work and skills (Final overarching report). · 인쇄 p. 7 · PDF p. 8, Executive summary · https://www.jobsandskills.gov.au/publications/our-gen-ai-transition-implications-work-and-skills
 
-[27] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · 인쇄 p. 57 · PDF p. 71 · https://doi.org/10.22617/TCS220019-2
+[27] Ford, L., & Roberts, D. A. (2013). Expansion, 1820–50. In A. Bashford & S. Macintyre (Eds.), The Cambridge history of Australia (Vol. 1, pp. 121–148). Cambridge University Press. · 공개 장 요약, Early expansion, 1822–27 · https://doi.org/10.1017/CHO9781107445758.008
+
+[28] Baker, D. W. A. (1967). Mitchell, Sir Thomas Livingstone (1792–1855). In Australian dictionary of biography (Vol. 2). Melbourne University Press. · 1827~1830년 뉴사우스웨일스 측량행정과 도로·교량 업무 · https://adb.anu.edu.au/biography/mitchell-sir-thomas-livingstone-2463/text3297
+
+[29] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · pp. 23–24 (조선 과정 배치·1875년 제작 및 한계), pp. 25–29 (유학 및 귀국 후 경력), pp. 29–30 (종합 평가) · https://doi.org/10.3724/SP.J.1461.2020.02001
+
+[30] Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. · pp. 48–50, 62–66 · https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
+
+[31] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · p. 57 (PDF p. 71): 소련식 공장부설학교, 1998년 산업부처 소속 교육기관 이관 및 학교 기반 훈련체제 · https://doi.org/10.22617/TCS220019-2
+
+[32] Bowman, K., & McKenna, S. (2016). The development of Australia's national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · pp. 14–18, Table 1, pp. 22–23, 31: 연방·주 합의, ANTA, 산업 주도 교육훈련 기준과 훈련시장 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
+
+[33] Ford, L., & Roberts, D. A. (2013). Expansion, 1820–50. In A. Bashford & S. Macintyre (Eds.), The Cambridge history of Australia (Vol. 1, pp. 121–148). Cambridge University Press. · 공개 장 요약, Early expansion, 1822–27 · https://doi.org/10.1017/CHO9781107445758.008
+
+[34] Baker, D. W. A. (1967). Mitchell, Sir Thomas Livingstone (1792–1855). In Australian dictionary of biography (Vol. 2). Melbourne University Press. · 본문, 1827~1830년 · https://adb.anu.edu.au/biography/mitchell-sir-thomas-livingstone-2463/text3297
+
+[35] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · 인쇄 p. 57 · PDF p. 71 · https://doi.org/10.22617/TCS220019-2
 
 ---
 
 ## 06. 호주·중국 직업교육훈련의 제공기관
+
+### 발표 흐름
+
+호주에서 VET는 직업교육훈련 부문 전체입니다. RTO는 국가 인정 교육훈련을 제공할 수 있도록 등록된 기관이며 TAFE는 주·준주 정부 소유의 대표적인 공공 제공기관입니다. 민간과 기업 등도 RTO가 될 수 있습니다. 중국의 직업교육법은 직업학교교육과 직업훈련을 포괄합니다. 중등에는 중등전문학교·직업고급중학교·기공학교, 고등에는 전문대와 학부 이상의 직업교육이 있습니다. 학교와 기업 등도 취업 전·재직·재취업 훈련을 제공할 수 있습니다.
 
 ### 호주 VET와 TAFE·RTO의 제도적 위치
 
@@ -212,6 +260,10 @@ TAFE에서 제공하는 교육에는 직업 진입을 위한 실무 기술교육
 
 NSW는 New South Wales(뉴사우스웨일스주)입니다. TAFE NSW는 1833년 시드니 기계공교육기관을 역사적 전신으로 소개하고, 1883년 주정부가 기술교육기관을 인수한 사건을 주요 연혁으로 제시합니다. 1974년 캉간 보고서는 기존 기술학교를 성인의 계속교육과 공공 교육 접근 지원을 포함하는 기관으로 발전시키는 방향을 강조했습니다. 1833년 당시 이미 현재와 동일한 TAFE라는 법적 형태가 존재했다는 뜻은 아닙니다. 오른쪽 사진은 2026년에 발행된 TAFE NSW 2027 학생 안내서 9쪽의 자동차 실습실입니다. 차량과 정비 작업공간을 확인할 수 있지만 사진 자체가 특정 과정의 교육성과를 입증하지는 않습니다. 2014년 호주 의회의 TAFE 조사보고서 소개 영상은 공공 기술·계속교육의 역할을 이해하는 보충자료입니다. [9] [10] [11] [12] [13]
 
+### 약어 및 기관의 층위
+
+VET(Vocational Education and Training)는 교육훈련 부문, RTO(Registered Training Organisation)는 등록훈련기관, TAFE(Technical and Further Education)는 기술·계속교육의 대표 공공 제공기관입니다. 중국 중전(中专)은 중등전문학교, 직고(职高)는 직업고급중학교, 기공학교(技工学校)는 기능인력 양성기관입니다. 제도의 범위와 교육 제공기관의 유형을 구별합니다. [2] [1] [6] [7]
+
 #### 주석
 
 [1] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 11 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
@@ -226,13 +278,13 @@ NSW는 New South Wales(뉴사우스웨일스주)입니다. TAFE NSW는 1833년 �
 
 [6] Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). · 제2조 · https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
 
-[7] Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). · arts. 2, 14–16 · https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
+[7] Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). · arts. 2–3, 14–16, 20, 30, 51, 53 · https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
 
 [8] Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). · 제53조 · https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
 
 [9] TAFE NSW. (n.d.-c). History of TAFE NSW. Retrieved November 27, 2026, from · 기관 공식 연혁, 1800s · https://www.tafensw.edu.au/about/history
 
-[10] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · pp. 11–19, 24–28, 54–55, 96–98: 식민지 기술학교, 연방 재건훈련, 캉간 개혁, 훈련생제도 및 훈련패키지 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+[10] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · pp. 11–12, 24–28 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
 [11] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 26 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
@@ -244,123 +296,145 @@ NSW는 New South Wales(뉴사우스웨일스주)입니다. TAFE NSW는 1833년 �
 
 ## 07. 근대 기술교육기관의 형성과 산업인력 양성
 
-### 호주: 설립 배경과 교육대상
+### 발표 흐름
 
-1827년 호바트와 1833년 시드니의 기계공교육기관은 영국의 노동자 교육운동을 바탕으로 당시 직업을 가지고 일하는 기능공·장인에게 과학 지식과 교양을 제공하려 했습니다. 오늘날의 기계공학 전문학교와 달리 도서관·강연·수업을 제공하는 성인교육기관이었습니다. 1831년 호주로 이주하던 스코틀랜드 출신 목수·석공·대장장이 등은 시드니의 대학 건축을 위해 모집되어 항해 중 교육을 받았습니다. 일부는 1833년 시드니 기관의 설립 활동에도 참여하였습니다. [1] [2] [3]
+1820~1830년대 호주에는 아직 연방국가가 성립하지 않았습니다. 영국 식민지의 정착·토지이용 확대와 도시 건설, 도로·교량 정비로 측량과 건축기술이 필요했고 기능인력도 부족했습니다. 호바트와 시드니의 기계공교육기관은 기존 기능공에게 수학과 과학, 교양을 제공하려 했습니다. 반면 중국은 두 차례 아편전쟁 이후 서구의 해군력에 대응할 근대 선박과 기술자가 필요했습니다. 1866년 푸저우 조선기관과 선정학당을 창립하여 조선·항해 교육을 생산기관과 연결했습니다. 양국 모두 교육의 목표와 실제 참여 사이에는 차이가 있었습니다.
+
+### 호주의 1820~1830년대: 식민지 정착 확대와 기술 수요
+
+이 시기의 호주는 영국 식민지들이었으며 1901년 연방 성립 이전입니다. 식민 정착과 농업·목축 확대, 도시의 성장, 정착지 사이 도로 개설은 토지 경계 측량, 건축·교량 설계 및 물자운송에 필요한 기술 수요를 발생시켰습니다. 1827년 뉴사우스웨일스 측량 행정에는 측량기기와 기술자 부족, 토지 경계 및 측량오차 문제가 있었고, 1829년 측량 책임에 도로·교량도 포함되었습니다. 이러한 지역의 필요는 호바트 교육계획의 건축·측량·항해 응용수학과 영국의 기능공 교육 전통을 이해하는 시대적 배경입니다. 다만 교육생이 측량국에 취업했다는 기록으로 해석하지 않습니다. 식민지 확장은 원주민의 토지 박탈과 저항도 수반했습니다. 영국 노동자 교육운동의 영향을 받은 이 기관은 도서관·강연·수업을 제공하는 성인교육기관이었습니다. 1831년 스코틀랜드 출신 목수·석공 등 이주 기능공의 선상 학습과 시드니 대학 건축 활동은 이러한 교육 수요를 보여주는 사례입니다. [1] [2] [3] [4] [5] [6] [11]
+
+### 중국의 1860년대: 외세의 군사·기술적 우위와 양무운동
+
+제1차 아편전쟁(1839~1842)과 제2차 아편전쟁(1856~1860) 이후 청은 개항과 대외적 압력을 경험했습니다. 양무운동은 서구 군사·산업기술을 도입하여 국가 역량을 강화하려는 개혁이었습니다. 1866년 좌종당(左宗棠)이 추진한 푸저우 조선기관은 근대 함선을 자체적으로 건조할 역량을 기르려 했고, 이를 위해 조선·기관·항해·제도와 현장작업을 담당할 인력을 양성했습니다. 서구 기술에 대응하는 교육기관의 성립이라는 점에서 호주와 목적 및 운영주체가 달랐습니다. 1868년 예포에서는 15~18세 견습생을 대상으로 생산작업과 이론교육을 조직했습니다. 과거제가 주류였던 환경에서는 서학 교육의 지원자 모집에도 어려움이 있었습니다. [7] [8] [9] [10] [14] [15] [16]
 
 ### 호주: 교육내용과 산업 관련 응용교육
 
-호바트의 교육계획은 산술·대수·기하·삼각법을 건축·측량·항해 등에 적용하는 교육을 포함했습니다. 자연과학·실험·응용역학과 교양교육도 계획했습니다. 이 자료는 교육계획에 제시된 산업 관련 응용 분야이지 교육생이 실제 취업하거나 직무를 바꾼 기록은 아닙니다. 태즈메이니아대학교 도서관의 1843년 도서목록 소장정보에 실린 1827년 교육계획 해설은 Petrow(1993)의 연구를 인용한 것입니다. 호주의 초기 기관은 재직 기능공·장인의 지식과 기술 향상을 지향했다는 점과 실제 참여가 제한되었다는 점을 구분하여 설명하겠습니다. [3] [2]
+호바트의 교육계획은 산술·대수·기하·삼각법을 건축·측량·항해 등에 적용하는 교육을 포함했습니다. 자연과학·실험·응용역학과 교양교육도 계획했습니다. 이 자료는 교육계획에 제시된 산업 관련 응용 분야이지 교육생이 실제 취업하거나 직무를 바꾼 기록은 아닙니다. 태즈메이니아대학교 도서관의 1843년 도서목록 소장정보에 실린 1827년 교육계획 해설은 Petrow(1993)의 연구를 인용한 것입니다. 호주의 초기 기관은 재직 기능공·장인의 지식과 기술 향상을 지향했다는 점과 실제 참여가 제한되었다는 점을 구분하여 설명하겠습니다. [4] [11]
 
 ### 호주: 교육기회의 제약과 후속 변화
 
-당초 기능공을 주요 대상으로 삼았지만 실제 호바트의 기능공 참여는 낮았고 시드니에서는 상인·사무원 등 중산층 회원이 확대되었습니다. 일하는 사람에게 교육을 제공한다는 목표와 실제 참여의 차이가 생겼습니다. 호바트 기관은 1871년 재정난과 지지 감소로 폐쇄되었습니다. 시드니에서는 산업화에 따라 보다 실용적인 교육 수요가 커져 1878년 실험실 수업 개시, 1879년 기술·노동자대학 공식 개교, 1883년 주정부 인수로 이어졌습니다. [4] [2] [5]
-
-### 중국: 설립 배경과 교육대상
-
-청말 양무운동은 서구 군사·산업기술을 도입하여 국가의 역량을 강화하려는 움직임이었습니다. 푸저우 조선기관의 교육조직은 1866년 창립과 1867년 개학을 거쳐 조선·항해에 필요한 전문인력을 양성했습니다. 청소년을 대상으로 조선·항해·제도 과정을 운영했고, 1868년에는 15~18세 견습생을 대상으로 예포(艺圃)를 운영하였습니다. 과거제가 주류였던 당시에는 서학 교육의 지원자 모집이 쉽지 않았다는 지역사 기록도 있습니다. [6] [7] [8] [9]
+당초 기능공을 주요 대상으로 삼았지만 실제 호바트의 기능공 참여는 낮았고 시드니에서는 상인·사무원 등 중산층 회원이 확대되었습니다. 일하는 사람에게 교육을 제공한다는 목표와 실제 참여의 차이가 생겼습니다. 호바트 기관은 1871년 재정난과 지지 감소로 폐쇄되었습니다. 시드니에서는 산업화에 따라 보다 실용적인 교육 수요가 커져 1878년 실험실 수업 개시, 1879년 기술·노동자대학 공식 개교, 1883년 주정부 인수로 이어졌습니다. [12] [11] [13]
 
 ### 중국: 교육내용·산업 배치·교육기회
 
-조선 및 항해 과정에서는 외국어와 수학·물리학, 실제 조선·항해 기술을 가르쳤고, 제도 과정에서는 작업 도면 작성, 견습 과정에서는 주간 공장 작업과 이론수업을 결합했습니다. 교육기관은 조선소의 기술관리자, 선박 운항 및 기관 담당 인력, 기능공을 공급하는 목적을 가지고 있었습니다. 1874년 보고서에서 실제 작업부서 배치와 선박 근무 기록을 확인할 수 있지만 엄격한 선발과 중도 이탈도 발생했습니다. 다음 장표에서 구체적인 인력 배치를 살펴보겠습니다. [10] [11] [12] [13]
+조선 및 항해 과정에서는 외국어와 수학·물리학, 실제 조선·항해 기술을 가르쳤고, 제도 과정에서는 작업 도면 작성, 견습 과정에서는 주간 공장 작업과 이론수업을 결합했습니다. 교육기관은 조선소의 기술관리자, 선박 운항 및 기관 담당 인력, 기능공을 공급하는 목적을 가지고 있었습니다. 1874년 보고서에서 실제 작업부서 배치와 선박 근무 기록을 확인할 수 있지만 엄격한 선발과 중도 이탈도 발생했습니다. 다음 장표에서 구체적인 인력 배치를 살펴보겠습니다. [17] [18] [19] [20]
 
 ### 사진 사료와 비교의 의미
 
-왼쪽은 1869년 시드니 기계공교육기관, 오른쪽은 1867~1871년경 푸저우 조선기관의 전경입니다. 두 사진은 교육기관과 생산시설의 공간적 배경을 보여줍니다. 호주는 기존 직업인의 지식·교양 향상과 산업 관련 응용교육을 지향했지만 실제 기능공 참여는 제한적이었습니다. 중국은 조선·항해·제도·견습 인력을 양성하고 일부 교육생을 실제 작업장과 선박에 배치한 기록이 있습니다. 교육 목적과 실제 산업 연계가 같은 근거 수준에 있지 않음을 염두에 두고, 양국 모두 교육의 목표와 실질적 참여기회를 함께 살펴보겠습니다. [14] [15] [4] [10]
+왼쪽은 1869년 시드니 기계공교육기관, 오른쪽은 1867~1871년경 푸저우 조선기관의 전경입니다. 두 사진은 교육기관과 생산시설의 공간적 배경을 보여줍니다. 호주는 기존 직업인의 지식·교양 향상과 산업 관련 응용교육을 지향했지만 실제 기능공 참여는 제한적이었습니다. 중국은 조선·항해·제도·견습 인력을 양성하고 일부 교육생을 실제 작업장과 선박에 배치한 기록이 있습니다. 교육 목적과 실제 산업 연계가 같은 근거 수준에 있지 않음을 염두에 두고, 양국 모두 교육의 목표와 실질적 참여기회를 함께 살펴보겠습니다. [21] [22] [12] [17]
 
 #### 주석
 
-[1] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 11 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+[1] Ford, L., & Roberts, D. A. (2013). Expansion, 1820–50. In A. Bashford & S. Macintyre (Eds.), The Cambridge history of Australia (Vol. 1, pp. 121–148). Cambridge University Press. · 공개 장 요약, Early expansion, 1822–27 · https://doi.org/10.1017/CHO9781107445758.008
 
-[2] Freyne, C. (2010). The school of arts movement. Dictionary of Sydney. · A makeshift mechanics’ institute at sea; Top-down or bottom-up? · https://dictionaryofsydney.org/entry/the_school_of_arts_movement
+[2] Baker, D. W. A. (1967). Mitchell, Sir Thomas Livingstone (1792–1855). In Australian dictionary of biography (Vol. 2). Melbourne University Press. · 1827~1830년 뉴사우스웨일스 측량행정과 도로·교량 업무 · https://adb.anu.edu.au/biography/mitchell-sir-thomas-livingstone-2463/text3297
 
-[3] University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen's Land Mechanics' Institution (1843) [Repository record]. · 소장자료 해설 Abstract (1843년 도서목록 서지와 구별) · https://eprints.utas.edu.au/23823/
+[3] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 11 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[4] Petrow, S. (2006). Mechanics' institutes. In The companion to Tasmanian history. Centre for Tasmanian Historical Studies, University of Tasmania. · 본문 Mechanics’ Institutes · https://www.utas.edu.au/library/companion_to_tasmanian_history/M/Mechanics%20Institutes.htm
+[4] University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen's Land Mechanics' Institution (1843) [Repository record]. · 소장자료 해설 Abstract (1843년 도서목록 서지와 구별) · https://eprints.utas.edu.au/23823/
 
-[5] Dunn, M. (2011). Technical and Working Men's College. Dictionary of Sydney. · The college opens; The government takes over · https://dictionaryofsydney.org/index.php/entry/technical_and_working_mens_college
+[5] Ford, L., & Roberts, D. A. (2013). Expansion, 1820–50. In A. Bashford & S. Macintyre (Eds.), The Cambridge history of Australia (Vol. 1, pp. 121–148). Cambridge University Press. · 공개 장 요약, Early expansion, 1822–27 · https://doi.org/10.1017/CHO9781107445758.008
 
-[6] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
+[6] Baker, D. W. A. (1967). Mitchell, Sir Thomas Livingstone (1792–1855). In Australian dictionary of biography (Vol. 2). Melbourne University Press. · 본문, 1827~1830년 · https://adb.anu.edu.au/biography/mitchell-sir-thomas-livingstone-2463/text3297
 
-[7] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. · 求是堂艺局开创 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
+[7] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · pp. 23–24 (조선 과정 배치·1875년 제작 및 한계), pp. 25–29 (유학 및 귀국 후 경력), pp. 29–30 (종합 평가) · https://doi.org/10.3724/SP.J.1461.2020.02001
 
-[8] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 22 · PDF p. 25 · https://archive.org/details/foochowarsenala00giqugoog/page/n24/mode/2up
+[8] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
 
-[9] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. · 别具特色的艺圃 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
+[9] Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. https://doi.org/10.1007/s12186-025-09368-3 · pp. 1, 15, 17 · https://doi.org/10.1007/s12186-025-09368-3
 
-[10] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 19 · PDF p. 22 · https://archive.org/details/foochowarsenala00giqugoog/page/n21/mode/2up
+[10] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · p. 1 · https://doi.org/10.3724/SP.J.1461.2020.02001
 
-[11] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 32 · PDF p. 35 · https://archive.org/details/foochowarsenala00giqugoog/page/n34/mode/2up
+[11] Freyne, C. (2010). The school of arts movement. Dictionary of Sydney. · A makeshift mechanics’ institute at sea; Top-down or bottom-up? · https://dictionaryofsydney.org/entry/the_school_of_arts_movement
 
-[12] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 20 · PDF p. 23 · https://archive.org/details/foochowarsenala00giqugoog/page/n22/mode/2up
+[12] Petrow, S. (2006). Mechanics' institutes. In The companion to Tasmanian history. Centre for Tasmanian Historical Studies, University of Tasmania. · 본문 Mechanics’ Institutes · https://www.utas.edu.au/library/companion_to_tasmanian_history/M/Mechanics%20Institutes.htm
 
-[13] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · pp. 23–24, 29–30 · https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=29
+[13] Dunn, M. (2011). Technical and Working Men's College. Dictionary of Sydney. · The college opens; The government takes over · https://dictionaryofsydney.org/index.php/entry/technical_and_working_mens_college
 
-[14] Trevor, W. C. (1869). The Sydney Mechanics’ School of Arts, Pitt Street [Photograph]. State Library of New South Wales. · 1869년 촬영 · NSW 주립도서관 · https://commons.wikimedia.org/wiki/File:School_of_Arts,_Sydney_1869.jpg
+[14] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. · 求是堂艺局开创 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
 
-[15] Panorama of the Foochow Arsenal [Photograph]. (ca. 1867–1871). Canadian Centre for Architecture. · 1867~1871년경 · CCA 소장 · https://commons.wikimedia.org/wiki/File:Foochow_Arsenal.jpg
+[15] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 22 · PDF p. 25 · https://archive.org/details/foochowarsenala00giqugoog/page/n24/mode/2up
+
+[16] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. · 别具特色的艺圃 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
+
+[17] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 19 · PDF p. 22 · https://archive.org/details/foochowarsenala00giqugoog/page/n21/mode/2up
+
+[18] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 32 · PDF p. 35 · https://archive.org/details/foochowarsenala00giqugoog/page/n34/mode/2up
+
+[19] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 20 · PDF p. 23 · https://archive.org/details/foochowarsenala00giqugoog/page/n22/mode/2up
+
+[20] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · pp. 23–24, 29–30 · https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=29
+
+[21] Trevor, W. C. (1869). The Sydney Mechanics’ School of Arts, Pitt Street [Photograph]. State Library of New South Wales. · 1869년 촬영 · NSW 주립도서관 · https://commons.wikimedia.org/wiki/File:School_of_Arts,_Sydney_1869.jpg
+
+[22] Panorama of the Foochow Arsenal [Photograph]. (ca. 1867–1871). Canadian Centre for Architecture. · 1867~1871년경 · CCA 소장 · https://commons.wikimedia.org/wiki/File:Foochow_Arsenal.jpg
 
 ---
 
-## 08. 푸저우 선정학당의 교육과정과 인력 진출
+## 08. 푸저우 선정학당의 교육경로와 실제 인력 진출
 
-### 교육대상과 네 교육경로
+### 발표 흐름
 
-푸저우 선정학당은 1866년 설립되어 1867년 개학했습니다. 조선기관의 교육조직은 전학당(前学堂) 조선 과정, 후학당(后学堂)의 항해·기관 운용 과정, 회사원(绘事院, 공학제도 교육·설계부서), 예포(艺圃, 견습교육) 등으로 분화했습니다. 하나의 교육조직이 기술관리자, 운항 인력, 도면 작성 인력 및 숙련 기능공이라는 서로 다른 과업의 인력을 양성하는 체계를 형성한 것입니다. [1] [2] [3] [4]
+선정학당은 1866년 창립하고 1867년 개학했습니다. 전학당은 프랑스어 조선학교, 후학당은 영어 항해·기관학교, 회사원은 도면 작성과 공학제도, 예포는 생산작업과 이론수업을 결합한 견습교육입니다. 조선학교의 초기 두 모집집단 105명 중 1874년 초 39명만 남았고, 보고서에는 사망 6명과 퇴교 60명이 기록되어 있습니다. 39명은 졸업자나 취업자가 아니라 해당 시점에 남아 있던 교육생입니다. 1874년 상위 두 반 14명의 실제 작업장 배치와 별도 기관과정 14명의 선박 근무, 1875년 선박 설계 업무, 유럽 유학 후 기술관리자·교원 진출은 특정 집단에서 확인된 성과입니다.
+
+### 네 교육경로는 무엇을 의미하는가
+
+전학당(前学堂)은 조선기술을 가르친 프랑스어 과정, 후학당(后学堂)은 항해·기관운용을 가르친 영어 과정입니다. 회사원(绘事院)은 선박과 기계부품의 도면 작성 인력을 양성한 제도교육 조직, 예포(艺圃)는 조선소 견습생이 작업과 이론수업을 병행하는 조직입니다. 조선학교의 제도과정 출신 상위 학생 10명의 이동은 교육경로의 연계 사례입니다. 생산기관 내에서 서로 다른 직무를 위한 교육이 분화되었습니다. [1] [2] [3] [4] [7] [6]
+
+### 잔류 39명의 정확한 의미
+
+Giquel(1874, p. 20)의 조선학교 보고는 입학생 105명 가운데 39명만 남았고 6명이 사망했으며 60명이 교육과정을 따라가기 어렵다는 이유로 퇴교했다고 기록합니다. 이는 1874년 초의 잔류 기록으로 39명을 졸업자나 취업자로 해석할 수 없습니다. 이 자료는 높은 수준의 조선교육을 운영하는 과정에서 교육 지속의 어려움이 발생했음을 보여줍니다. 보고서는 당시 사업 책임자의 기록이라는 성격도 고려합니다. [5] [6]
 
 ### 전학당: 조선기술과 실제 작업부서 배치
 
-프랑스어로 조선기술과 수학·물리·제도를 가르쳤고 이론교육을 기관 제작과 선체 건조에 결합했습니다. 1874년 지켈(Prosper Giquel) 보고서 19쪽은 조선 과정의 상위 두 반 14명을 구체적으로 기록합니다. 6명은 기관 조립 작업장, 6명은 선체 관련 목공 작업장, 1명은 건강상의 이유로 교사 보조, 1명은 정밀시계 작업장에 배치되었습니다. 이는 추정 진출 분야가 아니라 보고서에 기록된 당시 업무 배치입니다. [5] [6]
+프랑스어로 조선기술과 수학·물리·제도를 가르쳤고 이론교육을 기관 제작과 선체 건조에 결합했습니다. 1874년 지켈(Prosper Giquel) 보고서 19쪽은 조선 과정의 상위 두 반 14명을 구체적으로 기록합니다. 6명은 기관 조립 작업장, 6명은 선체 관련 목공 작업장, 1명은 건강상의 이유로 교사 보조, 1명은 정밀시계 작업장에 배치되었습니다. 이는 추정 진출 분야가 아니라 보고서에 기록된 당시 업무 배치입니다. [8] [9]
 
 ### 후학당: 항해 이론·실습선과 선박기관 운용
 
-영어 항해 과정은 산술·대수·기하·천문·지리 및 항해 계산을 교육했습니다. 1871년 5월 보고에서 이론 항해 과정 23명이 이수했고 20명이 실습선에 승선했으며, 나머지 3명은 건강상의 이유로 승선하지 못해 교사 보조와 번역 등의 역할을 맡았습니다. 별도의 영어 기관 운용 과정은 이미 상하이·홍콩 등의 공장에서 일한 청년을 대상으로 영어, 수학, 기관 지식과 실습을 가르쳤습니다. 1874년 보고서에는 이 기관 과정 학생 14명이 이미 조선기관의 선박에서 근무하였다고 기록합니다. 두 과정의 수치는 각각 이론 이수·실습 참여 및 실제 선박 근무의 기록이지 동일한 졸업자 수가 아닙니다. [7] [8]
+영어 항해 과정은 산술·대수·기하·천문·지리 및 항해 계산을 교육했습니다. 1871년 5월 보고에서 이론 항해 과정 23명이 이수했고 20명이 실습선에 승선했으며, 나머지 3명은 건강상의 이유로 승선하지 못해 교사 보조와 번역 등의 역할을 맡았습니다. 별도의 영어 기관 운용 과정은 이미 상하이·홍콩 등의 공장에서 일한 청년을 대상으로 영어, 수학, 기관 지식과 실습을 가르쳤습니다. 1874년 보고서에는 이 기관 과정 학생 14명이 이미 조선기관의 선박에서 근무하였다고 기록합니다. 두 과정의 수치는 각각 이론 이수·실습 참여 및 실제 선박 근무의 기록이지 동일한 졸업자 수가 아닙니다. [3] [4]
 
 ### 회사원: 제도교육과 조선 과정으로의 이동
 
-회사원은 선박·기계의 제작에 필요한 도면을 작성하는 인력을 양성하기 위한 조직입니다. 산술·기하·제도와 기관의 구성 및 부품의 도면 작성, 작업장 체험을 결합하였습니다. 지켈 보고서에는 제도학교 상위 반의 학생 10명이 조선 과정으로 이동한 기록이 나타납니다. 제도 과정에서 상위 기술교육으로 이어지는 학습경로가 실제로 존재했음을 보여줍니다. 모든 제도 과정 이수자의 취업처를 확인한 것은 아닙니다. [3]
+회사원은 선박·기계의 제작에 필요한 도면을 작성하는 인력을 양성하기 위한 조직입니다. 산술·기하·제도와 기관의 구성 및 부품의 도면 작성, 작업장 체험을 결합하였습니다. 지켈 보고서에는 제도학교 상위 반의 학생 10명이 조선 과정으로 이동한 기록이 나타납니다. 제도 과정에서 상위 기술교육으로 이어지는 학습경로가 실제로 존재했음을 보여줍니다. 모든 제도 과정 이수자의 취업처를 확인한 것은 아닙니다. [1]
 
 ### 예포: 견습 기능공과 작업반장
 
-예포는 조선소의 실제 생산 작업에 참여하는 견습생의 기술을 기르기 위한 과정입니다. 15~18세 청소년 등이 낮에는 작업장에서 배우고 밤에는 학교에서 이론교육을 받는 구조였습니다. 1874년 보고서는 산술·기하·제도와 기관의 부품 계산을 실제 작업과 연결하고, 상위 반 견습생 중 작업반장 후보로 발전할 수 있는 사람이 있었다고 평가합니다. 지역사 해설은 교육에 합격한 사람이 작업반장이나 정식 기능공이 되거나 전학당으로 진학하는 경로를 설명합니다. 실제 승진·고용의 전체 인원은 이 자료만으로 확정하지 않습니다. [4] [9]
-
-### 교육기회의 한계: 입학 105명 중 39명 잔류
-
-1874년 보고서 20쪽은 조선 과정에 들어온 105명 가운데 39명만 남았다고 기록합니다. 6명은 사망했고 60명은 교육과정을 따라가기 어렵다는 이유로 퇴교하였다고 보고했습니다. 외국어, 수학, 물리와 조선기술을 단기간에 함께 습득하는 과정의 부담 및 당시 교육체제의 선발 방식을 보여줍니다. 39명은 보고 시점에 남아 있던 인원이지 졸업자가 아니며, 초기 조선교육 전체의 취업률이나 사망률로 일반화할 수 없습니다. [10]
+예포는 조선소의 실제 생산 작업에 참여하는 견습생의 기술을 기르기 위한 과정입니다. 15~18세 청소년 등이 낮에는 작업장에서 배우고 밤에는 학교에서 이론교육을 받는 구조였습니다. 1874년 보고서는 산술·기하·제도와 기관의 부품 계산을 실제 작업과 연결하고, 상위 반 견습생 중 작업반장 후보로 발전할 수 있는 사람이 있었다고 평가합니다. 지역사 해설은 교육에 합격한 사람이 작업반장이나 정식 기능공이 되거나 전학당으로 진학하는 경로를 설명합니다. 실제 승진·고용의 전체 인원은 이 자료만으로 확정하지 않습니다. [2] [10]
 
 ### 1875년 예신호 제작: 선체·증기기관 설계 업무
 
-1874년 작업부서 배치 이후의 실제 기술활동도 확인됩니다. Li(2020, p. 23)는 정일창(丁日昌)의 1876년 상주문을 인용하여, 1875년 착수한 소형 목조 선박 예신(藝新, Yixin)의 제작을 첫 조선학교 교육생 집단이 주도했다고 설명합니다. 오덕장(吳德章), 나진록(羅臻祿), 유학시(遊學詩)는 선체 설계도를 작성했고 왕교년(汪喬年)은 증기기관 설계도를 작성했습니다. 교육을 받아 현장에 배치된 인력이 실제 생산의 설계 업무를 수행한 사례입니다. 다만 당시 선박의 기술적 수준과 해외 설계·부품 의존 문제는 별도로 살펴야 합니다. 특정 사례가 전체 교육생의 기술자립을 입증하지는 않습니다. [11] [2]
+1874년 작업부서 배치 이후의 실제 기술활동도 확인됩니다. Li(2020, p. 23)는 정일창(丁日昌)의 1876년 상주문을 인용하여, 1875년 착수한 소형 목조 선박 예신(藝新, Yixin)의 제작을 첫 조선학교 교육생 집단이 주도했다고 설명합니다. 오덕장(吳德章), 나진록(羅臻祿), 유학시(遊學詩)는 선체 설계도를 작성했고 왕교년(汪喬年)은 증기기관 설계도를 작성했습니다. 교육을 받아 현장에 배치된 인력이 실제 생산의 설계 업무를 수행한 사례입니다. 다만 당시 선박의 기술적 수준과 해외 설계·부품 의존 문제는 별도로 살펴야 합니다. 특정 사례가 전체 교육생의 기술자립을 입증하지는 않습니다. [11] [6]
 
 ### 1877년 이후 유럽 유학과 귀국 후 경력
 
-조선기관은 교육생의 후속 학습도 추진했습니다. Li(2020, pp. 25–26, 29)에 따르면 첫 유학단은 1877년 3월 유럽으로 파견되었고, 첫 집단의 다수는 귀국 후 푸저우 조선기관의 생산부서 책임자 또는 학교 교원으로 활동했습니다. 19세기 조선교육의 의미는 처음 배운 기술을 현장에서 사용하는 것뿐 아니라 추가 학습을 거쳐 기술관리와 후속 인력양성을 담당하는 경력경로를 형성했다는 데 있습니다. 이 기록은 첫 유학단의 경력에 관한 후대 연구이며 모든 선정학당 학생의 장기 취업성과를 나타내는 것은 아닙니다. [12] [2]
+조선기관은 교육생의 후속 학습도 추진했습니다. Li(2020, pp. 25–26, 29)에 따르면 첫 유학단은 1877년 3월 유럽으로 파견되었고, 첫 집단의 다수는 귀국 후 푸저우 조선기관의 생산부서 책임자 또는 학교 교원으로 활동했습니다. 19세기 조선교육의 의미는 처음 배운 기술을 현장에서 사용하는 것뿐 아니라 추가 학습을 거쳐 기술관리와 후속 인력양성을 담당하는 경력경로를 형성했다는 데 있습니다. 이 기록은 첫 유학단의 경력에 관한 후대 연구이며 모든 선정학당 학생의 장기 취업성과를 나타내는 것은 아닙니다. [12] [6]
 
 ### 산업과 교육의 관계 및 성과 범위
 
-조선소 자체가 기술교육의 수요처이자 실습장, 주요 인력 배치처였다는 점에서 호주의 초기 성인 강연·교육기관과 차이가 있습니다. 1874년 지켈 보고서는 실제 교육생의 배치를 기록하고, 2020년 역사연구는 1875년 실제 설계업무와 이후 유학·귀국 경력까지 추적합니다. 동시에 초기 입학생의 탈락, 유럽 설계·기술 및 자재 의존이라는 제약도 존재했습니다. 특정 인력의 기술적 진출과 교육기회, 장기 산업의 기술자립을 함께 살펴보아야 합니다. [5] [8] [11] [12] [2]
+조선소 자체가 기술교육의 수요처이자 실습장, 주요 인력 배치처였다는 점에서 호주의 초기 성인 강연·교육기관과 차이가 있습니다. 1874년 지켈 보고서는 실제 교육생의 배치를 기록하고, 2020년 역사연구는 1875년 실제 설계업무와 이후 유학·귀국 경력까지 추적합니다. 동시에 초기 입학생의 탈락, 유럽 설계·기술 및 자재 의존이라는 제약도 존재했습니다. 특정 인력의 기술적 진출과 교육기회, 장기 산업의 기술자립을 함께 살펴보아야 합니다. [8] [4] [11] [12] [6]
 
 #### 주석
 
-[1] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
+[1] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 21 · PDF p. 24 · https://archive.org/details/foochowarsenala00giqugoog/page/n23/mode/2up
 
-[2] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · pp. 23–24, 29–30 · https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=29
+[2] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 22 · PDF p. 25 · https://archive.org/details/foochowarsenala00giqugoog/page/n24/mode/2up
 
-[3] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 21 · PDF p. 24 · https://archive.org/details/foochowarsenala00giqugoog/page/n23/mode/2up
+[3] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 30 · PDF p. 33 · https://archive.org/details/foochowarsenala00giqugoog/page/n32/mode/2up
 
-[4] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 22 · PDF p. 25 · https://archive.org/details/foochowarsenala00giqugoog/page/n24/mode/2up
+[4] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 32 · PDF p. 35 · https://archive.org/details/foochowarsenala00giqugoog/page/n34/mode/2up
 
-[5] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 19 · PDF p. 22 · https://archive.org/details/foochowarsenala00giqugoog/page/n21/mode/2up
+[5] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 20 · PDF p. 23 · https://archive.org/details/foochowarsenala00giqugoog/page/n22/mode/2up
 
-[6] Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. https://doi.org/10.1007/s12186-025-09368-3 · PDF p. 17 · https://doi.org/10.1007/s12186-025-09368-3
+[6] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · pp. 23–24, 29–30 · https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=29
 
-[7] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 30 · PDF p. 33 · https://archive.org/details/foochowarsenala00giqugoog/page/n32/mode/2up
+[7] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
 
-[8] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 32 · PDF p. 35 · https://archive.org/details/foochowarsenala00giqugoog/page/n34/mode/2up
+[8] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 19 · PDF p. 22 · https://archive.org/details/foochowarsenala00giqugoog/page/n21/mode/2up
 
-[9] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. · 别具特色的艺圃 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
+[9] Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. https://doi.org/10.1007/s12186-025-09368-3 · PDF p. 17 · https://doi.org/10.1007/s12186-025-09368-3
 
-[10] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 20 · PDF p. 23 · https://archive.org/details/foochowarsenala00giqugoog/page/n22/mode/2up
+[10] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. · 别具特色的艺圃 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
 
 [11] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · p. 23 · PDF p. 23 · https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=23
 
@@ -370,61 +444,77 @@ NSW는 New South Wales(뉴사우스웨일스주)입니다. TAFE NSW는 1833년 �
 
 ## 09. 기술교육의 제도화와 직업교육 진흥단체
 
+### 발표 흐름
+
+호주는 제조업과 기술교육 수요가 성장하면서 1897년 런던 국제 기술교육회의 이후 유럽의 체계적 기술교육에 주목했습니다. 1899년 빅토리아주 핑크 위원회는 기술교육의 개선과 확대를 조사했고, 후속 주별 조사에서 분절된 행정과 중등교육 연계 문제를 확인했습니다. 중국은 1894~1895년 청일전쟁 패배 이후 전통 교육의 한계를 인식하며 일본의 근대 학제를 참고했습니다. 일본의 메이지 개혁 성과와 가까운 지리·유학 및 교원 지원이 수용을 용이하게 했습니다. 1902·1904·1913년 학제 개편과 1917년 중화직업교육사는 국가와 교육·실업계가 함께 직업교육을 제도화한 사례입니다.
+
+### 핑크 위원회(Fink Commission)의 배경과 역할
+
+1897년 런던 국제 기술교육회의 이후 유럽의 기술교육 체제에 대한 관심이 확대되었습니다. 1899년 빅토리아에서 여러 이해집단의 기술교육 개선 요구에 따라 핑크 위원회가 설치되었습니다. 이후 NSW(1901), 태즈메이니아(1904), 남호주(1905), 퀸즐랜드(1909) 등의 조사에서는 행정의 분절, 명확한 목표의 부족, 중등교육과의 연계 문제를 확인했습니다. 기술교육을 체계적으로 발전시키고 직업교육의 기반이 되는 중등교육을 정비할 필요가 있다는 문제 인식입니다. [1] [2] [3]
+
+### 왜 중국은 일본의 학제를 참고했는가
+
+1894~1895년 청일전쟁 패배와 전통 교육에 대한 비판은 교육개혁의 필요성을 높였습니다. 일본은 메이지유신 이후 학교제도와 산업인력을 함께 발전시킨 동아시아의 사례로 인식되었습니다. 중국 개혁가에게 일본은 서구보다 가까운 유학·제도조사 대상이었고 일본 교사 초빙 등의 지원도 가능했습니다. 1902년 학제는 본격 시행에 실패했고 1904년에는 직업교육을 별도 체제로 구분했으며, 공화국 성립 후 1912~1913년 새로운 학제가 마련되었습니다. 일본 학제를 그대로 복제했다기보다 당시 중국의 정치·교육 환경에 맞추어 선택적으로 수용한 과정입니다. [4] [5] [6]
+
 ### 1878~1883년 시드니 기술교육기관의 발전
 
-시드니 기계공교육기관은 산업의 기계화와 노동계·기술자 단체의 요구에 대응하여 더욱 실용적인 교육을 제공하는 노동자 기술대학을 발전시켰습니다. 1878년 화학실험실 수업이 시작되었고 1879년 5월 공식 개교했습니다. 1879년 478명, 1880년 1,198명의 등록 기록이 있으며, 산술·글쓰기뿐 아니라 화학·역학·기계제도·건축제도 등 여러 과목을 가르쳤습니다. 1883년 주정부가 기술교육 운영을 인수하는 흐름은 후속 주별 기술교육체제의 성립과 연결됩니다. 등록 건수는 취업 인원이 아닙니다. [1] [2]
-
-### 1899년 Fink 위원회와 주별 기술교육
-
-Fink Commission(핑크 위원회)은 1899년 호주 빅토리아주에서 기술교육의 개선과 확대 요구를 검토하기 위해 구성된 조사위원회입니다. 이후 다른 주의 조사도 기술교육과 학교교육의 관계를 다루었습니다. 지역별 기술교육의 형성은 전국 단일 체제로 즉시 통합되었다는 의미가 아니라 주정부별 교육행정의 발전을 보여줍니다. [3]
+시드니 기계공교육기관은 산업의 기계화와 노동계·기술자 단체의 요구에 대응하여 더욱 실용적인 교육을 제공하는 노동자 기술대학을 발전시켰습니다. 1878년 화학실험실 수업이 시작되었고 1879년 5월 공식 개교했습니다. 1879년 478명, 1880년 1,198명의 등록 기록이 있으며, 산술·글쓰기뿐 아니라 화학·역학·기계제도·건축제도 등 여러 과목을 가르쳤습니다. 1883년 주정부가 기술교육 운영을 인수하는 흐름은 후속 주별 기술교육체제의 성립과 연결됩니다. 등록 건수는 취업 인원이 아닙니다. [7] [2]
 
 ### 1910년 서호주 도제생 교육과 제화학교
 
-도제훈련(apprenticeship)은 숙련된 직업인의 실제 작업에 참여하면서 직업에 필요한 기술을 익히는 교육방식입니다. 1910년 서호주의 결정에서는 도제생이 기술학교 수업을 받을 수 있도록 하고 고용주가 비용을 부담하는 방식이 나타났습니다. 왼쪽 1908~1909년 어스킨빌 제화학교 사진은 재단실에서 신발 제작에 필요한 본뜨기와 재료 재단을 배우는 모습을 보여줍니다. 이 두 자료는 학교의 기술교육과 기업의 견습이 서로 연결되는 역사적 배경입니다. [2] [4]
-
-### 1902·1904·1913년 중국 학제
-
-학제는 학교의 종류, 교육단계와 수업연한 등을 조직하는 제도입니다. 1902년 임인학제(壬寅學制)는 청말의 근대 학제 시도였으나 본격적으로 시행되지 못했고, 1904년 계묘학제(癸卯學制)는 이를 수정하여 시행된 학제입니다. 중화민국 성립 이후 1912~1913년에는 임자·계축학제가 형성되었습니다. Yang과 Chia의 연구는 1902·1904·1913년의 직업교육제도 형성에서 일본의 제도를 선택적으로 수용한 과정을 분석합니다. 단순 복제보다는 각 시기의 중국 개혁 요구를 고려한 정책 수용이라는 의미입니다. [5] [6]
+도제훈련(apprenticeship)은 숙련된 직업인의 실제 작업에 참여하면서 직업에 필요한 기술을 익히는 교육방식입니다. 1910년 서호주의 결정에서는 도제생이 기술학교 수업을 받을 수 있도록 하고 고용주가 비용을 부담하는 방식이 나타났습니다. 왼쪽 1908~1909년 어스킨빌 제화학교 사진은 재단실에서 신발 제작에 필요한 본뜨기와 재료 재단을 배우는 모습을 보여줍니다. 이 두 자료는 학교의 기술교육과 기업의 견습이 서로 연결되는 역사적 배경입니다. [2] [8]
 
 ### 1917년 중화직업교육사
 
-중화직업교육사(中华职业教育社)는 황염배(黄炎培) 등의 교육·실업계 인사들이 1917년 상하이에서 창립한 직업교육 진흥단체입니다. 실업계는 상업·산업 등 경제활동에 종사하는 사람들을 뜻합니다. 교육과 실제 생산·사회생활의 관계를 개선하려는 활동이 이루어졌습니다. 오른쪽은 2021년 이 단체가 유엔에 제출한 설립 회고 자료이므로 1917년의 직접 촬영·작성 원사료로 해석하지 않습니다. 전주에 살펴본 연구학회와는 조직의 주요 기능이 다릅니다. 전후 산업화에서는 국가와 기업이 교육훈련을 제공하는 방식이 새롭게 정비됩니다. [7]
+중화직업교육사(中华职业教育社)는 황염배(黄炎培) 등의 교육·실업계 인사들이 1917년 상하이에서 창립한 직업교육 진흥단체입니다. 실업계는 상업·산업 등 경제활동에 종사하는 사람들을 뜻합니다. 교육과 실제 생산·사회생활의 관계를 개선하려는 활동이 이루어졌습니다. 오른쪽은 2021년 이 단체가 유엔에 제출한 설립 회고 자료이므로 1917년의 직접 촬영·작성 원사료로 해석하지 않습니다. 전주에 살펴본 연구학회와는 조직의 주요 기능이 다릅니다. 전후 산업화에서는 국가와 기업이 교육훈련을 제공하는 방식이 새롭게 정비됩니다. [9]
 
 #### 주석
 
-[1] Dunn, M. (2011). Technical and Working Men's College. Dictionary of Sydney. · The college opens; The government takes over · https://dictionaryofsydney.org/index.php/entry/technical_and_working_mens_college
+[1] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 14 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[2] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · pp. 14–16 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+[2] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · pp. 11–19, 24–28, 54–55, 96–98: 식민지 기술학교, 연방 재건훈련, 캉간 개혁, 훈련생제도 및 훈련패키지 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
 [3] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 14 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[4] Bootmaking class in the pattern cutting and clicking room, Erskineville Bootmaking School [Photograph]. (1909). In A quarter century of technical education in New South Wales (p. 264). Government Printer. · 1909년 간행물 p. 264 · https://commons.wikimedia.org/wiki/File:Bootmaking_class_in_the_pattern_cutting_and_clicking_room,_Erskineville_Bootmaking_School_1909.png
+[4] Yang, Y., & Chia, Y.-T. (2024). Understanding educational policy transfer: An analysis of the Japanese influence on China’s vocational education. Compare: A Journal of Comparative and International Education, 54(8), 1271–1289. · pp. 1271–1289 · 중국의 일본 직업교육제도 수용 동기 및 1902·1904·1913년 학제 · https://doi.org/10.1080/03057925.2023.2204990
 
-[5] Yang, Y., & Chia, Y.-T. (2024). Understanding educational policy transfer: An analysis of the Japanese influence on China’s vocational education. Compare: A Journal of Comparative and International Education, 54(8), 1271–1289. · 1902·1904·1913 학제 관련 본문 검색 결과 · https://doi.org/10.1080/03057925.2023.2204990
+[5] 이경자, 노하영. (2023). 계묘학제가 중국 근대교육에 미친 영향. 동아시아고대학, 71, 187–214. · 초록: 1902 임인학제·1904 계묘학제·1912~1913 학제 · https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003005187
 
-[6] 이경자, 노하영. (2023). 계묘학제가 중국 근대교육에 미친 영향. 동아시아고대학, 71, 187–214. · 초록: 1902 임인학제·1904 계묘학제·1912~1913 학제 · https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003005187
+[6] Yang, Y., & Chia, Y.-T. (2024). Understanding educational policy transfer: An analysis of the Japanese influence on China’s vocational education. Compare: A Journal of Comparative and International Education, 54(8), 1271–1289. · 공개 전문: Impulses for borrowing vocational education from Japan · https://doi.org/10.1080/03057925.2023.2204990
 
-[7] National Association of Vocational Education of China. (2021). Building a path for the right to development through vocational education (A/HRC/48/NGO/29). United Nations. · p. 2 · https://digitallibrary.un.org/record/3937489/files/A_HRC_48_NGO_29-EN.pdf
+[7] Dunn, M. (2011). Technical and Working Men's College. Dictionary of Sydney. · The college opens; The government takes over · https://dictionaryofsydney.org/index.php/entry/technical_and_working_mens_college
+
+[8] Bootmaking class in the pattern cutting and clicking room, Erskineville Bootmaking School [Photograph]. (1909). In A quarter century of technical education in New South Wales (p. 264). Government Printer. · 1909년 간행물 p. 264 · https://commons.wikimedia.org/wiki/File:Bootmaking_class_in_the_pattern_cutting_and_clicking_room,_Erskineville_Bootmaking_School_1909.png
+
+[9] National Association of Vocational Education of China. (2021). Building a path for the right to development through vocational education (A/HRC/48/NGO/29). United Nations. · p. 2 · https://digitallibrary.un.org/record/3937489/files/A_HRC_48_NGO_29-EN.pdf
 
 ---
 
-## 10. 전후 산업화와 국가·기업의 훈련 확대
+## 10. 제2차 세계대전 전후의 산업인력 양성과 재건
+
+### 발표 흐름
+
+여기서 전후는 제2차 세계대전(1939~1945) 전후입니다. 호주는 영국과 함께 전쟁에 참여하면서 군수·산업기술 인력을 양성해야 했고 1941년 기술훈련제도를 마련했습니다. 1944년 연방재건훈련제도는 제대군인의 민간 직업 복귀를 준비했습니다. 중국은 중일전쟁과 내전을 거쳐 1949년 중화인민공화국을 수립했고 사회주의 계획경제 아래 산업화를 추진했습니다. 1951년 학제 개편과 소련식 공장부설 기술학교는 산업계획에 필요한 인력을 공급하는 방식이었습니다. 1958년 대약진운동기에는 반공반독 교육이 확대되었습니다.
+
+### 전후의 의미와 국가별 차이
+
+호주의 전시훈련은 제2차 세계대전기의 군수생산과 숙련인력 수요에 대응한 제도이며, 1944년 재건훈련은 종전 후 군복무자의 민간 복귀를 준비하기 위해 시작되었습니다. 중국은 1937~1945년 중일전쟁, 이후 국공내전을 거쳐 1949년 중화인민공화국을 수립하였습니다. 1950년대의 국가 주도 산업화와 제1차 5개년 계획(1953~1957), 소련식 기술교육의 수용은 새 국가의 중·초급 기술인력 양성이라는 과제를 반영합니다. 따라서 전후라는 같은 시기에도 각국의 정치경제적 전환과 교육의 목적은 달랐습니다. [1] [2] [3] [4]
 
 ### 호주: 전시 기술훈련과 1944년 연방재건훈련
 
-호주는 1941년 기술훈련제도를 통해 전쟁 수행에 필요한 기술인력을 양성하고 기술학교의 시설과 운영을 지원했습니다. 1944년 CRTS(Commonwealth Reconstruction Training Scheme, 연방재건훈련제도)는 제대군인 등의 민간 직업 복귀를 위해 전일제·시간제 교육과 훈련을 제공했습니다. 전후 산업의 성장에도 주정부 기술학교는 재원과 시설의 부족을 겪었고 연방 재정지원이 논의되었습니다. 이 경험은 이후 공공 계속교육의 문제를 이해하는 배경입니다. [1] [2] [3] [4] [5] [6]
+호주는 1941년 기술훈련제도를 통해 전쟁 수행에 필요한 기술인력을 양성하고 기술학교의 시설과 운영을 지원했습니다. 1944년 CRTS(Commonwealth Reconstruction Training Scheme, 연방재건훈련제도)는 제대군인 등의 민간 직업 복귀를 위해 전일제·시간제 교육과 훈련을 제공했습니다. 전후 산업의 성장에도 주정부 기술학교는 재원과 시설의 부족을 겪었고 연방 재정지원이 논의되었습니다. 이 경험은 이후 공공 계속교육의 문제를 이해하는 배경입니다. [1] [3] [4] [2] [5] [6]
 
 ### 1951년 학제 개편
 
-1951년 학제 개편은 중화인민공화국 성립 후 국가의 교육체제를 정비하고 기술교육을 제도화하는 과정입니다. 계획경제는 국가가 주요 산업의 생산과 자원 배분, 필요한 인력의 양성을 계획하는 체제를 말합니다. 산업부처와 국유기업은 해당 산업에 필요한 기술인력 양성과 관련된 역할을 수행했습니다. [7] [3]
+1951년 학제 개편은 중화인민공화국 성립 후 국가의 교육체제를 정비하고 기술교육을 제도화하는 과정입니다. 계획경제는 국가가 주요 산업의 생산과 자원 배분, 필요한 인력의 양성을 계획하는 체제를 말합니다. 산업부처와 국유기업은 해당 산업에 필요한 기술인력 양성과 관련된 역할을 수행했습니다. [7] [4]
 
 ### 국유기업·산업부처와 공장부설 기술학교
 
-SOE(State-Owned Enterprise, 국유기업)는 국가가 소유한 기업을 뜻합니다. ADB의 역사연구에 따르면 중국은 소련의 school-within-factory, 즉 공장 내부 또는 인접 장소에 기술학교를 두는 방식을 참고했습니다. 학생은 생산설비에 접근하고 숙련공 및 훈련지도자의 지도를 받으며 해당 기업과 산업에서 필요한 기술·작업의 암묵지를 경험할 수 있었습니다. 학교와 기업이 조직적으로 연결되어 있다는 점에서 외부 기업에 단기 실습을 의뢰하는 현대 산학협력과 구별됩니다. [2]
+SOE(State-Owned Enterprise, 국유기업)는 국가가 소유한 기업을 뜻합니다. ADB의 역사연구에 따르면 중국은 소련의 school-within-factory, 즉 공장 내부 또는 인접 장소에 기술학교를 두는 방식을 참고했습니다. 학생은 생산설비에 접근하고 숙련공 및 훈련지도자의 지도를 받으며 해당 기업과 산업에서 필요한 기술·작업의 암묵지를 경험할 수 있었습니다. 학교와 기업이 조직적으로 연결되어 있다는 점에서 외부 기업에 단기 실습을 의뢰하는 현대 산학협력과 구별됩니다. [3]
 
 ### 1958년 이후 반공반독과 문화대혁명
 
-반공반독(半工半读)은 학업과 생산노동을 병행하는 방식입니다. 학교에서 교육을 받는 동시에 노동·생산활동에 참여하도록 한 당시의 교육 방향을 의미합니다. 1958년 이후 이러한 교육이 확대되었으나 1966~1976년 문화대혁명은 교육기관 운영에 혼란을 초래했습니다. 국유기업 부설학교의 역사적 구조는 이후 1990년대 교육기관 이관과 학교 기반 교육 확대를 이해하는 출발점이 됩니다. 같은 시기 호주는 공공 기술교육과 성인 계속교육에 관한 개혁을 논의했습니다. [3] [5] [8]
+반공반독(半工半读)은 학업과 생산노동을 병행하는 방식입니다. 학교에서 교육을 받는 동시에 노동·생산활동에 참여하도록 한 당시의 교육 방향을 의미합니다. 1958년 이후 이러한 교육이 확대되었으나 1966~1976년 문화대혁명은 교육기관 운영에 혼란을 초래했습니다. 국유기업 부설학교의 역사적 구조는 이후 1990년대 교육기관 이관과 학교 기반 교육 확대를 이해하는 출발점이 됩니다. 같은 시기 호주는 공공 기술교육과 성인 계속교육에 관한 개혁을 논의했습니다. [4] [5] [8]
 
 ### 동시대 한국의 위치(보충)
 
@@ -434,11 +524,11 @@ SOE(State-Owned Enterprise, 국유기업)는 국가가 소유한 기업을 뜻�
 
 [1] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 18 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[2] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · 인쇄 p. 57 · PDF p. 71 · https://doi.org/10.22617/TCS220019-2
+[2] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · pp. 14–16 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[3] Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. · pp. 48–50, 62–66 · https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
+[3] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · 인쇄 p. 57 · PDF p. 71 · https://doi.org/10.22617/TCS220019-2
 
-[4] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · pp. 11–19, 24–28, 54–55, 96–98: 식민지 기술학교, 연방 재건훈련, 캉간 개혁, 훈련생제도 및 훈련패키지 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+[4] Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. · pp. 48–50, 62–66 · https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
 
 [5] Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. · PDF p. 5 · https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
 
@@ -460,9 +550,17 @@ SOE(State-Owned Enterprise, 국유기업)는 국가가 소유한 기업을 뜻�
 
 ## 11. 1974~1975년 호주 TAFE 개혁과 교육기회
 
-### 캉간 보고서의 성립 배경과 기술교육 재정
+### 발표 흐름
 
-1973년 호주 정부가 구성한 기술·계속교육위원회의 위원장 Myer Kangan의 이름을 따 1974년 보고서를 캉간 보고서라고 부릅니다. 당시 기술교육은 다른 교육 부문보다 부족한 재정·시설, 교재·도서관·상담 등 학습지원 문제를 경험했습니다. 보고서의 구체적 내용은 Goozee의 2001년 역사연구를 통해 확인한 것이며 보고서 원본은 아직 확보되지 않았습니다. [1] [2]
+캉간 보고서는 1973년 호주 연방정부가 기술·계속교육의 전국 현황을 조사하기 위해 구성한 위원회의 1974년 보고서입니다. 위원장 Myer Kangan의 이름을 따 부릅니다. 1972년 노동당 휘틀럼 정부는 교육기회의 평등을 강조했고 다른 교육부문보다 재정·시설과 학습지원이 부족했던 기술교육을 전국적으로 조사했습니다. 보고서는 기술학교의 역할을 산업인력 공급에 한정하지 않고 성인 계속교육과 접근성 확대로 넓혔습니다. 오른쪽 1975년 연방법 제7조 원문에서 제2항은 균형 발전과 비교 가능한 시설 이용기회를, 제3항은 개인 요구·국가 숙련수요·경제적 자원 이용을 명시합니다. 보고서의 방향이 위원회의 법적 기능으로 나타난 사례입니다.
+
+### 왜 캉간 보고서이며, 무엇이 달라졌는가
+
+1972년 노동당 휘틀럼 정부는 교육기회 평등을 추진했습니다. 다른 교육부문에 비해 기술교육은 재정이 부족했고 기술교육 학생들은 당시 설립된 학교·고등교육 관련 위원회의 관할에서 제외되어 있었습니다. 기술교육기관 및 노동계의 요구를 계기로 1973년 연방정부가 Australian Committee on Technical and Further Education(ACOTAFE)을 구성하고 노동·이민부 차관급 공무원 Myer Kangan을 위원장으로 지명했습니다. 1974년 4월 제출된 보고서는 전국 기술교육기관 조사와 성인 계속교육, 상담·도서관·교원·시설 지원을 제시했습니다. 기술교육이 TAFE라는 독립적 교육부문의 지위와 국가적 정책 의제를 갖추는 계기가 되었고 연방 재정지원의 기반도 확대되었습니다. 보고서 원문이 아니라 Goozee(2001, pp. 24–28)의 역사연구를 통해 확인한 내용입니다. [1] [2] [3] [4]
+
+### 오른쪽 원문과 왼쪽의 대응
+
+오른쪽 A는 실제 1975년 제정법 제7조 제2항, B는 제3항의 원문입니다. 왼쪽 A·B와 같은 조항을 연결하여 읽습니다. 아래의 각 항목은 제2항의 접근 목표와 제3항의 세 가지 책무를 구체적으로 설명합니다. [5] [6]
 
 ### 성인 계속교육(recurrent education)
 
@@ -470,69 +568,91 @@ SOE(State-Owned Enterprise, 국유기업)는 국가가 소유한 기업을 뜻�
 
 ### 교육 접근과 형평성
 
-여성, 원주민, 지역 거주자, 장애인 등은 기존 교육기관의 운영방식이나 물리적·경제적 조건 때문에 교육기회를 이용하기 어려울 수 있었습니다. 따라서 교육 접근은 학교의 존재만으로 확보되는 것이 아니라 필요한 과정, 비용, 장소와 교육지원이 마련되어야 실질적으로 확보될 수 있습니다. 캉간 개혁은 이러한 문제를 공공 기술·계속교육의 역할에 포함한 전환점입니다. 다음 장표의 1975년 법률은 당시 개혁 방향이 실제 법조문으로 나타난 사례입니다. [1] [3]
+여성, 원주민, 지역 거주자, 장애인 등은 기존 교육기관의 운영방식이나 물리적·경제적 조건 때문에 교육기회를 이용하기 어려울 수 있었습니다. 따라서 교육 접근은 학교의 존재만으로 확보되는 것이 아니라 필요한 과정, 비용, 장소와 교육지원이 마련되어야 실질적으로 확보될 수 있습니다. 캉간 개혁은 이러한 문제를 공공 기술·계속교육의 역할에 포함한 전환점입니다. 다음 장표의 1975년 법률은 당시 개혁 방향이 실제 법조문으로 나타난 사례입니다. [1] [5]
 
 ### 법률의 성격과 제7조 제2항
 
-1975년 제정된 호주 연방법 Technical and Further Education Commission Act 1975의 원문입니다. 제7조 제2항 (a)는 호주에서 기술·계속교육 제공의 균형 있는 발전을, (b)는 모든 사람이 비교 가능한 교육시설을 이용할 기회를 증진하는 기능을 규정합니다. comparable facilities는 모든 지역에 완전히 동일한 시설을 설치하라는 단순한 의미가 아니라 교육을 받을 수 있는 시설과 기회를 비교 가능한 조건으로 발전시키려는 취지입니다. [3]
+1975년 제정된 호주 연방법 Technical and Further Education Commission Act 1975의 원문입니다. 제7조 제2항 (a)는 호주에서 기술·계속교육 제공의 균형 있는 발전을, (b)는 모든 사람이 비교 가능한 교육시설을 이용할 기회를 증진하는 기능을 규정합니다. comparable facilities는 모든 지역에 완전히 동일한 시설을 설치하라는 단순한 의미가 아니라 교육을 받을 수 있는 시설과 기회를 비교 가능한 조건으로 발전시키려는 취지입니다. [5]
 
 ### 제7조 제3항 (a): 개인의 요구
 
-위원회는 사람마다 필요한 특정한 종류의 기술·계속교육을 고려해야 합니다. 개인이 이미 배운 능력과 현재 직업, 새롭게 필요한 교육이 다를 수 있다는 점에서 산업인력의 수요만으로 교육을 결정하지 않는 방향을 보여줍니다. [4]
+위원회는 사람마다 필요한 특정한 종류의 기술·계속교육을 고려해야 합니다. 개인이 이미 배운 능력과 현재 직업, 새롭게 필요한 교육이 다를 수 있다는 점에서 산업인력의 수요만으로 교육을 결정하지 않는 방향을 보여줍니다. [6]
 
 ### 제7조 제3항 (b): 국가의 숙련인력 요구
 
-위원회는 기술·계속교육과정의 이수를 통해 확보할 수 있는 훈련인력과 숙련에 관한 호주의 요구도 고려하도록 되어 있습니다. 예컨대 특정 산업에 필요한 정비·운영 인력을 양성하려면 해당 교육과정과 훈련시설을 마련해야 합니다. [4]
+위원회는 기술·계속교육과정의 이수를 통해 확보할 수 있는 훈련인력과 숙련에 관한 호주의 요구도 고려하도록 되어 있습니다. 예컨대 특정 산업에 필요한 정비·운영 인력을 양성하려면 해당 교육과정과 훈련시설을 마련해야 합니다. [6]
 
 ### 제7조 제3항 (c): 자원의 경제적 활용
 
-교육을 제공하는 기관에는 시설, 교원, 교재 및 재정 등의 자원이 필요하므로 이를 경제적으로 사용할 필요도 규정합니다. 개인의 교육 요구, 국가의 인력수요, 교육자원의 활용이라는 세 요소가 함께 고려되는 것이 역사적 의미입니다. 이것은 법적으로 위원회의 기능을 정한 자료이며 실제 모든 주민의 교육 접근성이 확보되었다는 결과자료는 아닙니다. [4]
+교육을 제공하는 기관에는 시설, 교원, 교재 및 재정 등의 자원이 필요하므로 이를 경제적으로 사용할 필요도 규정합니다. 개인의 교육 요구, 국가의 인력수요, 교육자원의 활용이라는 세 요소가 함께 고려되는 것이 역사적 의미입니다. 이것은 법적으로 위원회의 기능을 정한 자료이며 실제 모든 주민의 교육 접근성이 확보되었다는 결과자료는 아닙니다. [6]
 
 #### 주석
 
-[1] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · pp. 11–19, 24–28, 54–55, 96–98: 식민지 기술학교, 연방 재건훈련, 캉간 개혁, 훈련생제도 및 훈련패키지 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+[1] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · pp. 18–19, 24–26 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
 [2] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 26 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[3] Technical and Further Education Commission Act 1975 (Cth) No. 42, ss. 3, 6–7 (Austl.). · 제7조 제2항 (b) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
+[3] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 24 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[4] Technical and Further Education Commission Act 1975 (Cth) No. 42, ss. 3, 6–7 (Austl.). · 제7조 제3항 (a)–(c) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
+[4] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 27 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+
+[5] Technical and Further Education Commission Act 1975 (Cth) No. 42, ss. 3, 6–7 (Austl.). · 제7조 제2항 (b) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
+
+[6] Technical and Further Education Commission Act 1975 (Cth) No. 42, ss. 3, 6–7 (Austl.). · 제7조 제3항 (a)–(c) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
 
 ---
 
 ## 12. 1970년대 호주 TAFE 등록 증가와 중국 직업교육의 불균형
 
+### 발표 흐름
+
+호주에서는 휘틀럼 정부가 수업료를 폐지하고 승인된 TAFE 과정 학습자에게 소득 심사 기반 지원을 제공했으며 연방 재정지원도 확대했습니다. Goozee의 자료에서 등록 건수는 1973년 400,700건, 1975년 671,013건으로 늘었습니다. 반면 중국은 대약진운동 이후 1961년 학교 통폐합과 등록 축소를 경험했고 1966~1976년 문화대혁명기에는 반공반독 교육이 정치적으로 비판받았습니다. Miao의 표에서 1965~1978년 중등전문학교의 연평균 학교 수 증가율은 6.2%, 일반 고급중학교는 21.0%입니다. 이는 직업교육기관의 상대적 발전이 지체되었다는 의미이며 호주의 등록 건수와 직접 비교할 수 있는 지표는 아닙니다.
+
+### 호주: 등록 증가의 정책적 배경
+
+Goozee(2001, pp. 27–28)는 수업료 폐지, 경쟁적 장학금 대신 소득 심사 기반 지원 도입, 연방정부의 시설·교원·교재 투자 확대가 TAFE 참여와 학습자 구성에 영향을 주었다고 설명합니다. TEAS(Tertiary Education Assistance Scheme)는 승인된 과정의 학생을 대상으로 한 학비·생활비 지원제도였으며 일부 TAFE 과정은 제외되는 한계도 있었습니다. 400,700과 671,013은 등록 건수입니다. 원문의 증가율 서술은 두 수치와 산술적으로 일치하지 않아 제시하지 않습니다. 여러 정책이 함께 시행되었으므로 단일 정책의 순효과로 해석하지 않습니다. [1] [2] [3] [4]
+
+### 중국: 문화대혁명기의 교육정책과 불균형
+
+문화대혁명(1966~1976)은 마오쩌둥 주도의 정치·사회운동으로 기존 교육기관과 교육노선이 정치적 비판과 재편의 대상이 된 시기입니다. Miao(2024, PDF pp. 4–5)는 1958~1960년 대약진운동기 반공반독 교육의 확대 이후 1961년 학교 통폐합과 입학 축소가 나타났고 1967년 인민일보의 교육노선 비판이 반공반독 학교의 운영을 제약하였다고 설명합니다. 일반학교가 중등교육의 주요 제공기관이 되었고 직업교육은 상대적으로 불균형하게 발전했습니다. 표의 1965~1978년 구간은 문화대혁명 전후를 포함합니다. 직업학교의 절대수가 매년 감소했다는 의미가 아니라 일반고보다 학교 수 증가율이 낮았다는 의미입니다. Miao의 원표에서 1949~1978년 누적 학교 수 증가율은 중등전문학교(SSS) 135.7%, 일반 고급중학교(RSSS) 2,981.7%입니다. 1949~1957년 연평균 증가율은 1.5%와 4.0%, 1957~1965년은 -0.5%와 8.2%, 1965~1978년은 6.2%와 21.0%입니다. 누적 증가율과 연평균 증가율을 구별하며, 직업학교의 상대적 발전 지체가 1978년 이후 중등교육구조 개혁을 이해하는 배경입니다. [5] [6] [7]
+
 ### 호주 TAFE 등록 건수: 1973·1975년
 
-Goozee(2001, p. 28)에 따르면 TAFE 등록 건수는 1973년 400,700건, 1975년 671,013건입니다. 등록 건수(enrolments)는 과정에 등록한 건수로 학습자 개인의 고유한 수와 같지 않을 수 있습니다. 두 수치는 교육 접근 확대와 같은 시기에 관찰된 기록입니다. 원문에 병기된 증가율이 두 수치의 산술관계와 일치하지 않아 슬라이드에는 실제 수치만 제시했습니다. [1] [2]
-
-### 등록 증가의 제도적 배경
-
-1970년대 Whitlam 정부의 교육기회 확대 정책에는 교육비 폐지와 소득 심사를 통한 학습비·생활비 지원 방식의 확대가 포함되었습니다. 재정 및 지원의 변화가 TAFE 참여와 학습자 구성에 영향을 주었다는 것이 Goozee의 역사서술입니다. 시설과 정책 변화가 함께 발생했으므로 등록 증가분 전체를 단일 개혁의 효과라고 볼 수는 없습니다. [3]
-
-### 중국: 문화대혁명기 위축과 불균형
-
-오른쪽 Miao의 Table 1은 1949~1978년 중등전문학교(SSS)와 일반 고급중학교(RSSS)의 학교 수 증가율을 비교합니다. 1957~1965년 SSS의 연평균 증가율은 -0.5%, RSSS는 8.2%였으며, 1965~1978년에는 SSS 6.2%, RSSS 21.0%였습니다. 직업교육에 해당하는 중등전문학교가 일반 고급중학교에 비해 불균형하게 발전했다는 설명입니다. 문화대혁명 기간 모든 직업학교 수가 절대적으로 감소했다는 뜻은 아닙니다. 원표는 1949~1978년 전체 기간의 증가율과 세 구간의 연평균 증가율을 각각 제시합니다. 1965~1978년 구간은 문화대혁명 전후를 모두 포함하므로 해당 기간을 문화대혁명기와 정확히 일치시키지 않습니다. 원표의 1949~1978년 누적 증가율은 SSS 135.7%, RSSS 2,981.7%이며 1949~1957년 연평균 증가율은 각각 1.5%, 4.0%입니다. 누적 증가율과 연평균 증가율은 구별합니다. [4] [5]
+Goozee(2001, p. 28)에 따르면 TAFE 등록 건수는 1973년 400,700건, 1975년 671,013건입니다. 등록 건수(enrolments)는 과정에 등록한 건수로 학습자 개인의 고유한 수와 같지 않을 수 있습니다. 두 수치는 교육 접근 확대와 같은 시기에 관찰된 기록입니다. 원문에 병기된 증가율이 두 수치의 산술관계와 일치하지 않아 슬라이드에는 실제 수치만 제시했습니다. [2] [8]
 
 ### 두 국가의 지표 비교 범위
 
-호주는 교육과정 등록 건수, 중국은 서로 다른 중등교육기관 수의 증가율을 제시하고 있습니다. 따라서 국가별 교육 참여율이나 직업교육의 절대적 규모를 직접 비교하지 않습니다. 호주에서 공공교육 접근을 넓히는 정책과 중국에서 정치적 변화에 대응하여 교육체제를 재정비하는 과제가 나타났다는 역사적 조건을 비교합니다. 1970년대까지 나타난 서로 다른 경험을 바탕으로 1980~1990년대 교육훈련체제의 재편을 살펴보겠습니다. [1] [4]
+호주는 교육과정 등록 건수, 중국은 서로 다른 중등교육기관 수의 증가율을 제시하고 있습니다. 따라서 국가별 교육 참여율이나 직업교육의 절대적 규모를 직접 비교하지 않습니다. 호주에서 공공교육 접근을 넓히는 정책과 중국에서 정치적 변화에 대응하여 교육체제를 재정비하는 과제가 나타났다는 역사적 조건을 비교합니다. 1970년대까지 나타난 서로 다른 경험을 바탕으로 1980~1990년대 교육훈련체제의 재편을 살펴보겠습니다. [2] [6]
 
 #### 주석
 
-[1] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 28 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+[1] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · pp. 11–19, 24–28, 54–55, 96–98: 식민지 기술학교, 연방 재건훈련, 캉간 개혁, 훈련생제도 및 훈련패키지 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[2] OECD. (1998). Pathways and participation in vocational and technical education and training. OECD Publishing. https://doi.org/10.1787/9789264162273-en · p. 35 · https://www.oecd.org/content/dam/oecd/en/publications/reports/1998/01/pathways-and-participation-in-vocational-and-technical-education-and-training_g1gh2359/9789264162273-en.pdf
+[2] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 28 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
 [3] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 28 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[4] Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. · 인쇄 p. 63 · PDF p. 19, Table 1 · https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
+[4] Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. · 인쇄 p. 49 · PDF p. 5 · https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
 
 [5] Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. · PDF p. 5 · https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
 
+[6] Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. · 인쇄 p. 63 · PDF p. 19, Table 1 · https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
+
+[7] Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. · pp. 48–50, 62–66 · https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
+
+[8] OECD. (1998). Pathways and participation in vocational and technical education and training. OECD Publishing. https://doi.org/10.1787/9789264162273-en · p. 35 · https://www.oecd.org/content/dam/oecd/en/publications/reports/1998/01/pathways-and-participation-in-vocational-and-technical-education-and-training_g1gh2359/9789264162273-en.pdf
+
 ---
 
-## 13. 1985년 중국 개혁의 기술인력 부족과 직업교육 확대
+## 13. 1985년 중국 교육개혁과 기술인력 부족
+
+### 발표 흐름
+
+1978년 개혁개방 이후 중국은 산업과 경제 현대화를 추진했습니다. 1985년 교육체제 개혁 결정은 고급 과학기술인력뿐 아니라 중·초급 기술자와 숙련근로자가 필요하다고 지적했습니다. 당시 교육체계에서 직업·기술교육이 취약하다는 문제 인식에 대응하여 중등 직업교육을 확대하고 산업·기업의 참여를 요구했습니다. 오른쪽은 세계은행 1987년 보고서에 번역 수록된 당시 정책 결정입니다.
+
+### 개혁개방과 1985년 교육개혁의 관계
+
+1978년 이후 경제개혁과 대외개방이 추진되면서 산업의 기술인력 수요가 변화했습니다. 문화대혁명 이후 일반교육과 직업교육의 불균형도 문제였습니다. 1980년 중등교육구조 개혁을 거쳐 1985년 결정은 중·초급 기술자, 관리자, 숙련된 도시·농촌 노동자까지 필요하다고 진단하고 직업교육 확대 및 기업의 참여를 제안했습니다. 오른쪽 번역문은 중국의 당시 정책 진단을 확인하는 근거입니다. [1] [2]
 
 ### 1985년 개혁 결정의 사료 성격
 
@@ -540,21 +660,31 @@ Goozee(2001, p. 28)에 따르면 TAFE 등록 건수는 1973년 400,700건, 1975�
 
 ### 기술인력 부족의 의미
 
-문서에는 경제의 사회주의 현대화가 고급 과학기술 전문가뿐 아니라 중급·초급 기술자, 관리인력, 직업훈련을 받은 도시와 농촌의 노동자를 필요로 한다고 제시되어 있습니다. 산업의 현대화를 위해 기술과 설비를 도입하더라도 현장에서 이를 활용하고 유지할 인력이 없다면 생산능력으로 전환하기 어렵다는 문제 인식입니다. [2]
+문서에는 경제의 사회주의 현대화가 고급 과학기술 전문가뿐 아니라 중급·초급 기술자, 관리인력, 직업훈련을 받은 도시와 농촌의 노동자를 필요로 한다고 제시되어 있습니다. 산업의 현대화를 위해 기술과 설비를 도입하더라도 현장에서 이를 활용하고 유지할 인력이 없다면 생산능력으로 전환하기 어렵다는 문제 인식입니다. [3]
 
 ### 교육구조의 취약성과 개혁 방향
 
-정책문서는 직업·기술교육을 당시 전체 교육체계에서 취약한 부분으로 진단하였습니다. 중등교육의 구조를 재편하고 직업교육을 확대하며 산업·기업이 인력양성에 참여하도록 하는 방향을 제시했습니다. 직업교육의 사회적 평가와 취업 전 교육훈련도 문제로 다뤘습니다. 이는 직업교육훈련 확대의 배경과 의도를 보여주지만 실제 산업인력 부족이 해결되었다는 근거는 아닙니다. [1] [2]
+정책문서는 직업·기술교육을 당시 전체 교육체계에서 취약한 부분으로 진단하였습니다. 중등교육의 구조를 재편하고 직업교육을 확대하며 산업·기업이 인력양성에 참여하도록 하는 방향을 제시했습니다. 직업교육의 사회적 평가와 취업 전 교육훈련도 문제로 다뤘습니다. 이는 직업교육훈련 확대의 배경과 의도를 보여주지만 실제 산업인력 부족이 해결되었다는 근거는 아닙니다. [1] [3]
 
 #### 주석
 
 [1] World Bank. (1987). Technical/vocational education for China's development (Report No. 6789-CHA). · Appendix 2, p. 1 · PDF p. 94 · https://documents1.worldbank.org/curated/en/521811468243259338/pdf/multi-page.pdf
 
-[2] World Bank. (1987). Technical/vocational education for China's development (Report No. 6789-CHA). · p. 14, Appendix 2, p. 1 · https://documents1.worldbank.org/curated/en/521811468243259338/pdf/multi-page.pdf
+[2] Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. · pp. 48–50, 62–66 · https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
+
+[3] World Bank. (1987). Technical/vocational education for China's development (Report No. 6789-CHA). · p. 14, Appendix 2, p. 1 · https://documents1.worldbank.org/curated/en/521811468243259338/pdf/multi-page.pdf
 
 ---
 
 ## 14. 1985~1990년대 호주 국가훈련체제 형성
+
+### 발표 흐름
+
+호주에서는 산업구조가 변화하면서 전통 기능직 도제훈련만으로 다양한 직종의 훈련수요에 대응하기 어려웠습니다. 1985년 훈련생제도는 사무·소매 등으로 일과 학습을 결합하려 했습니다. 1992년 연방과 주는 국가훈련체제에 합의하고 ANTA를 통해 조정하였으며 1995년 AQF는 교육부문 간 연결을 지원했습니다. 1990년대 후반 훈련패키지는 산업별 수행역량과 평가기준을 제시해 교육기관과 산업계의 관계를 정비했습니다.
+
+### 왜 전국 단위의 조정이 필요했는가
+
+주별로 발전한 호주 기술교육은 1980년대 산업구조 및 고용 변화, 산업별 훈련 기준의 일관성 문제에 대응해야 했습니다. 1992년 연방의 직접 통제 구상에 주·준주의 반대가 있었고 최종적으로 공동 조정을 바탕으로 국가훈련체제를 구성했습니다. ANTA(Australian National Training Authority)는 국가훈련청, AQF(Australian Qualifications Framework)는 국가자격체계입니다. 훈련패키지는 산업이 요구하는 수행역량과 평가요건의 기준이며, 교육기관은 그 기준을 바탕으로 수업과 실습을 설계합니다. [1] [2] [3] [4] [5]
 
 ### 1985년 Kirby 보고서와 훈련생제도
 
@@ -562,23 +692,23 @@ Goozee(2001, p. 28)에 따르면 TAFE 등록 건수는 1973년 400,700건, 1975�
 
 ### 연방·주 공동 조정: 1992년 국가훈련체제·ANTA
 
-호주의 교육행정은 주별 기술교육기관 운영을 바탕으로 발전했기 때문에 지역과 기관이 달라도 교육훈련을 연결할 공통 기준과 협력이 중요해졌습니다. 1992년 연방·주·준주가 국가훈련체제에 합의하고 ANTA(Australian National Training Authority)를 법에 근거해 설립하였습니다. ANTA는 전국적 훈련체제의 지도와 조정을 담당했으며 모든 TAFE를 연방정부가 직접 운영하도록 바꾸는 기관은 아니었습니다. 2005년 ANTA 폐지 이후 기능의 상당 부분은 연방 교육 담당 부처로 이전되었습니다. [2] [3]
+호주의 교육행정은 주별 기술교육기관 운영을 바탕으로 발전했기 때문에 지역과 기관이 달라도 교육훈련을 연결할 공통 기준과 협력이 중요해졌습니다. 1992년 연방·주·준주가 국가훈련체제에 합의하고 ANTA(Australian National Training Authority)를 법에 근거해 설립하였습니다. ANTA는 전국적 훈련체제의 지도와 조정을 담당했으며 모든 TAFE를 연방정부가 직접 운영하도록 바꾸는 기관은 아니었습니다. 2005년 ANTA 폐지 이후 기능의 상당 부분은 연방 교육 담당 부처로 이전되었습니다. [2] [6]
 
 ### 1995년 AQF의 위치
 
-AQF(Australian Qualifications Framework)는 1995년에 도입된 호주의 국가자격체계입니다. 학교교육, 직업교육훈련 및 고등교육의 자격을 공통 기준에서 이해하고 연결하도록 했습니다. 국가훈련체제의 조정과 학습경로 연결이라는 역사적 맥락에서 언급하며, 자격 수준이나 검정제도는 별도 발표의 범위입니다. TAFE는 교육을 제공하는 기관이고 AQF는 자격의 공통 틀이라는 차이를 기억하면 됩니다. [4] [5]
+AQF(Australian Qualifications Framework)는 1995년에 도입된 호주의 국가자격체계입니다. 학교교육, 직업교육훈련 및 고등교육의 자격을 공통 기준에서 이해하고 연결하도록 했습니다. 국가훈련체제의 조정과 학습경로 연결이라는 역사적 맥락에서 언급하며, 자격 수준이나 검정제도는 별도 발표의 범위입니다. TAFE는 교육을 제공하는 기관이고 AQF는 자격의 공통 틀이라는 차이를 기억하면 됩니다. [5] [7]
 
 ### 산업계 참여: 훈련패키지와 역량 기반 훈련
 
-1990년대 후반 training package(훈련패키지)는 산업별로 실제 직무에 필요한 수행역량과 평가요건 등을 정리하여 교육훈련 제공기관이 활용할 수 있도록 하는 기준입니다. CBT(Competency-Based Training, 역량 기반 훈련)는 정해진 교육시간만이 아니라 필요한 능력을 실제로 갖추었는지를 고려하는 교육방법입니다. 예를 들어 제동장치를 점검하고 정비할 능력을 요구하는 산업 기준이 있고, 학교는 이를 달성하기 위한 이론수업·교원 시범·반복실습을 설계합니다. 기준과 실제 교육과정의 운영은 구별됩니다. [6] [7]
+1990년대 후반 training package(훈련패키지)는 산업별로 실제 직무에 필요한 수행역량과 평가요건 등을 정리하여 교육훈련 제공기관이 활용할 수 있도록 하는 기준입니다. CBT(Competency-Based Training, 역량 기반 훈련)는 정해진 교육시간만이 아니라 필요한 능력을 실제로 갖추었는지를 고려하는 교육방법입니다. 예를 들어 제동장치를 점검하고 정비할 능력을 요구하는 산업 기준이 있고, 학교는 이를 달성하기 위한 이론수업·교원 시범·반복실습을 설계합니다. 기준과 실제 교육과정의 운영은 구별됩니다. [4] [8]
 
 ### 공공 TAFE·민간 RTO와 접근·형평성
 
-1992년 합의는 공공 TAFE 외에 민간 제공기관이 참여하는 훈련시장, 산업수요 대응, 훈련 품질, 학습기회와 형평성, 학교·대학·VET 사이의 연계를 함께 다뤘습니다. 등록훈련기관(RTO)은 관련 기준에 따라 교육훈련을 제공하는 기관이며 공공 제공기관만으로 체제가 구성되지는 않습니다. Bowman과 McKenna의 Table 1은 당시 개혁목표를 정리한 후대 연구이지 제도 시행 후의 효과를 측정한 표는 아닙니다. 호주가 전국적 조정과 산업계 기준을 정비한 것과 함께 중국은 직업교육 제공의 법적 범위를 정리했습니다. [8] [9]
+1992년 합의는 공공 TAFE 외에 민간 제공기관이 참여하는 훈련시장, 산업수요 대응, 훈련 품질, 학습기회와 형평성, 학교·대학·VET 사이의 연계를 함께 다뤘습니다. 등록훈련기관(RTO)은 관련 기준에 따라 교육훈련을 제공하는 기관이며 공공 제공기관만으로 체제가 구성되지는 않습니다. Bowman과 McKenna의 Table 1은 당시 개혁목표를 정리한 후대 연구이지 제도 시행 후의 효과를 측정한 표는 아닙니다. 호주가 전국적 조정과 산업계 기준을 정비한 것과 함께 중국은 직업교육 제공의 법적 범위를 정리했습니다. [3] [9]
 
 ### Bowman & McKenna의 Table 1
 
-화면 아래 표는 1992년 국가훈련체제가 설정한 목표, 그 목표를 구체화한 목적, 개혁 수단을 2016년 연구가 정리한 것입니다. 시스템의 효율성과 품질뿐 아니라 개인의 기회·성과, 산업수요 대응, 형평성, 직업교육의 사회적 인정이 목표에 포함됩니다. 이를 위해 산업과 훈련기관의 연계, 공공·민간 제공기관, 학교·고등교육·VET의 연결 및 구조화된 교육훈련 등이 제시되었습니다. 다음 장표에서 중국의 1985년 정책문서를 먼저 살펴보겠습니다. [8]
+화면 아래 표는 1992년 국가훈련체제가 설정한 목표, 그 목표를 구체화한 목적, 개혁 수단을 2016년 연구가 정리한 것입니다. 시스템의 효율성과 품질뿐 아니라 개인의 기회·성과, 산업수요 대응, 형평성, 직업교육의 사회적 인정이 목표에 포함됩니다. 이를 위해 산업과 훈련기관의 연계, 공공·민간 제공기관, 학교·고등교육·VET의 연결 및 구조화된 교육훈련 등이 제시되었습니다. 다음 장표에서 중국의 1985년 정책문서를 먼저 살펴보겠습니다. [3]
 
 #### 주석
 
@@ -586,17 +716,17 @@ AQF(Australian Qualifications Framework)는 1995년에 도입된 호주의 국�
 
 [2] Bowman, K., & McKenna, S. (2016). The development of Australia's national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · p. 15 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
 
-[3] Bowman, K., & McKenna, S. (2016). The development of Australia's national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · pp. 14–18, Table 1, pp. 22–23, 31: 연방·주 합의, ANTA, 산업 주도 교육훈련 기준과 훈련시장 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
+[3] Bowman, K., & McKenna, S. (2016). The development of Australia's national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · p. 16, Table 1 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
 
-[4] Ministerial Council on Education, Employment, Training and Youth Affairs. (1995, August). Australian Qualifications Framework implementation handbook (1st ed.). · 표지·저작권면(1995년 8월); 공식 이전판 목록 · https://www.aqf.edu.au/download/445/aqf-implementation-handbook-first-edition-1995/39/aqf-implementation-handbook-first-edition-1995/pdf
+[4] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 97 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[5] Australian Qualifications Framework. (n.d.-a). Frequently asked questions. · About the AQF: 1995년 도입·2011년 개편·2015년 전면 적용 · https://www.aqf.edu.au/frequently-asked-questions
+[5] Ministerial Council on Education, Employment, Training and Youth Affairs. (1995, August). Australian Qualifications Framework implementation handbook (1st ed.). · 표지·저작권면(1995년 8월); 공식 이전판 목록 · https://www.aqf.edu.au/download/445/aqf-implementation-handbook-first-edition-1995/39/aqf-implementation-handbook-first-edition-1995/pdf
 
-[6] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 97 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+[6] Bowman, K., & McKenna, S. (2016). The development of Australia's national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · pp. 14–18, Table 1, pp. 22–23, 31: 연방·주 합의, ANTA, 산업 주도 교육훈련 기준과 훈련시장 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
 
-[7] Misko, J., Liu, Y., Jiang, D., Wu, Q., & Wang, Z. (2005). Linking vocational education and training with industry in Australia and China. National Centre for Vocational Education Research. · 산업계의 교육훈련 참여 · https://files.eric.ed.gov/fulltext/ED494057.pdf
+[7] Australian Qualifications Framework. (n.d.-a). Frequently asked questions. · About the AQF: 1995년 도입·2011년 개편·2015년 전면 적용 · https://www.aqf.edu.au/frequently-asked-questions
 
-[8] Bowman, K., & McKenna, S. (2016). The development of Australia's national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · p. 16, Table 1 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
+[8] Misko, J., Liu, Y., Jiang, D., Wu, Q., & Wang, Z. (2005). Linking vocational education and training with industry in Australia and China. National Centre for Vocational Education Research. · pp. 5–10, 31–37, 51–55 · https://files.eric.ed.gov/fulltext/ED494057.pdf
 
 [9] Australian Skills Quality Authority. (n.d.). About providers. Retrieved November 27, 2026, from · VET providers; qualifications · https://www.asqa.gov.au/for-providers/about-providers
 
@@ -608,7 +738,11 @@ AQF(Australian Qualifications Framework)는 1995년에 도입된 호주의 국�
 
 ---
 
-## 15. 1996년 중국 직업교육법의 교육훈련 법제화
+## 15. 1996년 중국 직업교육법: 교육훈련의 법제화
+
+### 발표 흐름
+
+1985년 개혁 이후 직업교육을 확대하는 과정에서 교육 제공기관과 지원 대상, 학교 밖 훈련을 포괄하는 법적 틀이 필요했습니다. 1996년 직업교육법은 제1·3조에서 경제·사회 발전 및 고용을, 제5·7조에서 시민의 교육권과 농촌·취약집단 지원을 규정합니다. 제14조는 취업 전·견습·재직·직업전환 훈련을 포함합니다. 오른쪽 원문은 직업교육이 초기 학교교육뿐 아니라 다양한 직업생활 단계의 훈련을 포괄함을 보여줍니다.
 
 ### 1996년 법률 제정과 제1·3조
 
@@ -626,9 +760,13 @@ AQF(Australian Qualifications Framework)는 1995년에 도입된 호주의 국�
 
 1998년 산업부처·국유기업 소속 교육기관의 이관 이후 학교 기반 훈련이 확대되면서 실제 작업과 기업 요구를 학교의 교육과정에 연결하는 관계가 재편되었습니다. 2000년대 양국 연구의 학습경로와 산업 참여라는 주제를 이해하는 데 필요한 역사적 배경입니다. ADB(2022, p. 57)는 산업부처 소속 중등·고등교육기관이 교육부 또는 지역정부로 이관되었고 다수의 국유기업 부설학교도 지방교육당국으로 이전되었다고 설명합니다. [3]
 
+### 1985년 개혁에서 1996년 법제화로
+
+중등교육 구조의 다양화와 직업교육 확대를 추진한 뒤 1996년 법률은 교육 목적, 교육권, 지원 대상 및 훈련형태를 법적으로 명시하였습니다. 오른쪽 제14조 영문판에는 군복무자의 민간 직업전환도 포함되어 있습니다. 이후 1998년 산업부처 소속 교육기관 이관은 학교와 기업의 관계를 새롭게 정비해야 하는 배경이 됩니다. [2] [1] [3]
+
 #### 주석
 
-[1] Vocational Education Law of the People’s Republic of China, Presidential Order No. 69 (1996). · arts. 1, 3, 5, 7, 14 · https://en.moe.gov.cn/documents/laws_policies/201506/t20150626_191390.html
+[1] Vocational Education Law of the People’s Republic of China, Presidential Order No. 69 (1996). · arts. 1–7, 14 · https://en.moe.gov.cn/documents/laws_policies/201506/t20150626_191390.html
 
 [2] Vocational Education Law of the People’s Republic of China, Presidential Order No. 69 (1996). · 제14조 · 공식 영문판 · https://en.moe.gov.cn/documents/laws_policies/201506/t20150626_191390.html
 
@@ -637,6 +775,10 @@ AQF(Australian Qualifications Framework)는 1995년에 도입된 호주의 국�
 ---
 
 ## 16. 2002년 공동연구: 직업교육 이후의 학습경로
+
+### 발표 흐름
+
+2002년 NCVER와 CIVTE 등의 공동연구는 중등 직업교육 이후 학생이 교육을 지속할 수 있는지 비교했습니다. 호주에서는 학교 내 VET 후 학점 이전과 선행학습 인정을 통해 TAFE 등에서 후속 학습을 할 수 있었습니다. 중국의 3+2는 중등 3년과 고등 2년을 연결하고 5년 연속과정은 교육과정을 통합해 운영하려 한 예입니다. 양국 모두 이전에 배운 내용을 다시 배우지 않도록 교육기관 사이의 인정과 교육내용 연계를 개선할 필요가 있었습니다.
 
 ### 2002년 연구가 다룬 중등·고등 직업교육의 연계
 
@@ -654,45 +796,63 @@ NCVER와 중국의 CIVTE 등이 수행한 공동연구의 제목은 중등교육
 
 직업교육이 한 단계에서 종료되지 않고 이후 교육을 계속할 기회를 열어 주는 것이 이 비교의 핵심입니다. 자격체계의 세부 등급을 비교하는 것보다 실제로 학생이 다음 교육단계로 이동하는 경로와 교육과정의 연속성이 확보되는지에 주목하겠습니다. 학습의 연속성과 더불어 실제 산업현장과 교육기관의 관계가 2005년 공동연구의 주요 질문이 됩니다. [1]
 
+### 3+2와 선행학습 인정의 실질적 의미
+
+NCVER(National Centre for Vocational Education Research)는 호주 국가직업교육연구센터, CIVTE(Central Institute for Vocational and Technical Education)는 중국 중앙직업기술교육연구소입니다. RPL(Recognition of Prior Learning)은 기존 학습·업무경험으로 갖춘 능력을 평가하여 인정하는 제도이고 학점 이전은 이미 이수한 교육을 다른 과정에서 인정하는 방식입니다. 중국 3+2 과정은 중등 3년·고등 2년, 5년 연속과정은 이 두 단계를 통합적으로 계획한 형태입니다. 당시 연구는 과정 중복과 학습 인정의 불일치, 일부 제도의 초기·시범 단계라는 제약도 지적했습니다. [1] [2]
+
 #### 주석
 
 [1] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · Executive summary, Curriculum-based linkages · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/linkages-between-secondary-and-post-secondary-vocational-education-and-training-in-china-and-australia
+
+[2] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · 공식 Executive summary · Curriculum-based linkages / Recognition of prior learning; pp. 3, 8–14, 125–132 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/linkages-between-secondary-and-post-secondary-vocational-education-and-training-in-china-and-australia
 
 ---
 
 ## 17. 2005년 공동연구: 산업계의 훈련 참여
 
+### 발표 흐름
+
+2005년 연구는 교육기관이 산업의 실제 요구를 어떻게 반영하는지 비교했습니다. 호주는 고용계약 기반의 견습과 교육기관의 구조화된 훈련, 산업계의 역량 기준 개발을 연결했습니다. 중국은 1998년 산업부처 소속 교육기관과 다수 국유기업 부설학교가 교육행정으로 이관되면서 학교 기반 훈련이 확대되었습니다. 이에 현장실습, 학교기업, 산업협회 등을 통해 기업 참여를 새로 확보할 필요가 있었습니다. 이 차이는 충칭 사업에서 운영주체와 자원 문제를 이해하는 배경입니다.
+
+### 1998년 교육기관 이관이 왜 중요한가
+
+시장경제 전환과 정부조직 개편 과정에서 산업 담당 부처의 교육기관을 교육부·지역정부로 이관하고 다수 국유기업 부설학교도 지방 교육당국이 맡게 되었습니다. 기업 내부에 있었던 학교와 작업장이 조직적으로 분리되면서 기업의 설비·숙련공·직무 요구를 교육과정과 실습에 다시 연결할 필요가 커졌습니다. 2005년 공동연구는 호주의 산업협회와 중국의 산업협회가 서로 다른 행정·산업 환경에서 활동한다는 점도 설명합니다. [1] [2] [3]
+
 ### 호주: 고용계약을 기반으로 한 견습과 일터훈련
 
-2005년 공동연구는 산업계와 직업교육훈련기관의 협력 관계를 다뤘습니다. 호주의 견습훈련에서는 고용주와 견습생의 훈련관계 속에서 일터에서 이루어지는 작업 경험과 TAFE 등 교육기관에서 제공하는 관련 교육을 결합합니다. 기업은 실제 업무·설비·지도자를 제공하고 교육기관은 구조화된 이론과 실습을 운영하는 역할을 담당합니다. [1]
+2005년 공동연구는 산업계와 직업교육훈련기관의 협력 관계를 다뤘습니다. 호주의 견습훈련에서는 고용주와 견습생의 훈련관계 속에서 일터에서 이루어지는 작업 경험과 TAFE 등 교육기관에서 제공하는 관련 교육을 결합합니다. 기업은 실제 업무·설비·지도자를 제공하고 교육기관은 구조화된 이론과 실습을 운영하는 역할을 담당합니다. [3]
 
 ### 산업계 자문·산업별 교육훈련 기준
 
-호주의 산업계는 산업에 필요한 기술과 지식을 파악하고 훈련기준과 과정에 반영하는 데 참여합니다. 당시 연구가 호주 산업협회를 대체로 독립적으로 활동하는 조직으로 설명한 것은 산업계가 의견을 제시하는 조직의 성격과 관련됩니다. 정부의 규제나 재정과 관계가 전혀 없다는 의미는 아닙니다. [2] [3]
+호주의 산업계는 산업에 필요한 기술과 지식을 파악하고 훈련기준과 과정에 반영하는 데 참여합니다. 당시 연구가 호주 산업협회를 대체로 독립적으로 활동하는 조직으로 설명한 것은 산업계가 의견을 제시하는 조직의 성격과 관련됩니다. 정부의 규제나 재정과 관계가 전혀 없다는 의미는 아닙니다. [2] [4]
 
 ### 중국: 학교·기업·산업협회의 관계 재편
 
-1998년 산업부처 소속 교육기관 이관은 국유기업의 생산조직과 학교가 연결된 기존 구조의 변화였습니다. 이후 학교 중심 훈련에서 실제 산업설비와 직무 요구를 접하려면 기업과 새롭게 협력할 필요가 있었습니다. 현장실습은 학생이 일터에서 실제 업무에 접근하는 방식이고, 학교기업은 학교와 생산·경영활동을 결합해 실습과 교육에 활용하는 형태를 가리킵니다. 산업협회는 산업계의 요구를 전달하거나 정부와 기업·학교의 관계를 조정할 수 있습니다. 2005년 연구는 중국 산업협회가 정부가 맡긴 기능도 수행하는 점 등 호주와 다른 조직적 조건을 다룹니다. [4] [1]
+1998년 산업부처 소속 교육기관 이관은 국유기업의 생산조직과 학교가 연결된 기존 구조의 변화였습니다. 이후 학교 중심 훈련에서 실제 산업설비와 직무 요구를 접하려면 기업과 새롭게 협력할 필요가 있었습니다. 현장실습은 학생이 일터에서 실제 업무에 접근하는 방식이고, 학교기업은 학교와 생산·경영활동을 결합해 실습과 교육에 활용하는 형태를 가리킵니다. 산업협회는 산업계의 요구를 전달하거나 정부와 기업·학교의 관계를 조정할 수 있습니다. 2005년 연구는 중국 산업협회가 정부가 맡긴 기능도 수행하는 점 등 호주와 다른 조직적 조건을 다룹니다. [1] [3]
 
 ### 기업 참여 유인과 조정기구의 필요
 
-기업은 설비·지도자·훈련시간과 비용을 부담해야 할 수 있으므로 학교와의 협력에 지속적으로 참여할 유인과 역할 조정이 중요합니다. 2002·2005년 공동연구와 시간상 겹치는 충칭 사업을 통해 이러한 문제가 실제 교육기관 운영에서 어떻게 나타났는지 살펴보겠습니다. [1] [5]
+기업은 설비·지도자·훈련시간과 비용을 부담해야 할 수 있으므로 학교와의 협력에 지속적으로 참여할 유인과 역할 조정이 중요합니다. 2002·2005년 공동연구와 시간상 겹치는 충칭 사업을 통해 이러한 문제가 실제 교육기관 운영에서 어떻게 나타났는지 살펴보겠습니다. [3] [5]
 
 #### 주석
 
-[1] Misko, J., Liu, Y., Jiang, D., Wu, Q., & Wang, Z. (2005). Linking vocational education and training with industry in Australia and China. National Centre for Vocational Education Research. · 공동연구의 국가별 산업계 참여 비교 · https://files.eric.ed.gov/fulltext/ED494057.pdf
+[1] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · 인쇄 p. 57 · PDF p. 71 · https://doi.org/10.22617/TCS220019-2
 
 [2] Misko, J., Liu, Y., Jiang, D., Wu, Q., & Wang, Z. (2005). Linking vocational education and training with industry in Australia and China. National Centre for Vocational Education Research. · 인쇄 p. 8 · PDF p. 10 · https://files.eric.ed.gov/fulltext/ED494057.pdf
 
-[3] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 97 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
+[3] Misko, J., Liu, Y., Jiang, D., Wu, Q., & Wang, Z. (2005). Linking vocational education and training with industry in Australia and China. National Centre for Vocational Education Research. · pp. 5–10, 31–37, 51–55 · https://files.eric.ed.gov/fulltext/ED494057.pdf
 
-[4] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · 인쇄 p. 57 · PDF p. 71 · https://doi.org/10.22617/TCS220019-2
+[4] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 97 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
 [5] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 16, Design Assumption 7 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=17
 
 ---
 
 ## 18. 2002~2007년 충칭 직업교육훈련 협력사업
+
+### 발표 흐름
+
+충칭 협력사업은 호주와 중국이 산업수요에 맞는 교육훈련을 개선하기 위해 운영한 개발협력사업입니다. 자동차·전자·건축·전자상거래·관광숙박 등 다섯 산업을 대상으로 다섯 시범학교에서 교육과정·교원·실습시설을 개선했습니다. 종결보고서는 시범학교 5곳, 협력학교 25곳, 추가 협력학교 21곳, 교원양성 대학 2곳의 총 53개 기관 참여와 23개 새로운 역량 기반 교육과정 개발을 기록합니다.
 
 ### 협력사업의 기간과 목적
 
@@ -710,9 +870,13 @@ ACCVETP(Australia China (Chongqing) Vocational Education and Training Project)�
 
 보고서는 산업계 조정위원회(ICC)가 485개 역량을 승인했고 이를 포함하는 23개 새 역량 기반 교육과정의 개발을 보고합니다. 역량 기반 교육과정은 실제 직무에 필요한 능력을 중심으로 교육·평가를 조직하는 것입니다. 이를 운영하기 위해 교원이 산업의 작업방법을 이해하도록 연수하고 실습시설과 교육자료를 마련하는 활동이 추진되었습니다. 다음 장표는 학교와 산업현장 접점의 변화 기록을 확인하는 자료입니다. [3] [4]
 
+### 사업의 대상과 실행 방식
+
+ACCVETP는 Australia China (Chongqing) Vocational Education and Training Project입니다. 시범학교의 교육과정과 평가방식·실습시설을 개선하고 교원연수를 제공한 뒤 협력학교에 경험을 공유하는 방식입니다. 종결보고서 ICR(Independent Completion Report)은 사업의 운영과 산출물을 확인하는 평가자료입니다. 53개는 기관 수, 23개는 개발 교육과정 수이며 학생 수나 취업성과와 구별합니다. [3] [1] [5]
+
 #### 주석
 
-[1] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · pp. 6, 16, 24–25 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf
+[1] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · pp. 6, 8, 16–17, 24–25 (사업 기간·참여기관·교육과정·현장훈련·평가 한계) · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf
 
 [2] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 16, Design Assumption 7 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=17
 
@@ -725,6 +889,10 @@ ACCVETP(Australia China (Chongqing) Vocational Education and Training Project)�
 ---
 
 ## 19. 충칭 사업의 학교·산업현장 접점 확대
+
+### 발표 흐름
+
+다섯 시범학교의 종결보고서에는 산업체 접촉 건수가 374건에서 705건, 교원 산업체 연수가 37명에서 144명, 학생 일터훈련이 95명에서 1,114명으로 늘어난 기록이 있습니다. 교원의 산업현장 경험은 교육내용을 최신 작업과 연결하는 기반이고 학생 일터훈련은 실제 업무를 접하는 학습기회입니다. 이러한 운영 기록을 통해 사업기간 동안 산업과 학교의 접점이 확대되었음을 확인합니다. 취업이나 숙련 향상의 인과효과는 별도 자료가 필요합니다.
 
 ### 원표의 범위와 기간
 
@@ -746,6 +914,10 @@ Students in workplace training은 학생이 산업현장의 업무와 연결된 
 
 같은 표에서 산업체가 시범학교에 제공한 기부금은 연도별 527,000위안, 430,000위안, 563,000위안, 6,301,490위안으로 기록되어 있고, 일터 평가자를 양성하는 훈련 담당자(workplace assessor trainers)는 46명으로 제시됩니다. 기부금의 급증은 원표의 기록이며 장비 기부 등 제공 자원의 세부 구성과 원인은 표만으로 확정할 수 없습니다. 사업의 참여 기록을 사업 전후의 인과적 순효과나 지속적인 취업성과로 해석하지 않는 것이 중요합니다. 일터 평가자는 작업현장에서 학습자가 직무능력을 실제로 수행하는지 평가하는 사람입니다. 이들의 양성은 실습 참여를 넘어 현장 수행의 평가를 조직하려는 사업활동의 한 부분입니다. [1] [2]
 
+### 표에서 무엇을 확인할 수 있는가
+
+원표의 관찰 단위는 5개 시범학교, 기간은 2003/04~2006/07년입니다. 산업체 접촉은 접촉 건수, 교원·학생은 해당 훈련 참여 인원 기록입니다. 연도별 변화가 학교와 일터의 관계 확대를 보여주지만, 실제 습득 능력·수료·취업 및 사업의 장기적 순효과를 측정하지는 않습니다. 원문의 산업체 기부금과 일터 평가자 양성 기록은 아래 주석에서 함께 확인할 수 있습니다. [1] [2]
+
 #### 주석
 
 [1] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 25, 상단 표 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=26
@@ -755,6 +927,14 @@ Students in workplace training은 학생이 산업현장의 업무와 연결된 
 ---
 
 ## 20. 충칭 사업의 산업계 조정기구 운영과 현지화
+
+### 발표 흐름
+
+산업계 조정위원회(ICC)는 산업 요구를 교육과정과 평가에 반영하는 조직입니다. 호주식 산업계 주도 조직을 참고했으나 충칭에서는 별도 운영자원이 부족하여 1단계에 시범학교 내부에 배치했습니다. 학교의 주도와 산업계의 독립적 참여가 충돌하자 2단계에 시 산업부처로 이전했습니다. 오른쪽 원문은 이 이전 결정을 기록하고 있습니다. 독립성은 일부 확보했지만 인력·재원과 산업별 참여 편차는 남았습니다.
+
+### ICC가 필요한 이유와 현지화의 의미
+
+Industry Coordination Committee(산업계 조정위원회)는 기업의 기술 요구를 학교의 교육과정·평가에 전달하는 역할을 맡았습니다. 호주에서 참고한 산업계 기구의 운영 조건과 중국 시범학교의 운영 여건이 달랐습니다. 초기 학교 내부 배치는 산업계 주도에 제약을 주었고 시 산업부처로의 이전은 학교와의 독립성을 일부 높였지만 별도 운영자원 부족을 해소하지는 못했습니다. 국제 정책의 형식 도입과 지속 가능한 운영조건 확보는 다른 과제입니다. [1] [2]
 
 ### ICC의 목적과 호주 제도의 배경
 
@@ -786,6 +966,10 @@ ICC(Industry Coordination Committee, 산업계 조정위원회)는 산업에서 
 
 ## 21. 2014~2019년 중국 직업교육의 산학협력 개혁
 
+### 발표 흐름
+
+학교 기반 직업교육을 확대하면서 기업의 실제 기술을 교육에 연결하는 과제가 지속되었습니다. 2014년 현대학도제는 학교와 기업의 공동 모집·양성과 두 지도자의 교육을, 2015년 직업교육그룹은 여러 기관의 교육자원 공유를 제안했습니다. 2019년 개혁은 교육 규모보다 질 개선과 실습을 강조하고 이론과 실무 역량을 갖춘 교원 양성을 제시했습니다. 서로 다른 수준에서 산학협력을 조직한 정책입니다.
+
 ### 2014년 현대학도제 시범
 
 현대학도제(现代学徒制, modern apprenticeship)는 학교와 기업이 함께 인력을 양성하도록 추진된 중국의 시범정책입니다. 2014년 지침은 학교의 학생 모집과 기업의 채용을 연계하고, 교육과정·교육 운영·평가에 양 기관이 참여하며, 학습자가 학생이자 기업 직원이라는 이중 신분을 갖는 모델을 제시합니다. 화면의 校企双主体育人은 학교와 기업이 두 인력양성 주체라는 뜻이고, 双导师教学은 학교 교원과 기업 숙련 지도자가 공동으로 지도하는 방식이라는 뜻입니다. 개별 학교에서 실제 고용계약과 기업 내 훈련이 이루어졌는지는 별도 확인해야 합니다. [1]
@@ -802,6 +986,10 @@ ICC(Industry Coordination Committee, 산업계 조정위원회)는 산업에서 
 
 현대학도제는 학생의 교육·훈련 운영방식, 직업교육그룹은 교육·산업 주체들의 협력조직, 2019년 개혁은 교육 제공방식 및 질 개선에 관한 국가 차원의 정책입니다. 서로 다른 수준에서 학교와 산업을 연결하려 한 점이 공통적입니다. 이 정책들이 충칭 사업의 직접적인 후속 결과라고 단정하지 않겠습니다. [1] [2] [3]
 
+### 세 정책이 해결하려는 과제
+
+현대학도제(现代学徒制)는 학교·기업이 학생과 직원의 이중 신분 및 공동 지도 등 일과 학습의 결합을 추진하는 양성방식입니다. 직업교육그룹(职业教育集团)은 개별 학교·기업을 넘어 지역·산업별 협력과 공동 실습시설을 조직하는 방식입니다. 2019년 개혁은 실습수업 원칙상 50% 이상, 이론과 실무를 함께 가르치는 쌍사형(双师型) 교원 등 교육의 질을 강조합니다. 각 정책의 목표와 실제 달성률을 구별하며 충칭 사업과의 직접 계승을 단정하지 않습니다. [1] [2] [3]
+
 #### 주석
 
 [1] Ministry of Education of the People’s Republic of China. (2014, August 25). 教育部关于开展现代学徒制试点工作的意见 [Opinions on piloting modern apprenticeship] (教职成〔2014〕9号). · 2014년 시범 지침, 기본 원칙 · https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
@@ -812,7 +1000,11 @@ ICC(Industry Coordination Committee, 산업계 조정위원회)는 산업에서 
 
 ---
 
-## 22. 2022년 중국 직업교육법의 진학·일터훈련 기회
+## 22. 2022년 중국 직업교육법: 진학·일터훈련 기회
+
+### 발표 흐름
+
+1996년 법이 직업교육의 목적과 대상, 다양한 훈련형태의 기반을 마련했다면 2022년 전면 개정법은 직업교육의 지위와 교육·직업발전의 기회를 더 구체적으로 규정합니다. 제3조는 일반교육과 동등하게 중요한 교육 유형, 제30조는 기업과 학교의 공동 견습훈련, 제53조는 진학·취업·직업발전의 평등한 기회를 규정합니다. 일반교육과 동등한 중요성은 오른쪽 중국어 원문에서 확인됩니다.
 
 ### 제3조: 일반교육과 동등한 중요성
 
@@ -826,6 +1018,10 @@ ICC(Industry Coordination Committee, 산업계 조정위원회)는 산업에서 
 
 제53조는 직업학교 학생이 같은 교육단계의 일반학교 학생과 진학·취업·직업발전에서 평등한 기회를 향유하도록 합니다. 고등직업학교 및 직업교육을 실시하는 일반고등학교는 모집계획의 일정 비율이나 별도 시험방식을 통해 직업학교 졸업생의 진학경로를 마련하도록 규정합니다. 취업에서 불리한 조건을 설정하지 않도록 하는 내용도 포함됩니다. 직업교육 이후에 더 배우거나 직업을 발전시킬 기회를 확대하려는 제도적 노력입니다. [3] [4]
 
+### 2022년 법률에서 확대된 교육기회
+
+제3조의 동등한 중요성은 법적 지위에 관한 규정입니다. 제30조는 신규·재직·전환 근로자 및 학생의 견습훈련을 기업과 학교가 협력하여 제공하는 방향을 명시하고, 제53조는 직업학교 학생과 같은 단계 일반학교 학생의 진학·취업·직업발전 기회에 관한 규정입니다. 교육경로와 학습·직업의 기회를 제도적으로 보장하려는 목적이지만 실제 교육여건·진학률·사회적 선호는 별도 확인 대상입니다. [1] [2] [3]
+
 #### 주석
 
 [1] Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). · 제3조 · https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
@@ -834,11 +1030,15 @@ ICC(Industry Coordination Committee, 산업계 조정위원회)는 산업에서 
 
 [3] Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). · 제53조 · https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
 
-[4] Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). · arts. 3, 30, 53 · https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
+[4] Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). · arts. 2–3, 14–16, 20, 30, 51, 53 · https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
 
 ---
 
 ## 23. 호주 국가숙련협약과 Free TAFE
+
+### 발표 흐름
+
+호주는 기술 전환과 산업별 숙련수요에 대응하면서 학습자의 비용 부담도 줄이고자 합니다. 2024~2028년 국가숙련협약은 연방·주·준주의 공동 조정 틀입니다. Free TAFE는 우선 분야 과정의 수업료를 지원하는 정책으로 2023~2026년 50만 개 이상 지원 자리 목표, 2027년부터 연간 10만 개 이상 지원 계획을 제시합니다. 청년·구직자·원주민·장애인 등이 우선 지원 대상입니다. 1970년대 캉간 개혁에서 다뤘던 교육 접근 문제와 관련되는 현대의 사례입니다.
 
 ### 2024~2028년 국가숙련협약
 
@@ -856,6 +1056,10 @@ Free TAFE는 산업수요가 높거나 국가·지역의 우선순위에 해당�
 
 캉간 개혁이 공공 재정과 교육 접근성을 문제로 제기한 것처럼 현재 정책도 산업의 숙련인력 확보와 개인이 교육에 참여할 수 있는 비용·조건을 함께 다룹니다. 시대별 정책 목적과 수단의 연속성을 살펴보되 정책이 실제 어느 정도 효과를 거두었는지는 별도 등록·수료·고용 자료로 확인해야 합니다. 현재의 정책적 틀에서 실제 자동차 분야의 교육내용과 방법을 비교하겠습니다. [3] [2]
 
+### Free TAFE는 무엇을 지원하는가
+
+National Skills Agreement는 연방·주·준주 정부가 품질·산업수요·접근성에 공동 대응하는 2024~2028년 협약입니다. Free TAFE는 우선 산업 및 학습자의 교육비 부담을 완화하기 위한 수업료 지원입니다. 지원 자리(places)는 고유 등록자나 수료자·취업자 수가 아니며, 모든 과정 또는 교재·장비·교통비를 일률적으로 지원한다는 의미도 아닙니다. 구체적 대상과 과정은 주별 제공기관의 요건을 확인해야 합니다. [1] [2] [3]
+
 #### 주석
 
 [1] Department of Employment and Workplace Relations. (n.d.-b). National Skills Agreement. Retrieved November 27, 2026, from · 공식 개요, 2024년 1월 1일 개시 · https://www.dewr.gov.au/national-skills-agreement
@@ -867,6 +1071,10 @@ Free TAFE는 산업수요가 높거나 국가·지역의 우선순위에 해당�
 ---
 
 ## 24. 호주·중국 자동차 분야의 실제 교육훈련 운영
+
+### 발표 흐름
+
+정책의 실제 교육 운영을 자동차 분야에서 살펴보겠습니다. 호주 TAFE NSW의 소형차 정비 과정은 고용 견습생과 경력자를 대상으로 제동장치·엔진·냉각계통의 점검 및 진단, 안전과 정비공구 활용을 교육합니다. 중국 충칭하이롄직업기술학원의 신에너지자동차 전공은 배터리·전력전자·모터제어와 고장진단을 가르치며 리오토 기업협력반과 멘토를 운영합니다. 2026년 학교 보도는 서비스센터의 접수·정비·판금 업무를 체험한 사실을 보여줍니다. 이 사례는 장기간 실습이나 취업률 비교가 아니라 교육내용과 기업 연계 방식의 비교입니다.
 
 ### 호주 TAFE NSW 소형차 정비 과정과 학습자
 
@@ -892,6 +1100,10 @@ AUR30620은 TAFE NSW에서 제공하는 소형 자동차 정비 관련 Certifica
 
 호주는 공공 교육훈련기관과 고용 견습의 연결, 중국은 민간 고등직업학교와 기업의 공동 교육반을 살펴봅니다. 과정의 수준과 기술 범위가 달라 국가별 효과를 순위화할 수 없고, 과거 2002~2007년 충칭 협력사업과 이 학교가 직접적으로 연결되었다는 근거도 확인되지 않았습니다. 실제 직무에 맞는 내용을 어떻게 가르치고 기업과의 학습기회를 어떻게 마련하는가에 주목합니다. [1] [4] [8]
 
+### 왜 자동차 교육을 비교하는가
+
+2002~2007년 충칭 사업도 자동차를 대상 산업으로 삼았고 오늘날 양국에서도 정비기술과 전동화가 교육내용에 반영됩니다. TAFE NSW(New South Wales)는 주정부 공공 훈련기관이고 AUR30620은 소형차 정비 관련 과정 코드입니다. 중국의 하이롄직업기술학원은 민간 비영리 고등직업학교입니다. 리오토(理想汽车) 협력반은 학교 공식 안내에 나타난 기업수요 연계 교육반이며 2026년 5월 체험은 Open Day 방문 기록입니다. 서로 다른 교육단계의 사례를 산업기술과 학습방법이라는 동일 기준으로 비교합니다. [1] [5] [6] [8] [4]
+
 #### 주석
 
 [1] TAFE NSW. (n.d.-b). Certificate III in light vehicle mechanical technology (AUR30620). Retrieved November 27, 2026, from · 공식 과정 안내, Course units · https://www.tafensw.edu.au/course-areas/automotive/courses/certificate-iii-in-light-vehicle-mechanical-technology--AUR30620-01
@@ -914,6 +1126,10 @@ AUR30620은 TAFE NSW에서 제공하는 소형 자동차 정비 관련 Certifica
 
 ## 25. 산업기술 변화에 따른 교육내용의 재편
 
+### 발표 흐름
+
+새로운 기술은 교육내용에도 반영됩니다. 호주의 2025년 South Metropolitan TAFE 학교 연계 과정은 자동화된 작업장에서 데이터를 활용하고 설비의 작동을 이해하며 안전과 협력에 필요한 능력을 교육합니다. 중국은 2025년 758개 전공 교육기준을 발표했고 2026년에는 휴머노이드 로봇·디지털트윈 등을 포함한 27개 신규 전공을 추가했습니다. 신규 전공 모집은 2027년부터 예정되어 있습니다. 과거 푸저우의 증기선 기술교육처럼 새로운 기술을 가르칠 교육과정을 마련하는 문제가 지속됩니다.
+
 ### 2022년 호주 자율 작업장 운영 관련 자격
 
 RII21222는 Certificate II in Autonomous Workplace Operations라는 호주의 국가 인정 자격 코드입니다. 2022년 등록된 자격 구조는 필수 역량단위 4개와 선택 역량단위 6개로 구성됩니다. 장표의 교육사례는 South Metropolitan TAFE의 2025년 VETDSS(VET Delivered to Secondary Students, 중등학생 대상 VET) 안내서 63쪽입니다. 자격 등록은 교육의 기준을 마련한 사건이고 안내서는 교육기관이 관련 과정을 제공한다는 기록입니다. [1] [2]
@@ -934,6 +1150,10 @@ RII21222는 Certificate II in Autonomous Workplace Operations라는 호주의 �
 
 푸저우 선정학당이 조선·항해의 이론과 실제 기관·선체 제작을 결합했던 것처럼, 현대 직업교육훈련에서는 자동화·전동화 및 로봇 관련 지식과 실제 설비·작업을 교육에 연결할 필요가 있습니다. 구체적인 기술은 변화하지만 새로운 직업능력의 교육내용을 정하고 학습할 환경을 마련하는 과제는 반복해서 등장합니다. 이제 도입에서 제시한 훈련 주체·학습기회·교육내용과 방법의 세 질문으로 역사적 결과를 종합하겠습니다. [6] [2] [4]
 
+### 기술의 변화가 교육에 반영되는 서로 다른 단계
+
+호주의 사례는 실제 과정 안내로 확인한 자율 작업장 교육이며, 중국의 758개 기준과 27개 신설 전공은 국가가 제시한 교육기준·전공 등록의 단계입니다. 자율설비는 일부 작동이 자동화된 설비, 디지털트윈은 실제 설비·공정과 디지털 모델의 연계, 휴머노이드는 인간형 로봇, 차량인터넷 통신은 차량과 네트워크·시스템 간 연결 기술입니다. 제시된 2027년 모집 예정은 현재 교육 운영과 졸업성과를 구별하기 위한 정보입니다. [2] [3] [4] [5]
+
 #### 주석
 
 [1] Australian Government. (2022, October 19). RII21222 Certificate II in Autonomous Workplace Operations [Release 1]. National Training Register. · 자격 설명·4개 필수 및 6개 선택 단위 · https://training.gov.au/training/details/RII21222
@@ -952,6 +1172,10 @@ RII21222는 Certificate II in Autonomous Workplace Operations라는 호주의 �
 
 ## 26. 호주·중국 비교의 역사적 결과
 
+### 발표 흐름
+
+세 질문에 답하겠습니다. 호주는 주정부 공공 기술교육과 기업 견습의 발전을 전국 단위 조정과 연결했고 중국은 국유기업 부설학교에서 학교·기업 협력을 새로 조직하는 경험을 했습니다. 학습기회에서는 초기 호주의 기능공 참여 제한과 중국 선정학당의 중도 이탈을 확인했으며 각 시대에 계속교육·비용 지원 및 진학·재직훈련 경로가 제도화되었습니다. 교육내용과 방법에서는 산업별 역량기준과 일터훈련, 기술인력의 실제 배치와 학교·기업 공동 교육이 나타났습니다. 산업인력 양성과 실질적 학습기회의 확보가 반복되는 역사적 과제입니다.
+
 ### 훈련 주체: 국가·기업·교육기관의 역사적 변화
 
 호주는 주정부의 공공 기술교육과 기업 견습을 발전시키고 1992년 국가훈련체제와 ANTA를 통해 여러 정부 및 산업계·공공·민간 훈련기관의 조정을 추진했습니다. 중국은 계획경제기 국유기업 부설학교에서 1998년 산업부처 소속 교육기관의 이관을 거쳐 학교 중심 교육을 확대했고, 현대학도제와 직업교육그룹을 통해 학교·기업 관계를 다시 조직하려 했습니다. 두 나라에서 동일한 제도나 단일한 발전경로가 나타난 것은 아닙니다. [1] [2] [3] [4] [5]
@@ -967,6 +1191,10 @@ RII21222는 Certificate II in Autonomous Workplace Operations라는 호주의 �
 ### 공통의 역사적 과제
 
 종합하면 국가·기업·교육기관의 역할 조정, 필요한 직업능력의 교육, 교육에 참여하고 학습을 지속할 수 있는 조건이 직업교육훈련 역사에서 반복적으로 등장합니다. 호주의 공공 계속교육과 중국의 생산기관·학교 연결은 서로 다른 역사적 조건에서 나타난 대응입니다. 이러한 비교는 한국의 산업기술 변화에 대응한 교육훈련의 역사적 연구 질문으로 이어집니다.
+
+### 비교 결과의 해석
+
+훈련 주체, 학습기회, 교육내용과 방법이라는 세 관점에서 양국 역사에 공통된 과제를 도출하되 같은 제도나 획일적인 발전경로를 가정하지 않습니다. 초기 교육기회의 제약이 현대 정책을 직접 유발했다는 인과관계도 주장하지 않습니다. 국가·기업·교육기관의 역할, 실제 참여조건 및 산업현장과 교육의 연결을 각 시대의 조건 속에서 추적한 결과입니다. [1] [4] [8] [10] [21] [23]
 
 #### 주석
 
@@ -1020,6 +1248,10 @@ RII21222는 Certificate II in Autonomous Workplace Operations라는 호주의 �
 
 ## 27. 한국 산업인력개발사의 연구과제
 
+### 발표 흐름
+
+한국의 역사연구에서도 산업설비와 과업이 변화할 때 교육훈련의 책임을 누가 맡았고 근로자가 어떤 조건에서 학습했으며 실제 교육내용과 현장훈련은 어떻게 변했는지 확인할 필요가 있습니다. 1967년 직업훈련법, 1976년 기본법, 1995년 고용보험은 제도적 출발 자료입니다. 법과 정책자료에 더해 기업 훈련규정·교육일지·참여기록·교재·작업표준 및 근로자 경험을 추적해야 합니다. AI와 로보틱스 시대의 과업변화도 이러한 역사적 경험과 연결하여 연구할 수 있습니다.
+
 ### 한국의 역사적 제도 전환(보충 학습)
 
 1967년 직업훈련법은 분산되어 있던 직업훈련을 국가 차원의 제도로 조직하는 계기였습니다. 1976년 12월 31일 제정되고 1977년 1월 1일 시행된 직업훈련기본법은 산업에 필요한 기능인력 양성과 직업 안정 및 근로자의 지위향상, 경제 발전을 목적으로 했습니다. 공공·사업내 직업훈련 등 제공방식과 사업주 훈련부담을 규정하였습니다. 1995년 고용보험 직업능력개발사업은 근로자의 계속적인 직업능력개발 지원을 확대하는 전환점입니다. 1974년 의무훈련제의 도입, 1981년 여성·중고령자·장애인의 우선훈련 원칙, 1986년 훈련의무비용 기준 변경도 초기 산업인력 양성과 교육기회의 관계를 보여주는 추가 역사적 사건입니다. 1998년 근로자직업훈련촉진법 제정은 고용보험 도입 이후의 제도 재정비에 해당합니다. [1] [2] [3]
@@ -1040,6 +1272,10 @@ RII21222는 Certificate II in Autonomous Workplace Operations라는 호주의 �
 
 19세기 증기선부터 전후 산업화와 현대의 자동차·자율설비·로봇에 이르기까지 산업기술의 변화와 이에 필요한 교육훈련의 역사를 함께 볼 수 있습니다. 국가·기업·교육기관의 역할, 개인의 실질적인 학습기회, 교육내용과 현장학습의 재편이라는 세 질문을 통해 한국 산업인력개발사의 연구과제를 구체화할 수 있겠습니다. 이상으로 발표를 마치겠습니다.
 
+### 후속 연구에서 확인할 자료
+
+한국의 법·정책은 훈련제공의 의도와 제도적 책임을 보여줍니다. 기업 훈련규정·교육과정·실습기록은 실제 운영방식을, 교육참여 기록과 근로자 경험은 학습기회의 실현을 확인할 수 있는 자료입니다. 기술변화에 따른 과업과 숙련의 변화까지 연결하려면 설비·작업표준의 변화 및 교육훈련 기록을 같은 사업장과 시기에서 대조해야 합니다. 이는 이번 비교의 후속 연구과제이며 한국에 대한 경험적 연구결과는 아닙니다. [2] [1] [4]
+
 #### 주석
 
 [1] 이경태, 홍수종, 이광. (2013). 일자리 수요와 직업훈련 재정사업의 연계강화 방안 연구 [국회예산정책처 연구용역보고서]. · pp. 13–15 (PDF pp. 45–47), 직업훈련사업의 연혁 · https://www.nabo.go.kr/board/file/down.do?fid=11670#page=45
@@ -1050,7 +1286,7 @@ RII21222는 Certificate II in Autonomous Workplace Operations라는 호주의 �
 
 [4] Jobs and Skills Australia. (2025, August 14). Our Gen AI transition: Implications for work and skills (Final overarching report). · 인쇄 p. 7 · PDF p. 8, Executive summary · https://www.jobsandskills.gov.au/publications/our-gen-ai-transition-implications-work-and-skills
 
-## 참고문헌 52건
+## 참고문헌 54건
 
 Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. https://doi.org/10.22617/TCS220019-2
 
@@ -1059,6 +1295,8 @@ Australian Government. (2022, October 19). RII21222 Certificate II in Autonomous
 Australian Qualifications Framework. (n.d.-a). Frequently asked questions. https://www.aqf.edu.au/frequently-asked-questions
 
 Australian Skills Quality Authority. (n.d.). About providers. Retrieved November 27, 2026, from https://www.asqa.gov.au/for-providers/about-providers
+
+Baker, D. W. A. (1967). Mitchell, Sir Thomas Livingstone (1792–1855). In Australian dictionary of biography (Vol. 2). Melbourne University Press. https://adb.anu.edu.au/biography/mitchell-sir-thomas-livingstone-2463/text3297
 
 Bootmaking class in the pattern cutting and clicking room, Erskineville Bootmaking School [Photograph]. (1909). In A quarter century of technical education in New South Wales (p. 264). Government Printer. https://commons.wikimedia.org/wiki/File:Bootmaking_class_in_the_pattern_cutting_and_clicking_room,_Erskineville_Bootmaking_School_1909.png
 
@@ -1079,6 +1317,8 @@ Department of Employment and Workplace Relations. (n.d.-a). Free TAFE. Retrieved
 Department of Employment and Workplace Relations. (n.d.-b). National Skills Agreement. Retrieved November 27, 2026, from https://www.dewr.gov.au/national-skills-agreement
 
 Dunn, M. (2011). Technical and Working Men's College. Dictionary of Sydney. https://dictionaryofsydney.org/index.php/entry/technical_and_working_mens_college
+
+Ford, L., & Roberts, D. A. (2013). Expansion, 1820–50. In A. Bashford & S. Macintyre (Eds.), The Cambridge history of Australia (Vol. 1, pp. 121–148). Cambridge University Press. https://doi.org/10.1017/CHO9781107445758.008
 
 Freyne, C. (2010). The school of arts movement. Dictionary of Sydney. https://dictionaryofsydney.org/entry/the_school_of_arts_movement
 

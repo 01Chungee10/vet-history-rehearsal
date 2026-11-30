@@ -15,3 +15,5 @@
 @media(max-width:900px){.annotated-speech h4{font-size:16px}.annotated-speech .explanation{margin-bottom:19px;padding-bottom:15px}.reference-card{scroll-margin-top:165px}}
 
 .reference-card:not([data-return-to]) .back-to-explanation{display:none}
+
+.spoken-narrative{border-left:3px solid #39745f;padding:13px 17px;margin:0 0 22px;background:#eef2ec;line-height:1.85}.spoken-narrative h4{margin:0 0 9px;color:#173d36;font-size:16px}.spoken-narrative p{font-size:16px;line-height:1.85;margin:0!important}.detail-heading{font-size:13px;font-weight:700;color:#526e61;border-bottom:1px solid #dbe2d8;padding:0 0 9px;margin-bottom:17px}.annotated-speech .spoken-narrative p{white-space:normal}
