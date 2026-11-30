@@ -52,6 +52,10 @@
 
 가로는 연구대상의 확대, 세로는 교육내용의 계열별 분화입니다. 국가별 학술단체의 성립 경로를 비교한 전주 발표와 달리 이번 발표는 실제 교육훈련기관·교육과정·학습기회의 역사를 다룹니다.
 
+#### 주석
+
+
+
 ---
 
 ## 02. 외국 직업교육훈련의 역사
@@ -79,6 +83,10 @@
 ### 산업인력 양성과 개인의 교육기회
 
 산업인력 양성은 생산·서비스에 필요한 인력을 확보하고 능력을 형성하는 사회적 과제입니다. 개인의 교육기회는 청소년의 직업 진입뿐 아니라 기존 근로자의 계속학습과 직업전환에 필요한 조건을 포함합니다. 두 목적은 상호 관련되어 있지만 항상 일치하지는 않습니다. 산업이 필요로 하는 기술교육과 개인이 실제로 참여할 수 있는 교육의 시간·비용·시설을 함께 고려하는 것이 발표의 관점입니다.
+
+#### 주석
+
+
 
 ---
 
@@ -148,7 +156,7 @@ VET는 Vocational Education and Training의 약어입니다. UNESCO는 기술·�
 
 [3] UNESCO. (2015). Recommendation concerning technical and vocational education and training (TVET). · §§ 1–2 · https://www.unesco.org/en/legal-affairs/recommendation-concerning-technical-and-vocational-education-and-training-tvet?hub=249867
 
-[4] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · Executive summary, Curriculum-based linkages · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/linkages-between-secondary-and-post-secondary-vocational-education-and-training-in-china-and-australia
+[4] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · 인쇄 p. 11 · PDF p. 11, Curriculum-based linkages · https://www.ncver.edu.au/sites/default/files/ncver-documents/linkages-between-secondary-post-secondary-886.pdf#page=11
 
 [5] Misko, J., Liu, Y., Jiang, D., Wu, Q., & Wang, Z. (2005). Linking vocational education and training with industry in Australia and China. National Centre for Vocational Education Research. · 인쇄 p. 5 · PDF p. 7 · https://files.eric.ed.gov/fulltext/ED494057.pdf
 
@@ -258,7 +266,7 @@ VET는 Vocational Education and Training의 약어입니다. UNESCO는 기술·�
 
 [17] 국회예산정책처. (2025). 2025 대한민국 사회보험. · p. 244, 표 125 · https://www.nabo.go.kr/board/file/down.do?fid=33318732
 
-[18] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · Executive summary, Curriculum-based linkages · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/linkages-between-secondary-and-post-secondary-vocational-education-and-training-in-china-and-australia
+[18] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · 인쇄 p. 11 · PDF p. 11, Curriculum-based linkages · https://www.ncver.edu.au/sites/default/files/ncver-documents/linkages-between-secondary-post-secondary-886.pdf#page=11
 
 [19] Misko, J., Liu, Y., Jiang, D., Wu, Q., & Wang, Z. (2005). Linking vocational education and training with industry in Australia and China. National Centre for Vocational Education Research. · 인쇄 p. 5 · PDF p. 7 · https://files.eric.ed.gov/fulltext/ED494057.pdf
 
@@ -358,7 +366,7 @@ VET(Vocational Education and Training)는 교육훈련 부문, RTO(Registered Tr
 
 [3] Australian Qualifications Framework. (n.d.-a). Frequently asked questions. · About the AQF: 1995년 도입·2011년 개편·2015년 전면 적용 · https://www.aqf.edu.au/frequently-asked-questions
 
-[4] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · Executive summary, Curriculum-based linkages · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/linkages-between-secondary-and-post-secondary-vocational-education-and-training-in-china-and-australia
+[4] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · 인쇄 p. 11 · PDF p. 11, Curriculum-based linkages · https://www.ncver.edu.au/sites/default/files/ncver-documents/linkages-between-secondary-post-secondary-886.pdf#page=11
 
 [5] TAFE NSW. (n.d.-b). Certificate III in light vehicle mechanical technology (AUR30620). Retrieved November 27, 2026, from · 공식 과정 안내, Course units · https://www.tafensw.edu.au/course-areas/automotive/courses/certificate-iii-in-light-vehicle-mechanical-technology--AUR30620-01
 
@@ -976,29 +984,37 @@ AQF(Australian Qualifications Framework)는 1995년에 도입된 호주의 국�
 
 ---
 
-## 12. 2002·2005년 공동연구: 학습경로와 산업계 참여
+## 12. 호주·중국 공동연구: 학습경로와 산업계 참여
 
 ### 상세 발표 스크립트
 
-### 2002년 공동연구: 학습이 이어지는 경로
+### 공동연구의 참여 주체와 산출물
 
-이제 두 나라가 직접 비교한 연구를 살펴보겠습니다. NCVER는 호주의 National Centre for Vocational Education Research(국가직업교육연구센터)이며 중국 측 CIVTE는 중앙직업기술교육연구소입니다. 2002년 연구의 질문은 중등 직업교육을 받은 학생이 이후 다른 교육기관으로 이동하여 이미 배운 내용을 인정받고 더 높은 수준의 교육을 이어갈 수 있는지입니다. 예를 들어 중등 과정에서 차량이나 기계의 기초를 배운 학생이 고등직업교육에 진입할 때 같은 내용을 처음부터 다시 배우기보다는 심화된 이론과 실습을 이어갈 수 있어야 합니다. 교육기회의 관점에서는 직업교육 진학이 이후의 학습을 막지 않는 경로가 중요합니다. [1] [2]
+이 장표의 공동연구는 호주와 중국의 연구진이 양국의 직업교육훈련제도와 현장 사례를 조사하고 비교 결과를 함께 집필한 연구를 뜻합니다. 호주의 NCVER는 National Centre for Vocational Education Research, 국가직업교육연구센터입니다. 중국의 CIVTE는 Central Institute for Vocational and Technical Education, 중앙직업기술교육연구소이며 당시 중국 교육부 소속 연구기관입니다. 2002년 연구에는 후난과 베이징의 관련 연구기관도 참여했습니다. 이 장표에서 다루는 산출물은 2002년의 중등·중등 이후 직업교육 연계에 관한 보고서와 2005년의 산업계와 직업교육훈련의 관계에 관한 보고서입니다. 두 나라가 어떤 질문을 함께 연구했는지와 각 보고서가 무엇을 보여주는지를 구별하여 읽으면 됩니다. [8] [2] [5]
+
+### 2002년 연구는 어떻게 공동으로 이루어졌는가
+
+2002년 보고서 8쪽은 협력의 실제 진행 과정을 설명합니다. NCVER와 CIVTE는 2000년 8월 11일 연구협약을 맺었습니다. 이어 2001년 3월 중국 연구진이 호주 애들레이드를 방문했고, 6월에는 호주 연구진이 중국 베이징과 후난을 방문했습니다. 양측은 상대국의 제도와 현장 사례를 조사하고 공동집필을 진행했습니다. 따라서 ‘공동’이라는 말에는 양국 연구자가 각자의 제도를 설명한 것뿐 아니라 상대국을 방문해 사례를 확인하고 비교의 관점을 맞추는 과정이 포함됩니다. 이 방문 일정은 2002년 보고서에 기록된 연구 과정이며, 2005년 보고서는 별도로 산업계의 참여를 다룬 연구로 소개하겠습니다. [8]
+
+### 2002년 연구의 질문: 학습이 이어지는 경로
+
+첫 번째 연구의 질문은 중등 직업교육을 받은 학생이 이후 다른 교육기관으로 이동하여 이미 배운 내용을 인정받고 더 높은 수준의 교육을 이어갈 수 있는지입니다. 예를 들어 중등 과정에서 차량이나 기계의 기초를 배운 학생이 고등직업교육에 진입할 때 같은 내용을 처음부터 다시 배우기보다는 심화된 이론과 실습을 이어갈 수 있어야 합니다. 이 예시는 학습경로의 의미를 설명하기 위한 것입니다. 제도적으로는 다음 단계에 입학할 수 있는지, 이전에 배운 내용을 얼마나 인정하는지, 두 단계의 교육과정이 어떻게 연결되는지가 함께 중요합니다. 교육기회의 관점에서는 직업교육에 진학한 뒤에도 학습을 계속할 수 있는 경로가 확보되는지를 묻는 연구입니다. [1] [2]
 
 ### 호주의 선행학습 인정과 중국의 3+2
 
-호주에서는 학교에서 VET를 받고 이후 TAFE 등 등록훈련기관에서 학습을 이어갈 수 있습니다. RPL(Recognition of Prior Learning)은 과거의 교육이나 업무 경험을 통해 이미 갖춘 능력을 증거와 평가를 통해 인정하는 방식이고, 학점 이전은 다른 기관에서 이수한 학습 단위를 인정하는 방식입니다. 중국의 3+2는 중등직업교육 3년과 고등직업교육 2년을 연계하며, 5년 연속과정은 두 교육단계의 기초·심화 내용을 통합적으로 조직하는 형태입니다. 당시 연구는 기관별 입학요건과 학습 인정의 차이, 교육과정 중복 및 일부 초기 시행 제도의 한계를 함께 설명했습니다. 이 때문에 자격의 명칭을 연결하는 것뿐 아니라 실제로 학생의 교육과정이 연속되도록 제공기관 간 협력이 필요했습니다. [1] [2]
+호주에서는 학교에서 VET를 받고 이후 TAFE 등 등록훈련기관에서 학습을 이어갈 수 있습니다. RPL(Recognition of Prior Learning)은 과거의 교육이나 업무 경험을 통해 이미 갖춘 능력을 증거와 평가를 통해 인정하는 방식이고, 학점 이전은 다른 기관에서 이수한 학습 단위를 인정하는 방식입니다. 중국의 3+2는 중등직업교육 3년과 고등직업교육 2년을 연계하며, 5년 연속과정은 두 교육단계의 기초·심화 내용을 통합적으로 조직하는 형태입니다. 당시 연구는 기관별 입학요건과 학습 인정의 차이, 교육과정 중복 및 일부 초기 시행 제도의 한계를 함께 설명했습니다. 이 때문에 실제로 학생의 교육과정이 연속되도록 제공기관 간 협력이 필요했습니다. 표의 첫째 행은 학습을 이어주는 여러 장치와 그 운영과제를 비교한 것입니다. [1] [2]
 
-### 2005년 공동연구: 산업계가 교육에 참여하는 방식
+### 2005년 연구의 질문: 산업계가 교육에 참여하는 방식
 
-두 번째 공동연구는 산업계와 교육훈련기관의 관계를 비교했습니다. 호주에서 기업은 견습생을 고용하고 실제 작업과 설비를 제공하며 TAFE 등 교육기관은 구조화된 이론과 실습을 제공합니다. 산업별 훈련기준을 개발하는 과정에도 산업계가 참여합니다. 연구에서는 호주의 산업협회가 대체로 독립적으로 활동하는 조직이고 중국의 산업협회는 정부가 맡긴 기능도 수행하는 등 양국의 조직적 환경이 다르다는 점을 설명합니다. 중국은 1998년 학교 이관 이후 산업부처·기업과 연결된 학교의 운영구조가 달라졌기 때문에 학교의 교육내용을 실제 기업의 요구와 다시 연결하는 문제가 중요했습니다. 현장실습은 학생이 실제 작업환경을 경험하는 방식이고 학교기업은 학교와 생산·경영활동을 결합해 교육에 활용하는 형태입니다. 산업협회는 산업계의 요구 전달과 기업·학교·정부의 관계 조정에 참여할 수 있습니다. [4] [5] [3] [6]
+두 번째 공동연구는 산업계와 교육훈련기관의 관계를 비교했습니다. 기업이 필요한 능력을 교육과정에 어떻게 반영하고, 학생이 실제 일을 배우는 훈련에 어떤 역할을 맡는지가 중심 질문입니다. 호주에서 기업은 견습생을 고용하고 실제 작업과 설비를 제공하며 TAFE 등 교육기관은 구조화된 이론과 실습을 제공합니다. 산업별 훈련기준을 개발하는 과정에도 산업계가 참여합니다. 연구에서는 호주의 산업협회가 대체로 독립적으로 활동하는 조직이고 중국의 산업협회는 정부가 맡긴 기능도 수행하는 등 양국의 조직적 환경이 다르다는 점을 설명합니다. 중국은 1998년 학교 이관 이후 산업부처·기업과 연결된 학교의 운영구조가 달라졌기 때문에 학교의 교육내용을 실제 기업의 요구와 다시 연결하는 문제가 중요했습니다. 현장실습은 학생이 실제 작업환경을 경험하는 방식이고, 학교기업은 학교와 생산·경영활동을 결합해 교육에 활용하는 형태입니다. 산업협회는 산업계의 요구 전달과 기업·학교·정부의 관계 조정에 참여할 수 있습니다. [4] [5] [3] [6]
 
-### 두 공동연구가 충칭 사업으로 연결되는 이유
+### 공동 비교연구와 현장 협력사업
 
-결국 두 연구는 학습의 연속성과 산업계의 참여라는 두 문제를 비교합니다. 학교가 새로운 교육과정을 운영하려면 산업계의 요구를 알 수 있어야 하고, 실제 실습을 제공하려면 기업의 시설과 지도자가 필요합니다. 기업 입장에서는 훈련시간과 비용을 부담해야 하므로 협력에 지속적으로 참여할 책임과 조건도 필요합니다. 같은 시기에 추진된 충칭 사업은 이러한 문제가 국제협력의 실제 운영에서 어떻게 나타났는지를 볼 수 있는 사례입니다. 연구가 사업을 직접 초래했다고 단정하지 않고, 연구가 분석한 문제와 사업에서 나타난 운영 경험을 함께 살펴보겠습니다. [5] [7]
+두 보고서는 학습의 연속성과 산업계의 참여라는 공통 문제를 비교할 자료를 제공합니다. 학교가 새로운 교육과정을 운영하려면 산업계의 요구를 알 수 있어야 하고, 실제 실습을 제공하려면 기업의 시설과 지도자가 필요합니다. 기업 입장에서는 훈련시간과 비용을 부담해야 하므로 지속적으로 참여할 책임과 운영조건도 필요합니다. 다음에 살펴볼 충칭 협력사업은 같은 시기에 양국이 직업학교의 교육과정과 교원, 실습시설 및 기업과의 협력을 개선하려고 추진한 현장사업입니다. 여기서는 연구보고서를 통해 양국 제도의 특징을 이해했고, 다음 장표에서는 충칭 학교에서 구체적으로 어떤 활동을 실행했는지와 그 운영기록을 살펴보겠습니다. [5] [7]
 
 ### 핵심 발표 흐름
 
-2002년 공동연구는 직업학교 학생이 다음 단계로 이동할 때 학습을 연속적으로 이어갈 수 있는지를 비교했습니다. 호주는 학교 내 VET와 선행학습 인정 및 학점 이전을 통해 TAFE 등에서 후속 학습을 하는 경로, 중국은 중등 3년과 고등 2년을 잇는 3+2 또는 5년 연속과정을 운영했습니다. 2005년 연구는 산업과 교육기관의 관계를 비교했습니다. 호주는 기업 고용계약 기반의 견습과 산업별 훈련기준 개발을, 중국은 1998년 학교 이관 이후 현장실습·학교기업·산업협회의 참여를 통해 기업과의 연계를 재조직하는 과제를 다루었습니다. 두 연구의 공통 질문은 교육경로의 연결과 산업계가 실제 교육을 지속적으로 지원할 운영조건입니다. 충칭 사업은 이와 같은 문제를 현장에서 살펴볼 수 있는 사례입니다.
+여기서 공동연구란 호주 NCVER와 중국 CIVTE 등의 연구진이 양국의 직업교육제도와 현장 사례를 조사하고 함께 보고서를 집필한 비교연구를 말합니다. NCVER는 국가직업교육연구센터, CIVTE는 중앙직업기술교육연구소입니다. 2002년 보고서는 2000년 양 기관의 연구협약 이후 추진됐으며, 2001년 중국 연구진이 애들레이드를, 호주 연구진이 베이징과 후난을 방문했습니다. 이 연구의 질문은 중등 직업교육에서 배운 내용을 인정받으며 다음 교육단계로 갈 수 있는가였습니다. 호주는 학교 내 VET와 선행학습 인정·학점 이전을 통한 TAFE 등의 후속 학습, 중국은 중등 3년과 고등 2년을 잇는 3+2 및 5년 연속과정을 비교했습니다. 2005년 보고서는 기업이 교육내용과 실제 훈련에 어떻게 참여하는지를 다뤘습니다. 호주는 고용계약에 기초한 견습과 산업별 훈련기준 개발, 중국은 학교 이관 이후 현장실습·학교기업·산업협회를 통해 산업과의 관계를 재조직하는 문제가 중요했습니다. 따라서 이 장표는 두 나라 연구진이 학습경로와 산업계 참여라는 공통 질문을 놓고 제도와 사례를 비교한 결과입니다. 다음 장표에서는 같은 시기 양국이 충칭의 직업학교에서 함께 추진한 교육 개선사업을 살펴보겠습니다.
 
 ### 항목별 보충 해설
 
@@ -1044,9 +1060,9 @@ NCVER(National Centre for Vocational Education Research)는 호주 국가직업�
 
 #### 주석
 
-[1] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · Executive summary, Curriculum-based linkages · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/linkages-between-secondary-and-post-secondary-vocational-education-and-training-in-china-and-australia
+[1] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · 인쇄 p. 11 · PDF p. 11, Curriculum-based linkages · https://www.ncver.edu.au/sites/default/files/ncver-documents/linkages-between-secondary-post-secondary-886.pdf#page=11
 
-[2] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · 공식 Executive summary · Curriculum-based linkages / Recognition of prior learning; pp. 3, 8–14, 125–132 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/linkages-between-secondary-and-post-secondary-vocational-education-and-training-in-china-and-australia
+[2] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · 인쇄 pp. 3, 8–14, 125–132 · PDF 동일 쪽 · https://www.ncver.edu.au/sites/default/files/ncver-documents/linkages-between-secondary-post-secondary-886.pdf
 
 [3] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · 인쇄 p. 57 · PDF p. 71 · https://doi.org/10.22617/TCS220019-2
 
@@ -1058,35 +1074,49 @@ NCVER(National Centre for Vocational Education Research)는 호주 국가직업�
 
 [7] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 16, Design Assumption 7 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=17
 
+[8] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · 인쇄 p. 8 · PDF p. 8, Preface · https://www.ncver.edu.au/sites/default/files/ncver-documents/linkages-between-secondary-post-secondary-886.pdf#page=8
+
 ---
 
-## 13. 충칭 직업교육훈련 협력사업과 운영실적(2002~2007)
+## 13. 충칭 협력사업: 직업학교와 산업현장의 연결
 
 ### 상세 발표 스크립트
 
-### 충칭 협력사업의 실제 목적과 대상
+### 충칭 협력사업은 누가 무엇을 추진했는가
 
-충칭 직업교육훈련 협력사업은 ACCVETP, Australia China (Chongqing) Vocational Education and Training Project입니다. 2002~2007년 호주와 중국이 충칭의 학교 직업교육을 산업의 필요와 연결하고 실제 교육의 질을 개선하려 한 개발협력사업입니다. 자동차·전자·건축·전자상거래·관광숙박이라는 다섯 산업은 중국 측 파트너와 협의해 지역 발전과 산업의 기술인력 수요를 고려하여 선정했습니다. 자동차나 전자·건축 분야의 교육은 실제 장비와 공간, 교원의 실무능력이 필요하며 관광숙박과 전자상거래 등도 실제 서비스와 업무에 연결된 교육내용을 필요로 합니다. 종결보고서는 역량 기반 교육으로 전환할 때 실습설비를 마련하는 데 제약도 있었다고 설명합니다. [1] [2]
+충칭 직업교육훈련 협력사업의 영문 명칭은 Australia China (Chongqing) Vocational Education and Training Project이며 약어는 ACCVETP입니다. AusAID(Australian Agency for International Development, 당시 호주 국제개발청)의 지원으로 중국 교육부와 충칭시교육위원회가 참여했고, 호주 측 실행기관은 Hassall and Associates International(HAI)였습니다. 공식 사업기간은 2002년 2월부터 2007년 8월입니다. 이 사업은 충칭의 직업학교에서 교육의 질을 개선하고 학교교육을 산업의 필요와 연결하려는 개발협력사업입니다. 앞 장표의 공동연구가 양국의 제도와 사례를 조사해 비교보고서를 집필한 활동이었다면, 여기서는 교육과정을 개발하고 교원을 연수하며 실제 실습과 기업의 참여를 조직한 현장활동을 살펴봅니다. [6] [1]
+
+### 왜 충칭에서 직업교육 개선이 필요했는가
+
+충칭은 중국 서부에 위치하며 1997년 중앙정부가 직접 관할하는 직할시가 됐습니다. 종결보고서는 서부지역 개발과 산업 성장에 필요한 인력양성, 싼샤댐 건설에 따른 이주민의 재훈련 수요를 이 지역의 배경으로 설명합니다. 산업이 성장하면 생산과 서비스를 수행할 기능인력이 필요하고, 생활터전을 옮긴 사람에게는 새로운 일에 적응할 교육기회가 중요해집니다. 하지만 충칭의 직업교육은 교육자원이 부족하고 학교와 기업의 연계가 미약한 문제를 안고 있었습니다. 따라서 이 사업의 지역적 과제는 학교가 가르치는 내용과 산업현장에서 실제로 필요한 일을 연결하고, 이를 뒷받침할 교원과 실습 여건을 개선하는 것이었습니다. [7]
+
+### 5개 시범학교에서 실제로 실행한 활동
+
+사업은 자동차·전자·건설·전자상거래·관광숙박의 다섯 산업 분야를 중심으로 추진됐습니다. 이 분야들은 중국 측 파트너와 협의해 지역 발전과 기술인력 수요를 고려하여 선정했습니다. 5개 시범학교에서 산업이 요구하는 능력을 파악하고 교육과정과 교수방법을 개선했으며, 교원연수와 실습시설의 확충, 기업이 참여하는 현장훈련과 평가를 함께 추진했습니다. 자동차·전자·건설 분야에서는 실제 장비와 공간, 교원의 실무능력이 중요하고 전자상거래·관광숙박 분야도 실제 서비스와 업무에 연결된 교육내용이 필요합니다. 종결보고서는 이러한 교육으로 전환하는 과정에서 실습설비를 마련하는 데 제약도 있었다고 설명합니다. 교육과정 문서를 만드는 일과 교실·실습장에서 실제로 가르칠 조건을 갖추는 일이 함께 필요한 사업이었습니다. [6] [1] [2]
+
+### 역량 기반 교육과정이 뜻하는 것
+
+역량 기반 교육과정에서 역량은 특정 일을 수행하는 데 필요한 능력을 뜻합니다. 먼저 산업현장에서 어떤 일을 할 수 있어야 하는지를 파악하고, 그 능력을 배우도록 수업과 실습을 구성하며, 실제로 수행할 수 있는지를 평가합니다. 따라서 산업계는 필요한 능력을 제시하고 교육과정과 평가에 관여하며, 교원은 이를 학생이 배울 수 있는 내용과 활동으로 구성해야 합니다. 교원 산업체 연수는 교사가 현장의 작업을 이해하도록 돕고, 실습시설과 학생 일터훈련은 배운 내용을 수행해 볼 기회를 제공합니다. 충칭 사업의 교육과정 개발, 교원연수, 시설 개선과 기업 참여는 이런 관계에서 서로 연결됩니다. 다음 장표의 산업계 조정위원회는 이 과정에서 산업의 요구를 교육에 반영하는 역할을 맡았습니다. [3] [2]
 
 ### 53개 기관과 23개 교육과정의 의미
 
-사업은 처음부터 전국 학교를 일괄적으로 개혁하는 것이 아니라 5개 시범학교에서 산업에 필요한 능력을 중심으로 교육과정과 교수방법, 실습시설을 개선하고 그 경험을 다른 협력학교와 공유하는 방식으로 진행됐습니다. 2007년 종결보고서(ICR, Independent Completion Report)는 시범학교 5곳, 협력학교 25곳, 추가 협력기관 21곳, 교원양성 대학 2곳, 총 53개 기관의 참여를 기록합니다. 또 산업계 조정위원회가 승인한 485개 역량과 관련된 23개 신규 역량 기반 교육과정이 개발됐습니다. 교육과정을 개발하려면 산업에서 요구하는 능력이 무엇인지 파악하고, 교사가 그 기술을 이해하고 교육할 수 있도록 연수하고 실제 실습을 제공할 시설과 평가방법을 마련해야 합니다. 53은 참여기관 수, 23은 개발된 교육과정 수입니다. [3] [1]
+사업은 5개 시범학교에서 산업에 필요한 능력을 중심으로 교육과정과 교수방법, 실습시설을 개선하고 그 경험을 다른 협력학교와 공유하는 방식으로 진행됐습니다. 2007년 독립 종료평가보고서(ICR, Independent Completion Report)는 시범학교 5곳, 협력학교 25곳, 추가 협력기관 21곳, 교원양성 대학 2곳, 총 53개 기관의 참여를 기록합니다. 또 산업계 조정위원회가 승인한 485개 역량과 관련된 23개 신규 역량 기반 교육과정이 개발됐습니다. 여기서 53은 참여기관 수이며 5개 시범학교를 포함합니다. 23은 교육과정 수, 485는 승인된 역량 수입니다. 이 숫자를 학교 수나 학생 수로 서로 바꾸어 읽으면 사업의 규모를 잘못 이해하게 됩니다. 아래 표의 실적은 전체 53개 기관이 아니라 5개 시범학교의 기록입니다. [3] [1]
 
 ### 표의 첫째 행: 산업체와의 접촉
 
-아래 표는 5개 시범학교에서 2003/04년부터 2006/07년까지 기록한 실제 운영지표입니다. 산업체 접촉은 374건, 432건, 482건, 705건으로 증가했습니다. 이는 학교가 기업이나 산업조직과 연락하고 협의하는 활동의 건수입니다. 기업이 필요한 기술과 실제 작업을 파악하고 교원연수 및 학생의 현장훈련을 조직하려면 학교가 기업과 접촉해야 합니다. 다만 건수는 반드시 서로 다른 기업의 수와 일치하는 것은 아니며 접촉 증가만으로 협력의 질을 확정할 수 없습니다. [4]
+아래 표는 5개 시범학교에서 2003/04년부터 2006/07년까지 기록한 실제 운영지표입니다. 산업체 접촉은 374건, 432건, 482건, 705건으로 증가했습니다. 이는 학교가 기업이나 산업조직과 연락하고 협의하는 활동의 건수입니다. 기업이 필요한 기술과 실제 작업을 파악하고 교원연수 및 학생의 현장훈련을 조직하려면 학교가 기업과 접촉해야 합니다. 다만 건수는 반드시 서로 다른 기업의 수와 일치하는 것은 아니며 접촉 증가만으로 협력의 질을 확정할 수 없습니다. 이 행은 학교가 산업현장과 관계를 맺기 위해 수행한 활동이 확대됐다는 기록으로 읽겠습니다. [4]
 
 ### 교원 산업체 연수와 학생 일터훈련
 
-둘째 행의 교원 산업체 연수(teachers in industry placement)는 37명, 58명, 95명, 144명으로 늘었습니다. 교사가 기업의 실제 설비와 작업을 경험하면 교육내용을 현재 산업의 업무에 맞게 구성하는 데 도움이 될 수 있습니다. 셋째 행의 학생 일터훈련(students in workplace training)은 95명, 206명, 746명, 1,114명으로 증가했습니다. 학교에서 배운 지식과 실습을 실제 업무환경에서 활용하는 학습기회가 확대된 기록입니다. 원표에는 산업체의 기부금이 527,000위안에서 430,000위안, 563,000위안, 6,301,490위안으로 변한 기록과 일터 평가자 훈련 담당자 46명도 포함돼 있습니다. 일터 평가자는 학생의 실제 작업수행능력을 현장에서 확인하는 역할입니다. [4]
+둘째 행의 교원 산업체 연수(teachers in industry placement)는 37명, 58명, 95명, 144명으로 늘었습니다. 교사가 기업의 실제 설비와 작업을 경험하면 교육내용을 현재 산업의 업무에 맞게 구성하는 데 도움이 될 수 있습니다. 셋째 행의 학생 일터훈련(students in workplace training)은 95명, 206명, 746명, 1,114명으로 증가했습니다. 학교에서 배운 지식과 실습을 실제 업무환경에서 활용하는 학습기회가 확대된 기록입니다. 원표에는 산업체의 기부금이 527,000위안에서 430,000위안, 563,000위안, 6,301,490위안으로 변한 기록과 일터 평가자 훈련 담당자 46명도 포함돼 있습니다. 일터 평가자는 학생의 실제 작업수행능력을 현장에서 확인하는 역할입니다. 46명은 평가자 훈련을 담당하는 사람의 수로, 학생 일터훈련 인원과는 별도의 지표입니다. [4]
 
 ### 운영기록으로 확인할 수 있는 결과
 
-이 사업 자료를 통해 학교와 산업현장 사이의 접촉과 참여가 확대됐음을 알 수 있습니다. 다만 교원 연수에서 배운 내용이 실제 수업에 얼마나 반영됐는지, 학생이 어떤 능력을 습득하고 이후 취업했는지, 지원이 종료된 뒤에도 협력이 지속되었는지는 이 표만으로 확인할 수 없습니다. 종결평가도 평가자가 기존 사업 자문에 참여했으며 현지 방문과 기초선 자료에 제약이 있었습니다. 따라서 관찰된 활동의 변화와 사업의 독립적인 인과효과를 구별해야 합니다. 다음 장표는 수치 증가와 별도로 산업계의 참여가 지속되도록 운영하는 과정에서 어떤 문제가 발생했는지를 보여줍니다. [5] [4] [2]
+이 사업 자료를 통해 학교와 산업현장 사이의 접촉과 참여가 확대됐음을 알 수 있습니다. 다만 교원 연수에서 배운 내용이 실제 수업에 얼마나 반영됐는지, 학생이 어떤 능력을 습득하고 이후 취업했는지, 지원이 종료된 뒤에도 협력이 지속되었는지는 이 표만으로 확인할 수 없습니다. 종결평가도 평가자가 기존 사업 자문에 참여했으며 현지 방문과 기초선 자료에 제약이 있었습니다. 따라서 관찰된 활동의 변화와 사업의 독립적인 인과효과를 구별해야 합니다. 이 장표에서는 실제 사업의 내용과 교육기관·기업의 참여 확대를 확인했습니다. 다음 장표는 이러한 협력이 지속되도록 운영하는 과정에서 누가 조직을 맡고 자원을 제공할 것인지가 어떤 문제로 나타났는지를 보여줍니다. [5] [4] [2]
 
 ### 핵심 발표 흐름
 
-2002~2007년 충칭 사업은 다섯 산업의 시범학교를 중심으로 교원·시설과 역량 기반 교육과정을 개선한 호주와 중국의 개발협력사업입니다. 5개 시범학교, 25개 협력학교, 21개 추가 협력기관, 2개 교원양성 대학 등 총 53개 기관이 참여했고 신규 역량 기반 교육과정 23개가 개발되었습니다. 종결보고서에는 5개 시범학교의 산업체 접촉이 374건에서 705건으로, 교원 산업체 연수가 37명에서 144명으로, 학생 일터훈련이 95명에서 1,114명으로 늘어난 기록이 있습니다. 이 수치는 교육기관과 일터의 접점이 확대되었다는 운영기록이며 취업이나 숙련향상의 순효과와는 구별됩니다. 다음은 사업 운영에서 나타난 조정기구의 문제입니다.
+충칭 협력사업은 호주 AusAID의 지원으로 중국 교육부와 충칭시교육위원회가 참여한 직업교육 개선사업입니다. 공식 사업기간은 2002년 2월부터 2007년 8월이며 호주 측 실행기관은 Hassall and Associates International(HAI)였습니다. 충칭은 중국 서부의 직할시로, 서부지역 개발과 산업 성장에 필요한 인력양성이 중요했고 싼샤댐 이주민의 재훈련 수요도 있었습니다. 그러나 직업교육 자원과 학교·기업 연계가 부족했습니다. 사업은 다섯 산업 분야의 5개 시범학교에서 기업에 필요한 능력을 교육과정에 반영하고 교원연수·실습시설·현장훈련을 개선했습니다. 여기서 역량 기반 교육은 일을 수행하는 데 필요한 능력을 정해 가르치고 실제 수행을 평가하는 방식입니다. 시범학교 5곳, 협력학교 25곳, 추가 협력기관 21곳, 교원양성 대학 2곳 등 53개 기관이 참여했고 485개 역량과 관련된 신규 교육과정 23개가 개발됐습니다. 아래 표는 그중 5개 시범학교의 운영기록입니다. 2003/04년부터 2006/07년까지 산업체 접촉은 374건에서 705건, 교원 산업체 연수는 37명에서 144명, 학생 일터훈련은 95명에서 1,114명으로 늘었습니다. 이 기록은 학교와 일터를 연결하는 활동과 학습기회의 확대를 보여줍니다. 학생의 숙련·취업과 지원 종료 후 지속성은 별도의 근거가 필요한 질문입니다. 다음은 이 협력을 운영한 산업계 조정위원회가 어떤 문제를 겪었는지입니다.
 
 ### 항목별 보충 해설
 
@@ -1136,7 +1166,7 @@ Students in workplace training은 학생이 산업현장의 업무와 연결된 
 
 #### 주석
 
-[1] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · pp. 6, 8, 16–17, 24–25 (사업 기간·참여기관·교육과정·현장훈련·평가 한계) · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf
+[1] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · 인쇄 pp. 6, 8, 14–17, 24–25 (사업 주체·기간·지역 배경·참여기관·운영기록) · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf
 
 [2] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 16, Design Assumption 7 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=17
 
@@ -1146,41 +1176,49 @@ Students in workplace training은 학생이 산업현장의 업무와 연결된 
 
 [5] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · pp. 6, 12, 평가 방법 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=7
 
+[6] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · 인쇄 p. 6 · PDF p. 7, Summary Project Details · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=7
+
+[7] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · 인쇄 p. 14 · PDF p. 15, Design Assumption 2 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=15
+
 ---
 
 ## 14. 충칭 사업의 산업계 조정기구 운영과 현지화
 
 ### 상세 발표 스크립트
 
-### ICC: 산업계의 요구를 누가 전달하는가
+### ICC: 산업계의 요구를 교육과정에 반영하는 기구
 
-ICC는 Industry Coordination Committee, 산업계 조정위원회입니다. 앞 장에서 본 23개 역량 기반 교육과정을 운영하려면 어느 능력을 교육과 평가의 기준으로 삼을 것인지 정해야 합니다. 학교 교원만으로 산업 전체의 실제 기술과 작업방식을 파악하기 어려울 수 있으므로 산업계의 대표가 교육내용과 평가에 관여하는 조정기구가 필요했습니다. 종결보고서는 호주에서 참고한 산업계 조직이 교육훈련 제공기관과 구분되는 독립적인 산업계 중심 조직으로 운영됐고 정부의 정책과 자원 지원도 있었다고 설명합니다. [1]
+ICC는 Industry Coordinating Committee, 산업계 조정위원회입니다. 기업이 실제로 필요한 직무능력을 제시하고 이를 학교의 교육과정과 평가에 반영하는 기구입니다. 앞 장에서 본 역량 기반 교육과정을 운영하려면 어느 능력을 교육하고 어떤 수행을 확인할 것인지 정해야 합니다. 학교 교원만으로 산업 전체의 실제 기술과 작업방식을 파악하기 어려울 수 있으므로 산업계의 대표가 교육내용과 평가에 관여하는 조정기구가 필요했습니다. 종결보고서는 호주에서 참고한 산업계 조직이 교육훈련 제공기관과 구분되는 독립적인 산업계 중심 조직으로 운영됐고 정부의 정책과 자원 지원도 있었다고 설명합니다. 충칭에서도 산업계의 의견을 교육에 지속적으로 반영하는 운영방식을 마련하려 했습니다. [1]
 
 ### 1단계에서 시범학교가 위원회를 운영한 이유
 
-충칭 사업의 초기에는 별도의 운영재원과 인력이 충분하지 않아 다섯 산업 분야의 ICC를 시범학교 내부에 설치했습니다. 학교가 위원회를 구성하고 운영하면 기관이 이미 가진 인력과 시설을 이용할 수 있습니다. 그러나 산업의 요구를 독립적으로 전달해야 하는 기구가 교육기관 자체의 운영에 종속될 가능성이 생겼습니다. 기업의 고위 인사 등이 적극적으로 참여하고 산업계가 주도하도록 한다는 취지를 실현하기 어려웠다는 것이 보고서에서 확인되는 운영상의 문제입니다. 호주와 같은 조직의 명칭과 역할을 도입하는 것만으로 동일한 운영방식이 만들어지는 것은 아니었습니다. [1]
+충칭 사업의 초기에는 별도의 운영재원과 인력이 충분하지 않아 다섯 산업 분야의 ICC를 시범학교 내부에 설치했습니다. 학교가 위원회를 구성하고 운영하면 기관이 이미 가진 인력과 시설을 이용할 수 있습니다. 그러나 산업의 요구를 독립적으로 전달해야 하는 기구가 교육기관 자체의 운영에 종속될 가능성이 생겼습니다. 기업의 고위 인사 등이 적극적으로 참여하고 산업계가 주도하도록 한다는 취지를 실현하기 어려웠다는 것이 보고서에서 확인되는 운영상의 문제입니다. 같은 조직이라도 누가 회의와 연락을 담당하고 운영비를 부담하는지에 따라 실제 활동방식이 달라집니다. 이 사례에서 학교 안에 위원회를 두는 선택은 당장의 운영여건과 산업계의 독립적 참여를 함께 해결하기 어려운 상황을 보여줍니다. [1]
 
-### 2단계의 이전과 남은 과제
+### 2단계의 이전: 오른쪽 원문이 보여주는 결정
 
-오른쪽 원문은 사업 2단계에서 위원회를 Municipal Industry Bureaus, 충칭시 산업부처에 두기로 했다는 기록입니다. 교육기관으로부터 조직적 거리를 확보하여 산업계의 의견을 더 독립적으로 반영하려는 조치였습니다. 하지만 이전은 재원과 운영인력의 부담을 다른 기관으로 옮기는 측면도 있었습니다. 산업별 기업 참여와 위원회의 운영에 차이가 계속 나타났습니다. 따라서 이 사례의 의의는 다른 국가의 제도를 모방했다는 사실보다, 학교·기업·정부의 실제 역할과 운영자원에 맞게 제도를 조정해야 했다는 점에 있습니다. [1] [2]
+오른쪽 원문은 사업 2단계에서 위원회를 Municipal Industry Bureaus, 충칭시 산업부처에 두기로 했다는 기록입니다. 교육기관으로부터 조직적 거리를 확보하여 산업계의 의견을 더 독립적으로 반영하려는 조치였습니다. 왼쪽의 ‘시범학교 내부 배치’와 ‘시 산업부처로 이전’은 이 조정 과정을 요약한 것이며, 오른쪽 문장은 실제 사업보고서에 기록된 결정을 보여줍니다. 위원회가 어디에 속하는지는 단순한 주소 변경 이상의 의미를 갖습니다. 운영을 책임지는 기관과 산업계의 참여를 조직하는 방식이 달라지기 때문입니다. 다만 보고서는 이전 이후에도 운영자원 문제가 남았다고 설명합니다. [1]
+
+### 현지화의 의미와 남은 운영과제
+
+위원회를 이전하면서 교육기관으로부터의 독립성은 일부 확보했지만 재원과 운영인력의 부담을 다른 기관으로 옮기는 측면도 있었습니다. 산업별 기업 참여와 위원회의 운영에도 차이가 계속 나타났습니다. 이 발표에서 현지화는 다른 나라의 교육훈련 경험을 충칭의 학교·기업·정부가 실제로 역할을 맡을 수 있는 방식으로 조정한 과정을 뜻합니다. 호주의 산업계 주도 조직을 참고하더라도 충칭에서는 어느 기관이 운영을 맡고 어떤 자원으로 기업 참여를 지속할지 해결해야 했습니다. 따라서 앞 장표의 교육과정 개발과 현장훈련 확대를 이해할 때는 그 활동을 가능하게 한 조직과 지원조건도 함께 살펴봐야 합니다. [1] [2]
 
 ### 후속 중국 정책을 읽는 관점
 
-이 사례를 기억하고 현대학도제와 직업교육그룹을 보면 학교와 기업의 공동 교육을 조직할 때 왜 지도자·시설·역할 분담이 중요한지 이해할 수 있습니다. 이후 정책이 충칭 사업에서 직접 유래했다고 단정하는 것은 아니지만, 기업이 학교의 교육에 지속적으로 참여하도록 운영조건을 마련해야 한다는 과제가 공통적으로 드러납니다. 이제 현대 정책에서는 그 관계를 어떤 방식으로 제도화했는지 비교하겠습니다. [3] [4]
+이 사례를 기억하고 현대학도제와 직업교육그룹을 보면 학교와 기업이 함께 교육할 때 왜 지도자·시설·역할 분담이 중요한지 이해할 수 있습니다. 기업이 필요한 능력을 제시하는 것과 학생을 실제로 지도하는 것, 학교가 수업을 조직하는 것은 서로 연결되면서도 각각 담당자와 운영자원을 필요로 합니다. 뒤에서 다룰 정책은 학교와 기업의 협력을 제도적으로 조직하려는 또 다른 시기의 대응입니다. 충칭 사업에서 관찰한 운영과제를 비교의 관점으로 삼아, 현대 정책이 기업 참여와 학습기회를 어떤 방식으로 마련했는지 살펴보겠습니다. [3] [4]
 
 ### 핵심 발표 흐름
 
-산업계 조정위원회(ICC)는 산업 요구를 교육과정과 평가에 반영하는 조직입니다. 호주식 산업계 주도 조직을 참고했으나 충칭에서는 별도 운영자원이 부족하여 1단계에 시범학교 내부에 배치했습니다. 학교의 주도와 산업계의 독립적 참여가 충돌하자 2단계에 시 산업부처로 이전했습니다. 오른쪽 원문은 이 이전 결정을 기록하고 있습니다. 독립성은 일부 확보했지만 인력·재원과 산업별 참여 편차는 남았습니다.
+충칭 사업의 산업계 조정위원회는 ICC, Industry Coordinating Committee입니다. 기업이 실제로 필요한 직무능력을 제시하고 이를 학교의 교육과정과 평가에 반영하는 기구입니다. 앞 장표의 23개 교육과정과 485개 역량은 학교와 산업계가 이런 방식으로 협의한 산출물입니다. 호주의 산업계 주도 조직을 참고했지만, 충칭에서는 별도 운영재원과 인력이 부족해 1단계에 시범학교 내부에 위원회를 두었습니다. 학교가 가진 인력과 시설을 활용할 수 있었지만 산업계가 학교와 독립적으로 의견을 내고 운영을 주도하기는 어려웠습니다. 그래서 사업 2단계에서는 위원회를 충칭시 산업부처로 이전했습니다. 오른쪽 원문은 ICC를 Municipal Industry Bureaus에 두기로 한 이 결정을 기록합니다. 산업계의 의견을 교육기관과 거리를 두고 반영하려는 조치였으나, 운영비와 인력의 부담이 다른 기관으로 옮겨가는 측면도 있었고 산업별 기업 참여의 차이도 남았습니다. 여기서 현지화란 조직의 명칭을 도입하는 데 그치지 않고 충칭의 학교·기업·정부가 실제로 역할을 맡을 수 있도록 배치와 운영방식을 조정한 과정을 뜻합니다. 사업의 교육과정 개발과 참여 확대가 이어지려면 운영주체, 재원, 지속적인 기업 참여가 함께 마련돼야 한다는 점을 볼 수 있습니다. 이 관점으로 다음 장표의 현대 직업교육 개혁을 살펴보겠습니다.
 
 ### 항목별 보충 해설
 
 ### ICC가 필요한 이유와 현지화의 의미
 
-Industry Coordination Committee(산업계 조정위원회)는 기업의 기술 요구를 학교의 교육과정·평가에 전달하는 역할을 맡았습니다. 호주에서 참고한 산업계 기구의 운영 조건과 중국 시범학교의 운영 여건이 달랐습니다. 초기 학교 내부 배치는 산업계 주도에 제약을 주었고 시 산업부처로의 이전은 학교와의 독립성을 일부 높였지만 별도 운영자원 부족을 해소하지는 못했습니다. 국제 정책의 형식 도입과 지속 가능한 운영조건 확보는 다른 과제입니다. [1] [2]
+Industry Coordinating Committee(산업계 조정위원회)는 기업의 기술 요구를 학교의 교육과정·평가에 전달하는 역할을 맡았습니다. 호주에서 참고한 산업계 기구의 운영 조건과 중국 시범학교의 운영 여건이 달랐습니다. 초기 학교 내부 배치는 산업계 주도에 제약을 주었고 시 산업부처로의 이전은 학교와의 독립성을 일부 높였지만 별도 운영자원 부족을 해소하지는 못했습니다. 국제 정책의 형식 도입과 지속 가능한 운영조건 확보는 다른 과제입니다. [1] [2]
 
 ### ICC의 목적과 호주 제도의 배경
 
-ICC(Industry Coordination Committee, 산업계 조정위원회)는 산업에서 필요한 능력을 교육기관에 전달하고 교육내용과 평가의 조정에 산업계가 참여하도록 마련한 조직입니다. 종결보고서는 호주의 대응 조직이 정부의 정책 및 자원 지원을 받으면서 훈련 제공기관과 구분되는 독립적인 산업계 조직으로 발전했다고 설명합니다. [1]
+ICC(Industry Coordinating Committee, 산업계 조정위원회)는 산업에서 필요한 능력을 교육기관에 전달하고 교육내용과 평가의 조정에 산업계가 참여하도록 마련한 조직입니다. 종결보고서는 호주의 대응 조직이 정부의 정책 및 자원 지원을 받으면서 훈련 제공기관과 구분되는 독립적인 산업계 조직으로 발전했다고 설명합니다. [1]
 
 ### 1단계: 시범학교 내 설치
 
@@ -1658,7 +1696,7 @@ Ministry of Education of the People’s Republic of China. (2026, July 16). 《�
 
 Misko, J., Liu, Y., Jiang, D., Wu, Q., & Wang, Z. (2005). Linking vocational education and training with industry in Australia and China. National Centre for Vocational Education Research. https://files.eric.ed.gov/fulltext/ED494057.pdf
 
-Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. https://www.ncver.edu.au/research-and-statistics/publications/all-publications/linkages-between-secondary-and-post-secondary-vocational-education-and-training-in-china-and-australia
+Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. https://www.ncver.edu.au/sites/default/files/ncver-documents/linkages-between-secondary-post-secondary-886.pdf
 
 National Association of Vocational Education of China. (2021). Building a path for the right to development through vocational education (A/HRC/48/NGO/29). United Nations. https://digitallibrary.un.org/record/3937489/files/A_HRC_48_NGO_29-EN.pdf
 
