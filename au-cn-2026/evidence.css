@@ -17,3 +17,5 @@
 .reference-card:not([data-return-to]) .back-to-explanation{display:none}
 
 .spoken-narrative{border-left:3px solid #39745f;padding:13px 17px;margin:0 0 22px;background:#eef2ec;line-height:1.85}.spoken-narrative h4{margin:0 0 9px;color:#173d36;font-size:16px}.spoken-narrative p{font-size:16px;line-height:1.85;margin:0!important}.detail-heading{font-size:13px;font-weight:700;color:#526e61;border-bottom:1px solid #dbe2d8;padding:0 0 9px;margin-bottom:17px}.annotated-speech .spoken-narrative p{white-space:normal}
+
+.study-context{border:1px solid #d3dfd5;border-radius:5px;margin:16px 0 12px;background:white}.study-context>summary{cursor:pointer;padding:11px 13px;font-size:14px;font-weight:700;color:#173d36;background:#eef2ec}.study-context-body{padding:16px 13px}.study-context[open]>summary{border-bottom:1px solid #d3dfd5}
