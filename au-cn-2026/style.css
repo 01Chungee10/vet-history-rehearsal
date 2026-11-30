@@ -19,3 +19,5 @@ button,input,select{font:inherit}button,a,select{touch-action:manipulation}butto
 .speech p{font-size:1rem;line-height:1.8;margin:0 0 1.05em;word-break:keep-all;overflow-wrap:anywhere}.speech p:last-child{margin-bottom:0}
 
 .study-compact{border-top:1px solid #dce3da;margin:16px 0;padding:12px 0;color:inherit}.study-compact summary{font-weight:600;cursor:pointer}.study-compact p{line-height:1.7;font-size:.94rem}
+
+.slide-video,.video-link-card{margin:12px 0;padding:11px 14px;border:1px solid #b6c9c1;background:#e7efeb;border-radius:5px;overflow-wrap:anywhere;font-size:14px}.slide-video[hidden]{display:none}.slide-video a,.video-link-card>a{font-weight:700;color:#173d36}.video-link-card p{font-size:13px!important;margin:7px 0 0!important;color:#58685e}.apa-url{overflow-wrap:anywhere;word-break:break-word;font-weight:400!important;font-size:inherit!important}.source .reference,.sref{overflow-wrap:anywhere}

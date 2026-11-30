@@ -1,8 +1,36 @@
 # 호주·중국 직업교육훈련의 역사
 
-발표 17장 · 참고문헌 부록 2장 · 시간 제한 없는 상세 발표 대본 및 보충 해설
+최신 제출본 20장 · 발표 17장 · 참고문헌 2장 · 감사 1장
 
-## 01. 직업교육 관련 학술단체의 역사
+## 01. 외국 직업교육훈련의 역사
+
+### 상세 발표 스크립트
+
+### 발표의 문제의식
+
+오늘 발표할 주제는 외국 직업교육훈련의 역사입니다. 호주와 중국을 비교하되 현재의 교육제도를 단순히 나열하기보다는, 그러한 제도가 왜 생겨났고 어떤 역사적 경험을 거쳐 변화했는지를 살펴보겠습니다. 19세기의 증기선과 도시 건설, 20세기의 전쟁과 산업화, 21세기의 전기차와 자율설비는 각각 새로운 직업능력을 요구했습니다. 필요한 기술이 달라지면 기존에 일을 하던 사람도 다시 배워야 하고, 새로 일을 시작하는 사람에게 가르칠 내용도 바뀝니다.
+
+### 산업인력 양성과 개인의 교육기회
+
+이 발표에서 산업인력 양성과 개인의 교육기회를 함께 보는 이유는 두 목적이 관련되어 있으면서도 언제나 일치하지는 않기 때문입니다. 예컨대 산업에서 기술자가 필요하다고 해도 근로자가 교육받을 시간과 비용을 마련하지 못하면 실제 교육이 이루어지기 어렵습니다. 반대로 학교가 교육기회를 확대하더라도 기업이 필요한 설비와 작업을 경험하지 못하면 현장에 필요한 능력을 기르기 어려울 수 있습니다. 이 두 과제를 국가와 기업, 교육기관이 역사적으로 어떻게 조정해 왔는지에 주목하겠습니다.
+
+### 핵심 발표 흐름
+
+19세기 식민지 호주의 기술교육과 청말 중국의 조선기술 교육부터 오늘날 자동화·로봇 관련 교육까지 살펴보겠습니다. 산업이 필요로 하는 사람을 양성하는 일과 개인에게 학습할 기회를 제공하는 일이 어떻게 변화했는지 비교하는 것이 이번 발표의 중심입니다.
+
+### 항목별 보충 해설
+
+### 발표 제목과 역사적 비교의 의미
+
+이번 발표는 외국 직업교육훈련의 역사를 호주와 중국의 사례를 통해 살펴보는 것입니다. 산업기술의 변화는 새로운 직무와 능력을 요구하고, 교육훈련기관은 그것을 실제로 가르치는 방식을 마련합니다. 19세기 증기선 기술교육, 전후 재건훈련, 산업화기 기업훈련, 오늘날 전기차와 자동화 설비 관련 교육을 연결하여 그 역사적 과정을 살펴보겠습니다.
+
+### 산업인력 양성과 개인의 교육기회
+
+산업인력 양성은 생산·서비스에 필요한 인력을 확보하고 능력을 형성하는 사회적 과제입니다. 개인의 교육기회는 청소년의 직업 진입뿐 아니라 기존 근로자의 계속학습과 직업전환에 필요한 조건을 포함합니다. 두 목적은 상호 관련되어 있지만 항상 일치하지는 않습니다. 산업이 필요로 하는 기술교육과 개인이 실제로 참여할 수 있는 교육의 시간·비용·시설을 함께 고려하는 것이 발표의 관점입니다.
+
+---
+
+## 02. 직업교육 관련 학술단체의 역사
 
 ### 상세 발표 스크립트
 
@@ -25,6 +53,8 @@
 ### 핵심 발표 흐름
 
 지난주에는 직업교육학의 연구대상이 학교에서 성인·기업교육으로 확대되고, 교육내용은 상업·공업·농업 등 계열별로 분화되는 과정을 살펴보았습니다. 미국은 실천협회에서 연구학회와 학술지로, 독일은 대학 교수직에서 교육학회 내 연구조직으로, 한국은 계열별 학회에서 통합학회와 인접 분과로 발전했습니다. 오늘은 그 연구대상인 직업교육훈련 자체의 역사로 이동합니다.
+
+출처: 전주 수업 회고: 박주원(2026) 발표 모형 재구성
 
 ### 항목별 보충 해설
 
@@ -52,42 +82,6 @@
 
 가로는 연구대상의 확대, 세로는 교육내용의 계열별 분화입니다. 국가별 학술단체의 성립 경로를 비교한 전주 발표와 달리 이번 발표는 실제 교육훈련기관·교육과정·학습기회의 역사를 다룹니다.
 
-#### 주석
-
-
-
----
-
-## 02. 외국 직업교육훈련의 역사
-
-### 상세 발표 스크립트
-
-### 발표의 문제의식
-
-오늘 발표할 주제는 외국 직업교육훈련의 역사입니다. 호주와 중국을 비교하되 현재의 교육제도를 단순히 나열하기보다는, 그러한 제도가 왜 생겨났고 어떤 역사적 경험을 거쳐 변화했는지를 살펴보겠습니다. 19세기의 증기선과 도시 건설, 20세기의 전쟁과 산업화, 21세기의 전기차와 자율설비는 각각 새로운 직업능력을 요구했습니다. 필요한 기술이 달라지면 기존에 일을 하던 사람도 다시 배워야 하고, 새로 일을 시작하는 사람에게 가르칠 내용도 바뀝니다.
-
-### 산업인력 양성과 개인의 교육기회
-
-이 발표에서 산업인력 양성과 개인의 교육기회를 함께 보는 이유는 두 목적이 관련되어 있으면서도 언제나 일치하지는 않기 때문입니다. 예컨대 산업에서 기술자가 필요하다고 해도 근로자가 교육받을 시간과 비용을 마련하지 못하면 실제 교육이 이루어지기 어렵습니다. 반대로 학교가 교육기회를 확대하더라도 기업이 필요한 설비와 작업을 경험하지 못하면 현장에 필요한 능력을 기르기 어려울 수 있습니다. 이 두 과제를 국가와 기업, 교육기관이 역사적으로 어떻게 조정해 왔는지에 주목하겠습니다.
-
-### 핵심 발표 흐름
-
-19세기 식민지 호주의 기술교육과 청말 중국의 조선기술 교육부터 오늘날 자동화·로봇 관련 교육까지 살펴보겠습니다. 산업이 필요로 하는 사람을 양성하는 일과 개인에게 학습할 기회를 제공하는 일이 어떻게 변화했는지 비교하는 것이 이번 발표의 중심입니다.
-
-### 항목별 보충 해설
-
-### 발표 제목과 역사적 비교의 의미
-
-이번 발표는 외국 직업교육훈련의 역사를 호주와 중국의 사례를 통해 살펴보는 것입니다. 산업기술의 변화는 새로운 직무와 능력을 요구하고, 교육훈련기관은 그것을 실제로 가르치는 방식을 마련합니다. 19세기 증기선 기술교육, 전후 재건훈련, 산업화기 기업훈련, 오늘날 전기차와 자동화 설비 관련 교육을 연결하여 그 역사적 과정을 살펴보겠습니다.
-
-### 산업인력 양성과 개인의 교육기회
-
-산업인력 양성은 생산·서비스에 필요한 인력을 확보하고 능력을 형성하는 사회적 과제입니다. 개인의 교육기회는 청소년의 직업 진입뿐 아니라 기존 근로자의 계속학습과 직업전환에 필요한 조건을 포함합니다. 두 목적은 상호 관련되어 있지만 항상 일치하지는 않습니다. 산업이 필요로 하는 기술교육과 개인이 실제로 참여할 수 있는 교육의 시간·비용·시설을 함께 고려하는 것이 발표의 관점입니다.
-
-#### 주석
-
-
-
 ---
 
 ## 03. 비교 관점과 호주·중국 선정근거
@@ -113,6 +107,8 @@
 ### 핵심 발표 흐름
 
 직업교육훈련의 역사에는 세 질문을 적용하겠습니다. 누가 교육을 제공했는가, 누가 학습할 기회를 얻었는가, 산업에 필요한 능력을 어떻게 가르쳤는가입니다. 호주와 중국은 지난주 미국·독일·일본과 중복되지 않으며, 각각 식민지 기술교육과 청말 양무운동이라는 상이한 기원에서 발전했습니다. 또한 2002년에는 중등·고등 직업교육의 학습경로를, 2005년에는 산업계의 훈련 참여를 공동으로 연구했습니다. 2002~2007년 충칭 협력사업은 실제 교육과정·교원·실습시설을 개선하고 확산한 개발협력 사례입니다. 이를 통해 양국의 역사와 실제 제도 운영을 함께 비교하겠습니다.
+
+출처: (UNESCO, 2015; Vocational Education Law of the PRC, 2022; Misko et al., 2002, 2005; Tippett & Simmons, 2007; Goozee, 2001; Li, 2020)
 
 ### 항목별 보충 해설
 
@@ -168,7 +164,7 @@ VET는 Vocational Education and Training의 약어입니다. UNESCO는 기술·�
 
 [9] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · 인쇄 p. 57 · PDF p. 71 · https://doi.org/10.22617/TCS220019-2
 
-[10] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
+[10] Fuzhou Municipal People’s Government. (2018, September 28). Chuanzheng chuangban de lishi beijing he fazhan guocheng [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
 
 ---
 
@@ -199,6 +195,8 @@ VET는 Vocational Education and Training의 약어입니다. UNESCO는 기술·�
 ### 핵심 발표 흐름
 
 다섯 시기는 동일한 발전단계가 아니라 사건을 동시대에 비교하기 위한 구분입니다. 19세기 호주는 식민지 정착 확대, 중국은 대외 군사 위기 속 기술인력을 필요로 했습니다. 전시·전후에는 호주의 전쟁동원과 재건, 중국의 신국가 수립과 계획경제가 훈련을 조직했습니다. 1978년 이후 중국의 개혁개방과 호주의 산업구조 변화는 교육훈련체제를 재편했습니다. 2000년대에는 양국의 학습경로와 산업계 연계에 관한 연구·협력사업이 전개되었고 최근에는 산업 전환, 교육 접근 및 질 개선을 함께 다룹니다. 한국 열은 동시대의 제도적 대응을 보여주는 참조입니다.
+
+출처: (Goozee, 2001; Ford & Roberts, 2013; Li, 2020; Bowman & McKenna, 2016; Miao, 2024; Misko et al., 2002, 2005; Tippett & Simmons, 2007; 국회예산정책처, 2025; 직업훈련기본법, 1976)
 
 ### 항목별 보충 해설
 
@@ -236,7 +234,7 @@ VET는 Vocational Education and Training의 약어입니다. UNESCO는 기술·�
 
 [2] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 18 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[3] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
+[3] Fuzhou Municipal People’s Government. (2018, September 28). Chuanzheng chuangban de lishi beijing he fazhan guocheng [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
 
 [4] Yang, Y., & Chia, Y.-T. (2024). Understanding educational policy transfer: An analysis of the Japanese influence on China’s vocational education. Compare: A Journal of Comparative and International Education, 54(8), 1271–1289. · pp. 1271–1289 · 중국의 일본 직업교육제도 수용 동기 및 1902·1904·1913년 학제 · https://doi.org/10.1080/03057925.2023.2204990
 
@@ -244,7 +242,7 @@ VET는 Vocational Education and Training의 약어입니다. UNESCO는 기술·�
 
 [6] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 26 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[7] Technical and Further Education Commission Act 1975 (Cth) No. 42, ss. 3, 6–7 (Austl.). · 제7조 제2항 (b) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
+[7] Technical and Further Education Commission Act 1975 (Cth) No. 42 (Austl.). · 제7조 제2항 (b) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
 
 [8] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · 인쇄 p. 57 · PDF p. 71 · https://doi.org/10.22617/TCS220019-2
 
@@ -256,11 +254,11 @@ VET는 Vocational Education and Training의 약어입니다. UNESCO는 기술·�
 
 [12] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 55 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[13] Bowman, K., & McKenna, S. (2016). The development of Australia's national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · p. 15 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
+[13] Bowman, K., & McKenna, S. (2016). The development of Australia’s national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · p. 15 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
 
 [14] Ministerial Council on Education, Employment, Training and Youth Affairs. (1995, August). Australian Qualifications Framework implementation handbook (1st ed.). · 표지·저작권면(1995년 8월); 공식 이전판 목록 · https://www.aqf.edu.au/download/445/aqf-implementation-handbook-first-edition-1995/39/aqf-implementation-handbook-first-edition-1995/pdf
 
-[15] World Bank. (1987). Technical/vocational education for China's development (Report No. 6789-CHA). · Appendix 2, p. 1 · PDF p. 94 · https://documents1.worldbank.org/curated/en/521811468243259338/pdf/multi-page.pdf
+[15] World Bank. (1987). Technical/vocational education for China’s development (Report No. 6789-CHA). · Appendix 2, p. 1 · PDF p. 94 · https://documents1.worldbank.org/curated/en/521811468243259338/pdf/multi-page.pdf
 
 [16] Vocational Education Law of the People’s Republic of China, Presidential Order No. 69 (1996). · 제14조 · 공식 영문판 · https://en.moe.gov.cn/documents/laws_policies/201506/t20150626_191390.html
 
@@ -276,9 +274,9 @@ VET는 Vocational Education and Training의 약어입니다. UNESCO는 기술·�
 
 [22] Department of Employment and Workplace Relations. (n.d.-a). Free TAFE. Retrieved November 27, 2026, from · Ongoing Free TAFE · https://www.dewr.gov.au/skills-reform/free-tafe
 
-[23] Ministry of Education of the People’s Republic of China. (2014, August 25). 教育部关于开展现代学徒制试点工作的意见 [Opinions on piloting modern apprenticeship] (教职成〔2014〕9号). · 2014년 시범 지침, 기본 원칙 · https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
+[23] Ministry of Education of the People’s Republic of China. (2014, August 25). Jiaoyubu guanyu kaizhan xiandai xuetuzhi shidian gongzuo de yijian [Opinions on piloting modern apprenticeship] (Jiaozhicheng [2014] No. 9). · 2014년 시범 지침, 기본 원칙 · https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
 
-[24] State Council of the People’s Republic of China. (2019, January 24). 国家职业教育改革实施方案 [National vocational education reform implementation plan] (国发〔2019〕4号). · 2019년 실시방안, 구체적 지표 · https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/201904/t20190404_376701.html
+[24] State Council of the People’s Republic of China. (2019, January 24). Guojia zhiye jiaoyu gaige shishi fang’an [National vocational education reform implementation plan] (Guofa [2019] No. 4). · 2019년 실시방안, 구체적 지표 · https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/201904/t20190404_376701.html
 
 [25] Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). · 제3조 · https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
 
@@ -294,7 +292,7 @@ VET는 Vocational Education and Training의 약어입니다. UNESCO는 기술·�
 
 [31] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · p. 57 (PDF p. 71): 소련식 공장부설학교, 1998년 산업부처 소속 교육기관 이관 및 학교 기반 훈련체제 · https://doi.org/10.22617/TCS220019-2
 
-[32] Bowman, K., & McKenna, S. (2016). The development of Australia's national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · pp. 14–18, Table 1, pp. 22–23, 31: 연방·주 합의, ANTA, 산업 주도 교육훈련 기준과 훈련시장 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
+[32] Bowman, K., & McKenna, S. (2016). The development of Australia’s national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · pp. 14–18, Table 1, pp. 22–23, 31: 연방·주 합의, ANTA, 산업 주도 교육훈련 기준과 훈련시장 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
 
 [33] Ford, L., & Roberts, D. A. (2013). Expansion, 1820–50. In A. Bashford & S. Macintyre (Eds.), The Cambridge history of Australia (Vol. 1, pp. 121–148). Cambridge University Press. · 공개 장 요약, Early expansion, 1822–27 · https://doi.org/10.1017/CHO9781107445758.008
 
@@ -327,6 +325,8 @@ TAFE에서는 직업을 처음 준비하는 학생, 기업에 고용된 견습�
 ### 핵심 발표 흐름
 
 호주에서 VET는 직업교육훈련 부문 전체입니다. RTO는 국가 인정 교육훈련을 제공할 수 있도록 등록된 기관이며 TAFE는 주·준주 정부 소유의 대표적인 공공 제공기관입니다. 민간과 기업 등도 RTO가 될 수 있습니다. 중국의 직업교육법은 직업학교교육과 직업훈련을 포괄합니다. 중등에는 중등전문학교·직업고급중학교·기공학교, 고등에는 전문대와 학부 이상의 직업교육이 있습니다. 학교와 기업 등도 취업 전·재직·재취업 훈련을 제공할 수 있습니다.
+
+출처: (Australian Skills Quality Authority, n.d.; Goozee, 2001; Misko et al., 2002; TAFE NSW, n.d.-c; Vocational Education Law of the PRC, 2022, arts. 2, 14–16)
 
 ### 항목별 보충 해설
 
@@ -364,7 +364,7 @@ VET(Vocational Education and Training)는 교육훈련 부문, RTO(Registered Tr
 
 [2] Australian Skills Quality Authority. (n.d.). About providers. Retrieved November 27, 2026, from · VET providers; qualifications · https://www.asqa.gov.au/for-providers/about-providers
 
-[3] Australian Qualifications Framework. (n.d.-a). Frequently asked questions. · About the AQF: 1995년 도입·2011년 개편·2015년 전면 적용 · https://www.aqf.edu.au/frequently-asked-questions
+[3] Australian Qualifications Framework. (n.d.). Frequently asked questions. · About the AQF: 1995년 도입·2011년 개편·2015년 전면 적용 · https://www.aqf.edu.au/frequently-asked-questions
 
 [4] Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between secondary and post-secondary vocational education and training in China and Australia. National Centre for Vocational Education Research. · 인쇄 p. 11 · PDF p. 11, Curriculum-based linkages · https://www.ncver.edu.au/sites/default/files/ncver-documents/linkages-between-secondary-post-secondary-886.pdf#page=11
 
@@ -376,7 +376,7 @@ VET(Vocational Education and Training)는 교육훈련 부문, RTO(Registered Tr
 
 [8] Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). · 제53조 · https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
 
-[9] TAFE NSW. (n.d.-c). History of TAFE NSW. Retrieved November 27, 2026, from · 기관 공식 연혁, 1800s · https://www.tafensw.edu.au/about/history
+[9] TAFE NSW. (n.d.-c). History of TAFE NSW. · 기관 공식 연혁, 1800s · https://www.tafensw.edu.au/about/history
 
 [10] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · pp. 11–12, 24–28 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
@@ -416,6 +416,8 @@ VET(Vocational Education and Training)는 교육훈련 부문, RTO(Registered Tr
 
 1820~1830년대 호주에는 아직 연방국가가 성립하지 않았습니다. 영국 식민지의 정착·토지이용 확대와 도시 건설, 도로·교량 정비로 측량과 건축기술이 필요했고 기능인력도 부족했습니다. 호바트와 시드니의 기계공교육기관은 기존 기능공에게 수학과 과학, 교양을 제공하려 했습니다. 반면 중국은 두 차례 아편전쟁 이후 서구의 해군력에 대응할 근대 선박과 기술자가 필요했습니다. 1866년 푸저우 조선기관과 선정학당을 창립하여 조선·항해 교육을 생산기관과 연결했습니다. 양국 모두 교육의 목표와 실제 참여 사이에는 차이가 있었습니다.
 
+출처: (Baker, 1967; Ford & Roberts, 2013; Goozee, 2001; Freyne, 2010; Giquel, 1874; Li, 2020; Petrow, 2006; University of Tasmania Library, n.d.; Trevor, 1869; Panorama of the Foochow Arsenal, ca. 1867–1871)
+
 ### 항목별 보충 해설
 
 ### 호주의 1820~1830년대: 식민지 정착 확대와 기술 수요
@@ -450,31 +452,31 @@ VET(Vocational Education and Training)는 교육훈련 부문, RTO(Registered Tr
 
 [3] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 11 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[4] University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen's Land Mechanics' Institution (1843) [Repository record]. · 소장자료 해설 Abstract (1843년 도서목록 서지와 구별) · https://eprints.utas.edu.au/23823/
+[4] University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen’s Land Mechanics’ Institution (1843) [Repository record]. · 소장자료 해설 Abstract (1843년 도서목록 서지와 구별) · https://eprints.utas.edu.au/23823/
 
 [5] Ford, L., & Roberts, D. A. (2013). Expansion, 1820–50. In A. Bashford & S. Macintyre (Eds.), The Cambridge history of Australia (Vol. 1, pp. 121–148). Cambridge University Press. · 공개 장 요약, Early expansion, 1822–27 · https://doi.org/10.1017/CHO9781107445758.008
 
 [6] Baker, D. W. A. (1967). Mitchell, Sir Thomas Livingstone (1792–1855). In Australian dictionary of biography (Vol. 2). Melbourne University Press. · 본문, 1827~1830년 · https://adb.anu.edu.au/biography/mitchell-sir-thomas-livingstone-2463/text3297
 
-[7] Freyne, C. (2010). The school of arts movement. Dictionary of Sydney. · A makeshift mechanics’ institute at sea; Top-down or bottom-up? · https://dictionaryofsydney.org/entry/the_school_of_arts_movement
+[7] Freyne, C. (2010). The school of arts movement. In Dictionary of Sydney. · A makeshift mechanics’ institute at sea; Top-down or bottom-up? · https://dictionaryofsydney.org/entry/the_school_of_arts_movement
 
 [8] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · pp. 23–24 (조선 과정 배치·1875년 제작 및 한계), pp. 25–29 (유학 및 귀국 후 경력), pp. 29–30 (종합 평가) · https://doi.org/10.3724/SP.J.1461.2020.02001
 
-[9] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
+[9] Fuzhou Municipal People’s Government. (2018, September 28). Chuanzheng chuangban de lishi beijing he fazhan guocheng [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
 
-[10] Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. https://doi.org/10.1007/s12186-025-09368-3 · pp. 1, 15, 17 · https://doi.org/10.1007/s12186-025-09368-3
+[10] Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. · pp. 1, 15, 17 · https://doi.org/10.1007/s12186-025-09368-3
 
 [11] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · p. 1 · https://doi.org/10.3724/SP.J.1461.2020.02001
 
-[12] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. · 求是堂艺局开创 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
+[12] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). Chuanzheng chuangban lishi huigu zhi jiu: Chuanzheng xuetang wei kaishan zhi zu [Historical review of the founding of the ship administration, part 9: The pioneering naval school]. · 求是堂艺局开创 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
 
 [13] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 22 · PDF p. 25 · https://archive.org/details/foochowarsenala00giqugoog/page/n24/mode/2up
 
-[14] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. · 别具特色的艺圃 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
+[14] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). Chuanzheng chuangban lishi huigu zhi jiu: Chuanzheng xuetang wei kaishan zhi zu [Historical review of the founding of the ship administration, part 9: The pioneering naval school]. · 别具特色的艺圃 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
 
-[15] Petrow, S. (2006). Mechanics' institutes. In The companion to Tasmanian history. Centre for Tasmanian Historical Studies, University of Tasmania. · 본문 Mechanics’ Institutes · https://www.utas.edu.au/library/companion_to_tasmanian_history/M/Mechanics%20Institutes.htm
+[15] Petrow, S. (2006). Mechanics’ institutes. In The companion to Tasmanian history. Centre for Tasmanian Historical Studies, University of Tasmania. · 본문 Mechanics’ Institutes · https://www.utas.edu.au/library/companion_to_tasmanian_history/M/Mechanics%20Institutes.htm
 
-[16] Dunn, M. (2011). Technical and Working Men's College. Dictionary of Sydney. · The college opens; The government takes over · https://dictionaryofsydney.org/index.php/entry/technical_and_working_mens_college
+[16] Dunn, M. (2011). Technical and Working Men’s College. In Dictionary of Sydney. · The college opens; The government takes over · https://dictionaryofsydney.org/index.php/entry/technical_and_working_mens_college
 
 [17] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 19 · PDF p. 22 · https://archive.org/details/foochowarsenala00giqugoog/page/n21/mode/2up
 
@@ -521,6 +523,8 @@ VET(Vocational Education and Training)는 교육훈련 부문, RTO(Registered Tr
 ### 핵심 발표 흐름
 
 선정학당은 1866년 창립하고 1867년 개학했습니다. 전학당은 프랑스어 조선학교, 후학당은 영어 항해·기관학교, 회사원은 공학제도, 예포는 생산작업과 이론수업을 결합한 견습교육입니다. Giquel의 보고서는 1873년 11월 18일 작성되었으며 1874년 간행본에 실렸습니다. 조선학교 입학생 105명 중 당시 남은 교육생은 39명입니다. 사망 6명, 교육과정을 따라가기 어렵다고 판단되어 퇴교한 60명이 기록되어 있습니다. 이 숫자는 선정학당 전체의 재학생 수나 졸업·취업자 수가 아닙니다. 같은 보고서 p. 19의 조선학교 상위 두 반 14명은 기관 조립 작업장 6명, 선체 목공 작업장 6명, 교사 보조 1명, 정밀시계 작업장 1명으로 배치되었습니다. 이와 별도로 영어 기관 과정 학생 14명의 선박 근무도 보고됩니다. 1871년 항해 이론과정 이수자 23명 중 20명은 실습선에 승선했습니다. 1875년 예신호의 선체·증기기관 설계와 제작에 교육생 출신 인력이 참여했으며, 1877년 이후 유럽 유학 및 귀국 후 생산부서 책임자와 교원으로 활동한 사례도 확인됩니다. 특정 교육생 집단의 기술업무와 후속 경력이며 전체 취업성과로 일반화하지 않습니다.
+
+출처: (Fuzhou Party History and Local Chronicles Research Office, 2020; Giquel, 1874, pp. 17–23, 29–32; Li, 2020, pp. 23–26, 29–30; Yang & Zheng, 2025, p. 17)
 
 ### 항목별 보충 해설
 
@@ -570,7 +574,7 @@ Giquel의 교육결과 보고서 첫 페이지(p. 17)에 1873년 11월 18일이�
 
 [4] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 32 · PDF p. 35 · https://archive.org/details/foochowarsenala00giqugoog/page/n34/mode/2up
 
-[5] Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
+[5] Fuzhou Municipal People’s Government. (2018, September 28). Chuanzheng chuangban de lishi beijing he fazhan guocheng [Historical background and development of the founding of the ship administration]. · 《船政志》 발췌 · 선정학당 부분 · https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
 
 [6] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · pp. 23–24, 29–30 · https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=29
 
@@ -578,9 +582,9 @@ Giquel의 교육결과 보고서 첫 페이지(p. 17)에 1873년 11월 18일이�
 
 [8] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · p. 19 · PDF p. 22 · https://archive.org/details/foochowarsenala00giqugoog/page/n21/mode/2up
 
-[9] Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. https://doi.org/10.1007/s12186-025-09368-3 · PDF p. 17 · https://doi.org/10.1007/s12186-025-09368-3
+[9] Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. · PDF p. 17 · https://doi.org/10.1007/s12186-025-09368-3
 
-[10] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. · 别具特色的艺圃 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
+[10] Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). Chuanzheng chuangban lishi huigu zhi jiu: Chuanzheng xuetang wei kaishan zhi zu [Historical review of the founding of the ship administration, part 9: The pioneering naval school]. · 别具特色的艺圃 · https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
 
 [11] Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. · p. 23 · PDF p. 23 · https://www.sciengine.com/doi/pdf/C9A43A8858324ACD89210D8AF816B9BF#page=23
 
@@ -621,6 +625,8 @@ Giquel의 교육결과 보고서 첫 페이지(p. 17)에 1873년 11월 18일이�
 ### 핵심 발표 흐름
 
 19세기 말 호주는 제조업과 기술교육 수요가 확대되면서 주별 기술교육을 체계화하려 했습니다. 1899년 핑크 위원회는 분절된 기술교육 행정과 중등교육 연계 문제를 조사했습니다. 중국은 1895년 청일전쟁 패배 이후 일본의 근대 학제를 참고해 1902·1904·1913년 학교제도를 정비했고 1917년 중화직업교육사가 설립됐습니다. 제2차 세계대전기 호주는 1941년 전시 기술훈련과 1944년 제대군인의 민간 직업 복귀를 위한 연방재건훈련을 마련했습니다. 중국은 중일전쟁과 내전을 거쳐 1949년 중화인민공화국 수립 후 계획경제와 소련식 공장부설 기술학교를 결합했습니다. 1958년 이후 반공반독은 학업과 생산노동을 병행하는 방식이었습니다. 두 나라 모두 국가와 기업의 교육훈련 역할이 확대되었으나 정치경제적 배경은 달랐습니다.
+
+출처: (Goozee, 2001, pp. 14–19; Yang & Chia, 2024; National Association of Vocational Education of China, 2021; Asian Development Bank, 2022, p. 57; Miao, 2024; Bootmaking class, 1909)
 
 ### 항목별 보충 해설
 
@@ -682,7 +688,7 @@ SOE(State-Owned Enterprise, 국유기업)는 국가가 소유한 기업을 뜻�
 
 [6] Yang, Y., & Chia, Y.-T. (2024). Understanding educational policy transfer: An analysis of the Japanese influence on China’s vocational education. Compare: A Journal of Comparative and International Education, 54(8), 1271–1289. · 공개 전문: Impulses for borrowing vocational education from Japan · https://doi.org/10.1080/03057925.2023.2204990
 
-[7] Dunn, M. (2011). Technical and Working Men's College. Dictionary of Sydney. · The college opens; The government takes over · https://dictionaryofsydney.org/index.php/entry/technical_and_working_mens_college
+[7] Dunn, M. (2011). Technical and Working Men’s College. In Dictionary of Sydney. · The college opens; The government takes over · https://dictionaryofsydney.org/index.php/entry/technical_and_working_mens_college
 
 [8] Bootmaking class in the pattern cutting and clicking room, Erskineville Bootmaking School [Photograph]. (1909). In A quarter century of technical education in New South Wales (p. 264). Government Printer. · 1909년 간행물 p. 264 · https://commons.wikimedia.org/wiki/File:Bootmaking_class_in_the_pattern_cutting_and_clicking_room,_Erskineville_Bootmaking_School_1909.png
 
@@ -706,7 +712,7 @@ SOE(State-Owned Enterprise, 국유기업)는 국가가 소유한 기업을 뜻�
 
 [18] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 26 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[19] Technical and Further Education Commission Act 1975 (Cth) No. 42, ss. 3, 6–7 (Austl.). · 제7조 제2항 (b) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
+[19] Technical and Further Education Commission Act 1975 (Cth) No. 42 (Austl.). · 제7조 제2항 (b) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
 
 [20] Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. · 인쇄 p. 63 · PDF p. 19, Table 1 · https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
 
@@ -739,6 +745,8 @@ SOE(State-Owned Enterprise, 국유기업)는 국가가 소유한 기업을 뜻�
 ### 핵심 발표 흐름
 
 캉간 보고서는 1973년 호주 연방정부가 기술·계속교육의 전국 현황을 조사하기 위해 구성한 위원회의 1974년 보고서입니다. 위원장 Myer Kangan의 이름을 따 부릅니다. 1972년 노동당 휘틀럼 정부는 교육기회의 평등을 강조했고 다른 교육부문보다 재정·시설과 학습지원이 부족했던 기술교육을 전국적으로 조사했습니다. 보고서는 기술학교의 역할을 산업인력 공급에 한정하지 않고 성인 계속교육과 접근성 확대로 넓혔습니다. 오른쪽 1975년 연방법 제7조 원문에서 제2항은 균형 발전과 비교 가능한 시설 이용기회를, 제3항은 개인 요구·국가 숙련수요·경제적 자원 이용을 명시합니다. 보고서의 방향이 위원회의 법적 기능으로 나타난 사례입니다.
+
+출처: (Goozee, 2001, pp. 24–28; Technical and Further Education Commission Act 1975 (Cth), s. 7(2)–(3))
 
 ### 항목별 보충 해설
 
@@ -784,9 +792,9 @@ SOE(State-Owned Enterprise, 국유기업)는 국가가 소유한 기업을 뜻�
 
 [4] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 27 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[5] Technical and Further Education Commission Act 1975 (Cth) No. 42, ss. 3, 6–7 (Austl.). · 제7조 제2항 (b) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
+[5] Technical and Further Education Commission Act 1975 (Cth) No. 42 (Austl.). · 제7조 제2항 (b) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
 
-[6] Technical and Further Education Commission Act 1975 (Cth) No. 42, ss. 3, 6–7 (Austl.). · 제7조 제3항 (a)–(c) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
+[6] Technical and Further Education Commission Act 1975 (Cth) No. 42 (Austl.). · 제7조 제3항 (a)–(c) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
 
 ---
 
@@ -817,6 +825,8 @@ SOE(State-Owned Enterprise, 국유기업)는 국가가 소유한 기업을 뜻�
 ### 핵심 발표 흐름
 
 호주에서는 휘틀럼 정부가 수업료를 폐지하고 승인된 TAFE 과정 학습자에게 소득 심사 기반 지원을 제공했으며 연방 재정지원도 확대했습니다. Goozee의 자료에서 등록 건수는 1973년 400,700건, 1975년 671,013건으로 늘었습니다. 반면 중국은 대약진운동 이후 1961년 학교 통폐합과 등록 축소를 경험했고 1966~1976년 문화대혁명기에는 반공반독 교육이 정치적으로 비판받았습니다. Miao의 표에서 1965~1978년 중등전문학교의 연평균 학교 수 증가율은 6.2%, 일반 고급중학교는 21.0%입니다. 이는 직업교육기관의 상대적 발전이 지체되었다는 의미이며 호주의 등록 건수와 직접 비교할 수 있는 지표는 아닙니다.
+
+출처: (Goozee, 2001, p. 28; Miao, 2024; OECD, 1998)
 
 ### 항목별 보충 해설
 
@@ -852,7 +862,7 @@ Goozee(2001, p. 28)에 따르면 TAFE 등록 건수는 1973년 400,700건, 1975�
 
 [7] Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. · pp. 48–50, 62–66 · https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
 
-[8] OECD. (1998). Pathways and participation in vocational and technical education and training. OECD Publishing. https://doi.org/10.1787/9789264162273-en · p. 35 · https://www.oecd.org/content/dam/oecd/en/publications/reports/1998/01/pathways-and-participation-in-vocational-and-technical-education-and-training_g1gh2359/9789264162273-en.pdf
+[8] OECD. (1998). Pathways and participation in vocational and technical education and training. OECD Publishing. · p. 35 · https://doi.org/10.1787/9789264162273-en
 
 ---
 
@@ -883,6 +893,8 @@ Goozee(2001, p. 28)에 따르면 TAFE 등록 건수는 1973년 400,700건, 1975�
 ### 핵심 발표 흐름
 
 호주는 기능직 도제교육 중심의 체제로 사무·소매 등 변화하는 직종을 충분히 포괄하기 어려웠습니다. 1985년 훈련생제도, 1992년 ANTA를 통한 연방·주 공동 조정, 1995년 AQF 및 이후 산업별 훈련패키지가 교육훈련의 기준과 제공기관의 관계를 정비했습니다. 중국은 1978년 개혁개방 이후 중·초급 기술자와 숙련인력이 부족하다고 진단했습니다. 1985년 교육개혁은 중등직업교육 확대와 기업 참여를 요구했고, 1996년 직업교육법은 교육권과 취업 전·견습·재직·전환훈련을 포괄했습니다. 1998년 산업부처·국유기업 소속 교육기관 이관은 학교와 기업 관계를 다시 조직할 과제를 만들었습니다. 이로써 호주는 전국적 조정과 산업별 기준, 중국은 시장경제 전환에 맞는 학교 중심 훈련 및 기업 협력을 추진하게 됩니다.
+
+출처: (Bowman & McKenna, 2016, pp. 15–16; Goozee, 2001, pp. 54–55, 97–98; MCEETYA, 1995; World Bank, 1987, Appendix 2; Miao, 2024; Vocational Education Law of the PRC, 1996; Asian Development Bank, 2022, p. 57)
 
 ### 항목별 보충 해설
 
@@ -952,25 +964,25 @@ AQF(Australian Qualifications Framework)는 1995년에 도입된 호주의 국�
 
 #### 주석
 
-[1] World Bank. (1987). Technical/vocational education for China's development (Report No. 6789-CHA). · Appendix 2, p. 1 · PDF p. 94 · https://documents1.worldbank.org/curated/en/521811468243259338/pdf/multi-page.pdf
+[1] World Bank. (1987). Technical/vocational education for China’s development (Report No. 6789-CHA). · Appendix 2, p. 1 · PDF p. 94 · https://documents1.worldbank.org/curated/en/521811468243259338/pdf/multi-page.pdf
 
 [2] Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. · pp. 48–50, 62–66 · https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
 
-[3] World Bank. (1987). Technical/vocational education for China's development (Report No. 6789-CHA). · p. 14, Appendix 2, p. 1 · https://documents1.worldbank.org/curated/en/521811468243259338/pdf/multi-page.pdf
+[3] World Bank. (1987). Technical/vocational education for China’s development (Report No. 6789-CHA). · p. 14, Appendix 2, p. 1 · https://documents1.worldbank.org/curated/en/521811468243259338/pdf/multi-page.pdf
 
 [4] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 55 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[5] Bowman, K., & McKenna, S. (2016). The development of Australia's national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · p. 15 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
+[5] Bowman, K., & McKenna, S. (2016). The development of Australia’s national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · p. 15 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
 
-[6] Bowman, K., & McKenna, S. (2016). The development of Australia's national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · p. 16, Table 1 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
+[6] Bowman, K., & McKenna, S. (2016). The development of Australia’s national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · p. 16, Table 1 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
 
 [7] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 97 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
 [8] Ministerial Council on Education, Employment, Training and Youth Affairs. (1995, August). Australian Qualifications Framework implementation handbook (1st ed.). · 표지·저작권면(1995년 8월); 공식 이전판 목록 · https://www.aqf.edu.au/download/445/aqf-implementation-handbook-first-edition-1995/39/aqf-implementation-handbook-first-edition-1995/pdf
 
-[9] Bowman, K., & McKenna, S. (2016). The development of Australia's national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · pp. 14–18, Table 1, pp. 22–23, 31: 연방·주 합의, ANTA, 산업 주도 교육훈련 기준과 훈련시장 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
+[9] Bowman, K., & McKenna, S. (2016). The development of Australia’s national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · pp. 14–18, Table 1, pp. 22–23, 31: 연방·주 합의, ANTA, 산업 주도 교육훈련 기준과 훈련시장 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
 
-[10] Australian Qualifications Framework. (n.d.-a). Frequently asked questions. · About the AQF: 1995년 도입·2011년 개편·2015년 전면 적용 · https://www.aqf.edu.au/frequently-asked-questions
+[10] Australian Qualifications Framework. (n.d.). Frequently asked questions. · About the AQF: 1995년 도입·2011년 개편·2015년 전면 적용 · https://www.aqf.edu.au/frequently-asked-questions
 
 [11] Misko, J., Liu, Y., Jiang, D., Wu, Q., & Wang, Z. (2005). Linking vocational education and training with industry in Australia and China. National Centre for Vocational Education Research. · pp. 5–10, 31–37, 51–55 · https://files.eric.ed.gov/fulltext/ED494057.pdf
 
@@ -1238,9 +1250,9 @@ ICC(Industry Coordinating Committee, 산업계 조정위원회)는 산업에서 
 
 [2] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · pp. 6, 12, 평가 방법 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=7
 
-[3] Ministry of Education of the People’s Republic of China. (2014, August 25). 教育部关于开展现代学徒制试点工作的意见 [Opinions on piloting modern apprenticeship] (教职成〔2014〕9号). · 2014년 시범 지침, 기본 원칙 · https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
+[3] Ministry of Education of the People’s Republic of China. (2014, August 25). Jiaoyubu guanyu kaizhan xiandai xuetuzhi shidian gongzuo de yijian [Opinions on piloting modern apprenticeship] (Jiaozhicheng [2014] No. 9). · 2014년 시범 지침, 기본 원칙 · https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
 
-[4] Ministry of Education of the People’s Republic of China. (2015, June 30). 教育部关于深入推进职业教育集团化办学的意见 [Opinions on advancing grouped vocational education provision] (教职成〔2015〕4号). · 2015년 지침, 제13항 · https://www.moe.gov.cn/srcsite/A07/zcs_zhgg/201507/t20150714_193833.html
+[4] Ministry of Education of the People’s Republic of China. (2015, June 30). Jiaoyubu guanyu shenru tuijin zhiye jiaoyu jituanhua banxue de yijian [Opinions on further advancing grouped vocational education provision] (Jiaozhicheng [2015] No. 4). · 2015년 지침, 제13항 · https://www.moe.gov.cn/srcsite/A07/zcs_zhgg/201507/t20150714_193833.html
 
 ---
 
@@ -1275,6 +1287,8 @@ ICC(Industry Coordinating Committee, 산업계 조정위원회)는 산업에서 
 ### 핵심 발표 흐름
 
 최근 중국은 학교 기반 교육의 현장 적합성을 개선하기 위해 2014년 현대학도제의 학교·기업 공동 모집과 지도, 2015년 직업교육그룹의 실습시설·교육자원 공유를 추진했습니다. 2019년 개혁은 실습 중심 교육과 쌍사형 교원의 이론·실무 역량을 강조했습니다. 2022년 개정법은 일반교육과 동등한 중요성, 학교·기업의 공동 견습훈련, 진학·취업·직업발전의 평등한 기회를 규정합니다. 호주는 2024~2028년 국가숙련협약으로 연방·주·준주의 훈련 품질과 산업수요 및 접근성을 조정합니다. Free TAFE는 우선 산업의 수업료 부담을 완화하며 2023~2026년 50만 개 이상, 2027년부터 연간 10만 개 이상의 지원 자리 목표를 제시합니다. 이 숫자는 실제 수료자 수가 아니라 지원 계획입니다. 양국의 최근 정책은 서로 다른 제도에서 산업수요와 개인의 교육기회를 다루는 사례입니다.
+
+출처: (Ministry of Education of the PRC, 2014, 2015; State Council of the PRC, 2019; Vocational Education Law of the PRC, 2022, arts. 3, 30, 53; Department of Employment and Workplace Relations, n.d.-a, n.d.-b)
 
 ### 항목별 보충 해설
 
@@ -1336,11 +1350,11 @@ National Skills Agreement는 연방·주·준주 정부가 품질·산업수요�
 
 #### 주석
 
-[1] Ministry of Education of the People’s Republic of China. (2014, August 25). 教育部关于开展现代学徒制试点工作的意见 [Opinions on piloting modern apprenticeship] (教职成〔2014〕9号). · 2014년 시범 지침, 기본 원칙 · https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
+[1] Ministry of Education of the People’s Republic of China. (2014, August 25). Jiaoyubu guanyu kaizhan xiandai xuetuzhi shidian gongzuo de yijian [Opinions on piloting modern apprenticeship] (Jiaozhicheng [2014] No. 9). · 2014년 시범 지침, 기본 원칙 · https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
 
-[2] Ministry of Education of the People’s Republic of China. (2015, June 30). 教育部关于深入推进职业教育集团化办学的意见 [Opinions on advancing grouped vocational education provision] (教职成〔2015〕4号). · 2015년 지침, 제13항 · https://www.moe.gov.cn/srcsite/A07/zcs_zhgg/201507/t20150714_193833.html
+[2] Ministry of Education of the People’s Republic of China. (2015, June 30). Jiaoyubu guanyu shenru tuijin zhiye jiaoyu jituanhua banxue de yijian [Opinions on further advancing grouped vocational education provision] (Jiaozhicheng [2015] No. 4). · 2015년 지침, 제13항 · https://www.moe.gov.cn/srcsite/A07/zcs_zhgg/201507/t20150714_193833.html
 
-[3] State Council of the People’s Republic of China. (2019, January 24). 国家职业教育改革实施方案 [National vocational education reform implementation plan] (国发〔2019〕4号). · 2019년 실시방안, 구체적 지표 · https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/201904/t20190404_376701.html
+[3] State Council of the People’s Republic of China. (2019, January 24). Guojia zhiye jiaoyu gaige shishi fang’an [National vocational education reform implementation plan] (Guofa [2019] No. 4). · 2019년 실시방안, 구체적 지표 · https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/201904/t20190404_376701.html
 
 [4] Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). · 제3조 · https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
 
@@ -1480,39 +1494,47 @@ TAFE Queensland는 2025년 7월 14일부터 Eagle Farm의 Robotics and Advanced 
 
 청두의 기존 학교·기업 실습 및 공동 기준 제정은 2026년에 보고된 활동입니다. 반면 중국 교육부가 2026년 7월 추가한 27개 국가 전공은 2027년부터 학생 모집을 예정한 정책으로, 그 전공의 교육성과가 발생했다는 의미는 아닙니다. 비교의 핵심은 양국 모두 새로운 기술과 과업을 교육내용에 반영한다는 공통점이며, 구체적 과정 제공 주체와 산업계 참여 방식은 다르다는 점입니다. [16] [12] [13] [15]
 
+### 보충 영상
+
+신설 전공 및 기업협력 소개 영상이며 2026년 10월 산업기지 실습 자체의 영상은 아님.
+
+https://tv.cctv.com/2026/07/24/VIDEIZYX8ggkUBYPdmoMqSrp260724.shtml
+
 #### 주석
 
 [1] TAFE NSW. (n.d.-b). Certificate III in light vehicle mechanical technology (AUR30620). Retrieved November 27, 2026, from · 공식 과정 안내, Course units · https://www.tafensw.edu.au/course-areas/automotive/courses/certificate-iii-in-light-vehicle-mechanical-technology--AUR30620-01
 
-[2] TAFE NSW. (n.d.-a). Career guide 2027. Retrieved November 27, 2026, from · p. 21, AUR30620 · https://cd.tafensw.edu.au/api/-/media/Files/PDFs/Brochures-Flyers/TAFE-NSW-Career-Guide.pdf
+[2] TAFE NSW. (n.d.-a). Career guide 2027. · p. 21, AUR30620 · https://cd.tafensw.edu.au/api/-/media/Files/PDFs/Brochures-Flyers/TAFE-NSW-Career-Guide.pdf
 
 [3] TAFE NSW. (2026). Student guide 2027. · 2026년 발행, p. 9 · https://cd.tafensw.edu.au/api/-/media/Files/PDFs/Study/support-services/forms-faq/TAFE-NSW-Student-Guide.pdf?rev=e58ecabdf41c485b87b70ebbd7a5c23f
 
-[4] Chongqing Hailian Vocational Technical College. (2026b, June 5). 重庆海联职业技术学院2026年招生章程 [2026 admissions charter]. · 2026년 모집요강, 총칙 · https://zs.cqhvtc.edu.cn/2026/0605/c90a6175/page.htm
+[4] Chongqing Hailian Vocational Technical College. (2026b, June 5). Chongqing Hailian Zhiye Jishu Xueyuan 2026 nian zhaosheng zhangcheng [Chongqing Hailian Vocational Technical College 2026 admissions charter]. · 2026년 모집요강, 총칙 · https://zs.cqhvtc.edu.cn/2026/0605/c90a6175/page.htm
 
-[5] Chongqing Hailian Vocational Technical College. (2024, November 8). 新能源汽车技术专业 [New energy vehicle technology program]. · 핵심과목(核心课程) · https://www.cqhvtc.edu.cn/znclgcxy/2024/1108/c514a3266/page.htm
+[5] Chongqing Hailian Vocational Technical College. (2024, November 8). Xin nengyuan qiche jishu zhuanye [New energy vehicle technology program]. · 핵심과목(核心课程) · https://www.cqhvtc.edu.cn/znclgcxy/2024/1108/c514a3266/page.htm
 
-[6] Chongqing Hailian Vocational Technical College. (2025, April 22). 学校与理想汽车共续人才培养新篇章 [Joint personnel training with Li Auto]. · 2025년 4월 22일 행사 · https://www.cqhvtc.edu.cn/2025/0423/c544a4546/page.htm
+[6] Chongqing Hailian Vocational Technical College. (2025, April 22). Xuexiao yu Lixiang Qiche gong xu rencai peiyang xin pianzhang [The college and Li Auto continue a new chapter in talent development]. · 2025년 4월 22일 행사 · https://www.cqhvtc.edu.cn/2025/0423/c544a4546/page.htm
 
-[7] Ministry of Education of the People’s Republic of China. (2014, August 25). 教育部关于开展现代学徒制试点工作的意见 [Opinions on piloting modern apprenticeship] (教职成〔2014〕9号). · 2014년 시범 지침, 기본 원칙 · https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
+[7] Ministry of Education of the People’s Republic of China. (2014, August 25). Jiaoyubu guanyu kaizhan xiandai xuetuzhi shidian gongzuo de yijian [Opinions on piloting modern apprenticeship] (Jiaozhicheng [2014] No. 9). · 2014년 시범 지침, 기본 원칙 · https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
 
-[8] Chongqing Hailian Vocational Technical College. (2026a, May 22). 【职业教育活动周】技能点亮梦想，实践润泽成长 [Vocational education week: skills and practical learning]. · 2026년 5월 22일 보도, Open Day · https://www.cqhvtc.edu.cn/2026/0522/c544a6120/page.htm
+[8] Chongqing Hailian Vocational Technical College. (2026a, May 22). Zhiye jiaoyu huodong zhou: Jineng dianliang mengxiang, shijian runze chengzhang [Vocational education activity week: Skills illuminate dreams, and practice nurtures growth]. · 2026년 5월 22일 보도, Open Day · https://www.cqhvtc.edu.cn/2026/0522/c544a6120/page.htm
 
-[9] Australian Government. (2022, October 19). RII21222 Certificate II in Autonomous Workplace Operations [Release 1]. National Training Register. · 자격 설명·4개 필수 및 6개 선택 단위 · https://training.gov.au/training/details/RII21222
+[9] Australian Government. (2022, October 19). RII21222 Certificate II in Autonomous Workplace Operations (Release 1). National Training Register. · 자격 설명·4개 필수 및 6개 선택 단위 · https://training.gov.au/training/details/RII21222
 
 [10] South Metropolitan TAFE. (n.d.). 2025 VETDSS pathway opportunities [Course guide]. · 2025 VETDSS 안내서 PDF p. 63 · https://www.southmetrotafe.wa.edu.au/sites/default/files/2024-07/2025%20VETDSS%20bk_v10.pdf#page=63
 
 [11] Ministry of Education of the People’s Republic of China. (2025, February 12). MOE unveils 758 professional teaching standards for vocational education. · 2025년 공식 보도 제목 · https://en.moe.gov.cn/news/press_releases/202502/t20250219_1179697.html
 
-[12] Ministry of Education of the People’s Republic of China. (2026, July 16). 《职业教育专业目录》增补27个新专业 为经济社会高质量发展提供人才支撑 [Addition of 27 majors to the vocational education catalogue]. · 2026년 7월 16일 교육부 보도 · https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202607/t20260715_1443823.html
+[12] Ministry of Education of the People’s Republic of China. (2026, July 16). Zhiye jiaoyu zhuanye mulu zengbu 27 ge xin zhuanye, wei jingji shehui gao zhiliang fazhan tigong rencai zhicheng [The vocational education program catalogue adds 27 new majors to support high-quality economic and social development]. · 2026년 7월 16일 교육부 보도 · https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202607/t20260715_1443823.html
 
-[13] China Education Daily. (2026, July 17). 教育部增补27个职业教育新专业——从专业“上新”看职教“向新” [Addition of 27 new vocational education majors]. Ministry of Education of the People’s Republic of China. · 2026년 7월 17일 교육부 홈페이지 게재 기사 · https://www.moe.gov.cn/jyb_xwfb/s5147/202607/t20260717_1444087.html
+[13] China Education Daily. (2026, July 17). Jiaoyubu zengbu 27 ge zhiye jiaoyu xin zhuanye: Cong zhuanye “shangxin” kan zhijiao “xiangxin” [The Ministry of Education adds 27 new vocational education majors: How new majors reflect innovation in vocational education]. Ministry of Education of the People’s Republic of China. · 2026년 7월 17일 교육부 홈페이지 게재 기사 · https://www.moe.gov.cn/jyb_xwfb/s5147/202607/t20260717_1444087.html
 
-[14] Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. https://doi.org/10.1007/s12186-025-09368-3 · PDF p. 17 · https://doi.org/10.1007/s12186-025-09368-3
+[14] Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. · PDF p. 17 · https://doi.org/10.1007/s12186-025-09368-3
 
 [15] TAFE Queensland. (2025). Robotics and Advanced Manufacturing Centre opened. · 2025년 7월 14일 학생 훈련 시작 안내, 로봇·자동화 교육시설 및 과정 · https://tafeqld.edu.au/news-and-events/news/2025/robotics-and-advanced-manufacturing-centre-opened
 
-[16] Chengdu Vocational & Technical College. (2026, October 22). 成职方案闪耀世界职教大会！我校牵头制定具身智能机器人数据标准 [Development of embodied-intelligence robot data competency standards]. · 학생 산업기지 실습 및 기업 공동 직무능력기준 제정 · https://www.cdp.edu.cn/rgzn/info/1039/4711.htm
+[16] Chengdu Vocational & Technical College. (2026, October 22). Chengzhi fang’an shanyao shijie zhijiao dahui! Woxiao qiantou zhiding jushen zhineng jiqiren shuju biaozhun [Chengdu vocational college’s proposal shines at the World Vocational Education Conference! Our college leads the development of embodied-intelligence robot data standards]. · 학생 산업기지 실습 및 기업 공동 직무능력기준 제정 · https://www.cdp.edu.cn/rgzn/info/1039/4711.htm
+
+[17] China Central Television. (2026, July 24). Gaozhi zhuanke zhiyuan tianbao lüxu qidong [Higher vocational college application submissions begin] [Video]. CCTV.com. · 2026년 7월 24일 보도 · https://tv.cctv.com/2026/07/24/VIDEIZYX8ggkUBYPdmoMqSrp260724.shtml
 
 ---
 
@@ -1574,17 +1596,17 @@ TAFE Queensland는 2025년 7월 14일부터 Eagle Farm의 Robotics and Advanced 
 
 [1] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 11 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[2] Bowman, K., & McKenna, S. (2016). The development of Australia's national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · p. 15 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
+[2] Bowman, K., & McKenna, S. (2016). The development of Australia’s national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. · p. 15 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
 
 [3] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · 인쇄 p. 57 · PDF p. 71 · https://doi.org/10.22617/TCS220019-2
 
 [4] Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. · 인쇄 p. 57 · PDF p. 71 · https://doi.org/10.22617/TCS220019-2
 
-[5] Ministry of Education of the People’s Republic of China. (2015, June 30). 教育部关于深入推进职业教育集团化办学的意见 [Opinions on advancing grouped vocational education provision] (教职成〔2015〕4号). · 2015년 지침, 제13항 · https://www.moe.gov.cn/srcsite/A07/zcs_zhgg/201507/t20150714_193833.html
+[5] Ministry of Education of the People’s Republic of China. (2015, June 30). Jiaoyubu guanyu shenru tuijin zhiye jiaoyu jituanhua banxue de yijian [Opinions on further advancing grouped vocational education provision] (Jiaozhicheng [2015] No. 4). · 2015년 지침, 제13항 · https://www.moe.gov.cn/srcsite/A07/zcs_zhgg/201507/t20150714_193833.html
 
-[6] Petrow, S. (2006). Mechanics' institutes. In The companion to Tasmanian history. Centre for Tasmanian Historical Studies, University of Tasmania. · 본문 Mechanics’ Institutes · https://www.utas.edu.au/library/companion_to_tasmanian_history/M/Mechanics%20Institutes.htm
+[6] Petrow, S. (2006). Mechanics’ institutes. In The companion to Tasmanian history. Centre for Tasmanian Historical Studies, University of Tasmania. · 본문 Mechanics’ Institutes · https://www.utas.edu.au/library/companion_to_tasmanian_history/M/Mechanics%20Institutes.htm
 
-[7] Freyne, C. (2010). The school of arts movement. Dictionary of Sydney. · A makeshift mechanics’ institute at sea; Top-down or bottom-up? · https://dictionaryofsydney.org/entry/the_school_of_arts_movement
+[7] Freyne, C. (2010). The school of arts movement. In Dictionary of Sydney. · A makeshift mechanics’ institute at sea; Top-down or bottom-up? · https://dictionaryofsydney.org/entry/the_school_of_arts_movement
 
 [8] Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. · pp. 17, 20 · PDF pp. 20, 23 · https://archive.org/details/foochowarsenala00giqugoog/page/n22/mode/2up
 
@@ -1592,7 +1614,7 @@ TAFE Queensland는 2025년 7월 14일부터 Eagle Farm의 Robotics and Advanced 
 
 [10] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 26 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
-[11] Technical and Further Education Commission Act 1975 (Cth) No. 42, ss. 3, 6–7 (Austl.). · 제7조 제2항 (b) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
+[11] Technical and Further Education Commission Act 1975 (Cth) No. 42 (Austl.). · 제7조 제2항 (b) · PDF p. 4 · https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
 
 [12] Department of Employment and Workplace Relations. (n.d.-a). Free TAFE. Retrieved November 27, 2026, from · Ongoing Free TAFE · https://www.dewr.gov.au/skills-reform/free-tafe
 
@@ -1600,7 +1622,7 @@ TAFE Queensland는 2025년 7월 14일부터 Eagle Farm의 Robotics and Advanced 
 
 [14] Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). · 제53조 · https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
 
-[15] University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen's Land Mechanics' Institution (1843) [Repository record]. · 소장자료 해설 Abstract (1843년 도서목록 서지와 구별) · https://eprints.utas.edu.au/23823/
+[15] University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen’s Land Mechanics’ Institution (1843) [Repository record]. · 소장자료 해설 Abstract (1843년 도서목록 서지와 구별) · https://eprints.utas.edu.au/23823/
 
 [16] Goozee, G. (2001). The development of TAFE in Australia (3rd ed.). National Centre for Vocational Education Research. · p. 97 · https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-tafe-in-australia
 
@@ -1616,15 +1638,21 @@ TAFE Queensland는 2025년 7월 14일부터 Eagle Farm의 Robotics and Advanced 
 
 [22] Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. · p. 16, Design Assumption 7 · https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf#page=17
 
-[23] Ministry of Education of the People’s Republic of China. (2014, August 25). 教育部关于开展现代学徒制试点工作的意见 [Opinions on piloting modern apprenticeship] (教职成〔2014〕9号). · 2014년 시범 지침, 기본 원칙 · https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
+[23] Ministry of Education of the People’s Republic of China. (2014, August 25). Jiaoyubu guanyu kaizhan xiandai xuetuzhi shidian gongzuo de yijian [Opinions on piloting modern apprenticeship] (Jiaozhicheng [2014] No. 9). · 2014년 시범 지침, 기본 원칙 · https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
 
-## 참고문헌 56건
+---
+
+## 18. 참고문헌 (1/2)
+
+국회예산정책처. (2025). 2025 대한민국 사회보험. https://www.nabo.go.kr/board/file/down.do?fid=33318732
+
+직업훈련기본법, 법률 제2973호 (1976). https://law.go.kr/LSW/lsInfoP.do?lsiSeq=4801
 
 Asian Development Bank. (2022). Crossing the river by touching the stones: Alternative approaches in technical and vocational education and training in the People’s Republic of China and the Republic of Korea. https://doi.org/10.22617/TCS220019-2
 
-Australian Government. (2022, October 19). RII21222 Certificate II in Autonomous Workplace Operations [Release 1]. National Training Register. https://training.gov.au/training/details/RII21222
+Australian Government. (2022, October 19). RII21222 Certificate II in Autonomous Workplace Operations (Release 1). National Training Register. https://training.gov.au/training/details/RII21222
 
-Australian Qualifications Framework. (n.d.-a). Frequently asked questions. https://www.aqf.edu.au/frequently-asked-questions
+Australian Qualifications Framework. (n.d.). Frequently asked questions. https://www.aqf.edu.au/frequently-asked-questions
 
 Australian Skills Quality Authority. (n.d.). About providers. Retrieved November 27, 2026, from https://www.asqa.gov.au/for-providers/about-providers
 
@@ -1632,33 +1660,35 @@ Baker, D. W. A. (1967). Mitchell, Sir Thomas Livingstone (1792–1855). In Austr
 
 Bootmaking class in the pattern cutting and clicking room, Erskineville Bootmaking School [Photograph]. (1909). In A quarter century of technical education in New South Wales (p. 264). Government Printer. https://commons.wikimedia.org/wiki/File:Bootmaking_class_in_the_pattern_cutting_and_clicking_room,_Erskineville_Bootmaking_School_1909.png
 
-Bowman, K., & McKenna, S. (2016). The development of Australia's national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
+Bowman, K., & McKenna, S. (2016). The development of Australia’s national training system: A dynamic tension between consistency and flexibility. National Centre for Vocational Education Research. https://www.ncver.edu.au/research-and-statistics/publications/all-publications/the-development-of-australias-national-training-system-a-dynamic-tension-between-consistency-and-flexibility
 
-Chengdu Vocational & Technical College. (2026, October 22). 成职方案闪耀世界职教大会！我校牵头制定具身智能机器人数据标准 [Development of embodied-intelligence robot data competency standards]. https://www.cdp.edu.cn/rgzn/info/1039/4711.htm
+Chengdu Vocational & Technical College. (2026, October 22). Chengzhi fang’an shanyao shijie zhijiao dahui! Woxiao qiantou zhiding jushen zhineng jiqiren shuju biaozhun [Chengdu vocational college’s proposal shines at the World Vocational Education Conference! Our college leads the development of embodied-intelligence robot data standards]. https://www.cdp.edu.cn/rgzn/info/1039/4711.htm
 
-China Education Daily. (2026, July 17). 教育部增补27个职业教育新专业——从专业“上新”看职教“向新” [Addition of 27 new vocational education majors]. Ministry of Education of the People’s Republic of China. https://www.moe.gov.cn/jyb_xwfb/s5147/202607/t20260717_1444087.html
+China Central Television. (2026, July 24). Gaozhi zhuanke zhiyuan tianbao lüxu qidong [Higher vocational college application submissions begin] [Video]. CCTV.com. https://tv.cctv.com/2026/07/24/VIDEIZYX8ggkUBYPdmoMqSrp260724.shtml
 
-Chongqing Hailian Vocational Technical College. (2024, November 8). 新能源汽车技术专业 [New energy vehicle technology program]. https://www.cqhvtc.edu.cn/znclgcxy/2024/1108/c514a3266/page.htm
+China Education Daily. (2026, July 17). Jiaoyubu zengbu 27 ge zhiye jiaoyu xin zhuanye: Cong zhuanye “shangxin” kan zhijiao “xiangxin” [The Ministry of Education adds 27 new vocational education majors: How new majors reflect innovation in vocational education]. Ministry of Education of the People’s Republic of China. https://www.moe.gov.cn/jyb_xwfb/s5147/202607/t20260717_1444087.html
 
-Chongqing Hailian Vocational Technical College. (2025, April 22). 学校与理想汽车共续人才培养新篇章 [Joint personnel training with Li Auto]. https://www.cqhvtc.edu.cn/2025/0423/c544a4546/page.htm
+Chongqing Hailian Vocational Technical College. (2024, November 8). Xin nengyuan qiche jishu zhuanye [New energy vehicle technology program]. https://www.cqhvtc.edu.cn/znclgcxy/2024/1108/c514a3266/page.htm
 
-Chongqing Hailian Vocational Technical College. (2026a, May 22). 【职业教育活动周】技能点亮梦想，实践润泽成长 [Vocational education week: skills and practical learning]. https://www.cqhvtc.edu.cn/2026/0522/c544a6120/page.htm
+Chongqing Hailian Vocational Technical College. (2025, April 22). Xuexiao yu Lixiang Qiche gong xu rencai peiyang xin pianzhang [The college and Li Auto continue a new chapter in talent development]. https://www.cqhvtc.edu.cn/2025/0423/c544a4546/page.htm
 
-Chongqing Hailian Vocational Technical College. (2026b, June 5). 重庆海联职业技术学院2026年招生章程 [2026 admissions charter]. https://zs.cqhvtc.edu.cn/2026/0605/c90a6175/page.htm
+Chongqing Hailian Vocational Technical College. (2026a, May 22). Zhiye jiaoyu huodong zhou: Jineng dianliang mengxiang, shijian runze chengzhang [Vocational education activity week: Skills illuminate dreams, and practice nurtures growth]. https://www.cqhvtc.edu.cn/2026/0522/c544a6120/page.htm
+
+Chongqing Hailian Vocational Technical College. (2026b, June 5). Chongqing Hailian Zhiye Jishu Xueyuan 2026 nian zhaosheng zhangcheng [Chongqing Hailian Vocational Technical College 2026 admissions charter]. https://zs.cqhvtc.edu.cn/2026/0605/c90a6175/page.htm
 
 Department of Employment and Workplace Relations. (n.d.-a). Free TAFE. Retrieved November 27, 2026, from https://www.dewr.gov.au/skills-reform/free-tafe
 
 Department of Employment and Workplace Relations. (n.d.-b). National Skills Agreement. Retrieved November 27, 2026, from https://www.dewr.gov.au/national-skills-agreement
 
-Dunn, M. (2011). Technical and Working Men's College. Dictionary of Sydney. https://dictionaryofsydney.org/index.php/entry/technical_and_working_mens_college
+Dunn, M. (2011). Technical and Working Men’s College. In Dictionary of Sydney. https://dictionaryofsydney.org/index.php/entry/technical_and_working_mens_college
 
 Ford, L., & Roberts, D. A. (2013). Expansion, 1820–50. In A. Bashford & S. Macintyre (Eds.), The Cambridge history of Australia (Vol. 1, pp. 121–148). Cambridge University Press. https://doi.org/10.1017/CHO9781107445758.008
 
-Freyne, C. (2010). The school of arts movement. Dictionary of Sydney. https://dictionaryofsydney.org/entry/the_school_of_arts_movement
+Freyne, C. (2010). The school of arts movement. In Dictionary of Sydney. https://dictionaryofsydney.org/entry/the_school_of_arts_movement
 
-Fuzhou Municipal People’s Government. (2018, September 28). 船政创办的历史背景和发展过程 [Historical background and development of the founding of the ship administration]. https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
+Fuzhou Municipal People’s Government. (2018, September 28). Chuanzheng chuangban de lishi beijing he fazhan guocheng [Historical background and development of the founding of the ship administration]. https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201809/t20180928_2624963.htm
 
-Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). 船政创办历史回顾之九：船政学堂为开山之祖 [Historical review of the founding of Chuanzheng: The naval school]. https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
+Fuzhou Party History and Local Chronicles Research Office. (2020, July 28). Chuanzheng chuangban lishi huigu zhi jiu: Chuanzheng xuetang wei kaishan zhi zu [Historical review of the founding of the ship administration, part 9: The pioneering naval school]. https://fz.fjdsfzw.org.cn/2020-07-28/content_94686.html
 
 Giquel, P. (1874). The Foochow Arsenal, and its results, from the commencement in 1867, to the end of the foreign directorate, on the 16th February, 1874 (H. Lang, Trans.). Shanghai Evening Courier. https://archive.org/details/foochowarsenala00giqugoog
 
@@ -1670,17 +1700,21 @@ Jobs and Skills Australia. (2025, August 14). Our Gen AI transition: Implication
 
 Li, M. (2020). Building warships and nurturing technical talent at the Foochow Navy Yard during the Self-Strengthening Movement. Chinese Annals of History of Science and Technology, 4(2), 1–34. https://doi.org/10.3724/SP.J.1461.2020.02001
 
+---
+
+## 19. 참고문헌 (2/2)
+
 Miao, W. (2024). The policy, system and performance of the technical and vocational school education in China: A historical perspective (1949–2022). Journal of Global Studies, 14, 45–74. https://global-studies.doshisha.ac.jp/file/JGSvol.14%20%283Miao%29.pdf
 
 Ministerial Council on Education, Employment, Training and Youth Affairs. (1995, August). Australian Qualifications Framework implementation handbook (1st ed.). https://www.aqf.edu.au/download/445/aqf-implementation-handbook-first-edition-1995/39/aqf-implementation-handbook-first-edition-1995/pdf
 
-Ministry of Education of the People’s Republic of China. (2014, August 25). 教育部关于开展现代学徒制试点工作的意见 [Opinions on piloting modern apprenticeship] (教职成〔2014〕9号). https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
+Ministry of Education of the People’s Republic of China. (2014, August 25). Jiaoyubu guanyu kaizhan xiandai xuetuzhi shidian gongzuo de yijian [Opinions on piloting modern apprenticeship] (Jiaozhicheng [2014] No. 9). https://www.moe.gov.cn/srcsite/A07/s7055/201408/t20140827_174583.html
 
-Ministry of Education of the People’s Republic of China. (2015, June 30). 教育部关于深入推进职业教育集团化办学的意见 [Opinions on advancing grouped vocational education provision] (教职成〔2015〕4号). https://www.moe.gov.cn/srcsite/A07/zcs_zhgg/201507/t20150714_193833.html
+Ministry of Education of the People’s Republic of China. (2015, June 30). Jiaoyubu guanyu shenru tuijin zhiye jiaoyu jituanhua banxue de yijian [Opinions on further advancing grouped vocational education provision] (Jiaozhicheng [2015] No. 4). https://www.moe.gov.cn/srcsite/A07/zcs_zhgg/201507/t20150714_193833.html
 
 Ministry of Education of the People’s Republic of China. (2025, February 12). MOE unveils 758 professional teaching standards for vocational education. https://en.moe.gov.cn/news/press_releases/202502/t20250219_1179697.html
 
-Ministry of Education of the People’s Republic of China. (2026, July 16). 《职业教育专业目录》增补27个新专业 为经济社会高质量发展提供人才支撑 [Addition of 27 majors to the vocational education catalogue]. https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202607/t20260715_1443823.html
+Ministry of Education of the People’s Republic of China. (2026, July 16). Zhiye jiaoyu zhuanye mulu zengbu 27 ge xin zhuanye, wei jingji shehui gao zhiliang fazhan tigong rencai zhicheng [The vocational education program catalogue adds 27 new majors to support high-quality economic and social development]. https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202607/t20260715_1443823.html
 
 Misko, J., Liu, Y., Jiang, D., Wu, Q., & Wang, Z. (2005). Linking vocational education and training with industry in Australia and China. National Centre for Vocational Education Research. https://files.eric.ed.gov/fulltext/ED494057.pdf
 
@@ -1688,27 +1722,27 @@ Misko, J., Liu, Y., Ouyang, H., Jiang, L., & Phan, O. (2002). Linkages between s
 
 National Association of Vocational Education of China. (2021). Building a path for the right to development through vocational education (A/HRC/48/NGO/29). United Nations. https://digitallibrary.un.org/record/3937489/files/A_HRC_48_NGO_29-EN.pdf
 
-OECD. (1998). Pathways and participation in vocational and technical education and training. OECD Publishing. https://doi.org/10.1787/9789264162273-en https://www.oecd.org/content/dam/oecd/en/publications/reports/1998/01/pathways-and-participation-in-vocational-and-technical-education-and-training_g1gh2359/9789264162273-en.pdf
+OECD. (1998). Pathways and participation in vocational and technical education and training. OECD Publishing. https://doi.org/10.1787/9789264162273-en
 
 Panorama of the Foochow Arsenal [Photograph]. (ca. 1867–1871). Canadian Centre for Architecture. https://commons.wikimedia.org/wiki/File:Foochow_Arsenal.jpg
 
-Petrow, S. (2006). Mechanics' institutes. In The companion to Tasmanian history. Centre for Tasmanian Historical Studies, University of Tasmania. https://www.utas.edu.au/library/companion_to_tasmanian_history/M/Mechanics%20Institutes.htm
+Petrow, S. (2006). Mechanics’ institutes. In The companion to Tasmanian history. Centre for Tasmanian Historical Studies, University of Tasmania. https://www.utas.edu.au/library/companion_to_tasmanian_history/M/Mechanics%20Institutes.htm
 
-South Metropolitan TAFE. (n.d.). 2025 VETDSS pathway opportunities [Course guide]. https://www.southmetrotafe.wa.edu.au/sites/default/files/2024-07/2025%20VETDSS%20bk_v10.pdf#page=63
+South Metropolitan TAFE. (n.d.). 2025 VETDSS pathway opportunities [Course guide]. https://www.southmetrotafe.wa.edu.au/sites/default/files/2024-07/2025%20VETDSS%20bk_v10.pdf
 
-State Council of the People’s Republic of China. (2019, January 24). 国家职业教育改革实施方案 [National vocational education reform implementation plan] (国发〔2019〕4号). https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/201904/t20190404_376701.html
+State Council of the People’s Republic of China. (2019, January 24). Guojia zhiye jiaoyu gaige shishi fang’an [National vocational education reform implementation plan] (Guofa [2019] No. 4). https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/201904/t20190404_376701.html
 
 TAFE NSW. (2026). Student guide 2027. https://cd.tafensw.edu.au/api/-/media/Files/PDFs/Study/support-services/forms-faq/TAFE-NSW-Student-Guide.pdf?rev=e58ecabdf41c485b87b70ebbd7a5c23f
 
-TAFE NSW. (n.d.-a). Career guide 2027. Retrieved November 27, 2026, from https://cd.tafensw.edu.au/api/-/media/Files/PDFs/Brochures-Flyers/TAFE-NSW-Career-Guide.pdf
+TAFE NSW. (n.d.-a). Career guide 2027. https://cd.tafensw.edu.au/api/-/media/Files/PDFs/Brochures-Flyers/TAFE-NSW-Career-Guide.pdf
 
 TAFE NSW. (n.d.-b). Certificate III in light vehicle mechanical technology (AUR30620). Retrieved November 27, 2026, from https://www.tafensw.edu.au/course-areas/automotive/courses/certificate-iii-in-light-vehicle-mechanical-technology--AUR30620-01
 
-TAFE NSW. (n.d.-c). History of TAFE NSW. Retrieved November 27, 2026, from https://www.tafensw.edu.au/about/history
+TAFE NSW. (n.d.-c). History of TAFE NSW. https://www.tafensw.edu.au/about/history
 
 TAFE Queensland. (2025). Robotics and Advanced Manufacturing Centre opened. https://tafeqld.edu.au/news-and-events/news/2025/robotics-and-advanced-manufacturing-centre-opened
 
-Technical and Further Education Commission Act 1975 (Cth) No. 42, ss. 3, 6–7 (Austl.). https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
+Technical and Further Education Commission Act 1975 (Cth) No. 42 (Austl.). https://www.legislation.gov.au/C2004A00264/asmade/1975-05-27/text/original/pdf/1
 
 Tippett, P., & Simmons, V. (2007, November). Independent completion report: Australia China (Chongqing) vocational education and training project (ACCVETP). Australian Agency for International Development. https://www.dfat.gov.au/sites/default/files/china-vocational-education-and-training-progress-icr.pdf
 
@@ -1716,18 +1750,20 @@ Trevor, W. C. (1869). The Sydney Mechanics’ School of Arts, Pitt Street [Photo
 
 UNESCO. (2015). Recommendation concerning technical and vocational education and training (TVET). https://www.unesco.org/en/legal-affairs/recommendation-concerning-technical-and-vocational-education-and-training-tvet?hub=249867
 
-University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen's Land Mechanics' Institution (1843) [Repository record]. https://eprints.utas.edu.au/23823/
-
-Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
+University of Tasmania Library. (n.d.). Catalogue of the library of the Van Diemen’s Land Mechanics’ Institution (1843) [Repository record]. https://eprints.utas.edu.au/23823/
 
 Vocational Education Law of the People’s Republic of China, Presidential Order No. 69 (1996). https://en.moe.gov.cn/documents/laws_policies/201506/t20150626_191390.html
 
-World Bank. (1987). Technical/vocational education for China's development (Report No. 6789-CHA). https://documents1.worldbank.org/curated/en/521811468243259338/pdf/multi-page.pdf
+Vocational Education Law of the People’s Republic of China, Presidential Order No. 112 (2022). https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html
+
+World Bank. (1987). Technical/vocational education for China’s development (Report No. 6789-CHA). https://documents1.worldbank.org/curated/en/521811468243259338/pdf/multi-page.pdf
 
 Yang, Y., & Chia, Y.-T. (2024). Understanding educational policy transfer: An analysis of the Japanese influence on China’s vocational education. Compare: A Journal of Comparative and International Education, 54(8), 1271–1289. https://doi.org/10.1080/03057925.2023.2204990
 
-Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. https://doi.org/10.1007/s12186-025-09368-3 https://doi.org/10.1007/s12186-025-09368-3
+Yang, Y., & Zheng, J. (2025). Borrowing from Western countries? China’s vocational education, 1840–1895. Vocations and Learning, 18, Article 14. https://doi.org/10.1007/s12186-025-09368-3
 
-국회예산정책처. (2025). 2025 대한민국 사회보험. https://www.nabo.go.kr/board/file/down.do?fid=33318732
+---
 
-직업훈련기본법, 법률 제2973호 (1976). https://law.go.kr/LSW/lsInfoP.do?lsiSeq=4801
+## 20. 감사합니다
+
+이상으로 발표를 마치겠습니다. 질문과 토론을 부탁드립니다.
